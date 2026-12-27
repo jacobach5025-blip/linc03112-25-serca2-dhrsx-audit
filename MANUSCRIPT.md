@@ -2,14 +2,14 @@
 
 **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** 0009-0007-7658-6561
 **Version:** 1.0.0 · **Resource type:** Preprint (computational; not peer reviewed; no wet-lab data)
-**DOI:** to be assigned on Zenodo release (placeholder)
-**업데이트: 2026-12-27 12:15 KST**
-**Document status:** computational preprint — local build; not pushed, not archived
+**DOI:** [10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651) (Concept DOI 10.5281/zenodo.25674650; Zenodo record <https://zenodo.org/records/25674651>)
+**업데이트: 2026-12-27 12:34 KST**
+**Document status:** computational preprint — public on GitHub (jacobach5025-blip/linc03112-25-serca2-dhrsx-audit, Release `v1.0.0`) and archived on Zenodo (10.5281/zenodo.25674651)
 **Licence:** code MIT; manuscript, tables and figures CC BY 4.0
 
 > **AlphaFold Server Output Terms of Use.** Confidence metrics, PAE-derived statistics, pLDDT values, contact maps and distances reported here are derived from AlphaFold Server outputs and remain subject to the AlphaFold Server Output Terms of Use at <https://alphafoldserver.com/output-terms>. No AF3 output coordinates (mmCIF), full-data JSON, PAE matrices or MSAs are redistributed in this package.
 
-> **Honest-scope notice (업데이트: 2026-12-27 12:15 KST).** Conjecture #25 was independently audited by at least six groups within nine days of release (18–26 December 2026; §1.2, Table 1). This paper does **not** claim a "first audit". It addresses two gaps none of the six covered — (i) an AlphaFold Server controlled docking benchmark of the 42-aa peptide against SERCA2b/SERCA2a with a positive and a negative control (4 jobs, 20 models) and (ii) a public-API reconstruction of the fish *dhrsx*-loss selection test — and it reports both the surviving sequence-specific signal and the self-falsifying controls in full.
+> **Honest-scope notice (업데이트: 2026-12-27 12:34 KST).** Conjecture #25 was independently audited by at least six groups within nine days of release (18–26 December 2026; §1.2, Table 1). This paper does **not** claim a "first audit". It addresses two gaps none of the six covered — (i) an AlphaFold Server controlled docking benchmark of the 42-aa peptide against SERCA2b/SERCA2a with a positive and a negative control (4 jobs, 20 models) and (ii) a public-API reconstruction of the fish *dhrsx*-loss selection test — and it reports both the surviving sequence-specific signal and the self-falsifying controls in full.
 
 ---
 
@@ -34,8 +34,8 @@
 | Title | An independent audit of Claude Conjecture #25 (LINC03112): a four-run, 20-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a, a failed reproduction of the fish *dhrsx*-loss selection test, and a ledger of six prior audits |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed) |
-| **DOI** | **to be assigned on Zenodo release (placeholder)** |
-| **업데이트** | **업데이트: 2026-12-27 12:15 KST** |
+| **DOI** | **[10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651)** (Version v1.0.0; Concept DOI 10.5281/zenodo.25674650) |
+| **업데이트** | **업데이트: 2026-12-27 12:34 KST** |
 | Data date | 2026-12-27 (KST): AF3 outputs of 4 jobs (20 models); NCBI Gene/EFetch; Ensembl REST r116; UCSC hg38; gnomAD v4; UniProt P16615/O00631 |
 | AF3 inputs | 4 submitted jobs (`inputs/`, 4 JSON files): SLN × SERCA2b (seed 25005), LINC03112 42-aa × SERCA2b (25003), LINC03112 42-aa × SERCA2a (25004), shuffle × SERCA2b (25006) |
 | Status | computational preprint; no wet-lab data; medical advice not given |
@@ -45,7 +45,7 @@
 
 | Version | Date · update | Changes |
 | --- | --- | --- |
-| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 12:15 KST** | First release (local build, `publish/linc03112-25-serca2-dhrsx-audit/`). Four AF3 jobs / 20 models recomputed from raw output (`scripts/01_analyze_af3_20models.py`, `results/af3_20model_table.csv`); Figure 1 (4-panel benchmark); fish *dhrsx* audit (290 NCBI Gene records, 284 species; `results/phase2_fish/`); phase 1 re-verification results (`results/phase1/`); prior-audit novelty ledger P1–P6; version history and `업데이트` stamps in all documents. DOI placeholder: to be assigned on Zenodo release. |
+| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 12:34 KST** | First release (public GitHub repository `jacobach5025-blip/linc03112-25-serca2-dhrsx-audit`, Release `v1.0.0`; Zenodo archive <https://zenodo.org/records/25674651>, Version DOI **10.5281/zenodo.25674651**, Concept DOI 10.5281/zenodo.25674650). Four AF3 jobs / 20 models recomputed from raw output (`scripts/01_analyze_af3_20models.py`, `results/af3_20model_table.csv`); Figure 1 (4-panel benchmark); fish *dhrsx* audit (290 NCBI Gene records, 284 species; `results/phase2_fish/`); phase 1 re-verification results (`results/phase1/`); prior-audit novelty ledger P1–P6; version history and `업데이트` stamps in all documents. |
 
 **How to read this paper.** Numbers are recomputed from raw files by the scripts in `scripts/` and stored in `results/`. Statements are labelled where evidence is indirect. "5/5" always refers to AF3 model indices 0–4 of one job (one seed) and is descriptive, not a formal replicate count.
 
@@ -366,14 +366,14 @@ Our phase 1 reproduces, independently, the numbers reported by P1–P5 (phyloP c
 
 ## 6. Data and code availability
 
-Package: `publish/linc03112-25-serca2-dhrsx-audit/` (local git repository; **not pushed, no Zenodo deposit**; DOI to be assigned on Zenodo release — placeholder).
+Package: `publish/linc03112-25-serca2-dhrsx-audit/` — public GitHub repository <https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit> (Release `v1.0.0`); Zenodo archive <https://zenodo.org/records/25674651>; **Version DOI 10.5281/zenodo.25674651** (Concept DOI 10.5281/zenodo.25674650). Author ORCID: 0009-0007-7658-6561.
 
 **Table 12. Package contents.**
 
 | Path | Contents |
 | --- | --- |
 | `MANUSCRIPT.md` · `MANUSCRIPT_KO.pdf` | English manuscript (this file) · Korean PDF (identical numbers) |
-| `README.md` · `CITATION.cff` · `NOTICE.md` · `LICENSE` · `LICENSE-DATA` · `terms_of_use.md` · `.gitignore` | Package guide · citation metadata (DOI placeholder) · notices · MIT (code) · CC BY 4.0 (text/data) · AlphaFold Server Output Terms of Use · exclusions |
+| `README.md` · `CITATION.cff` · `NOTICE.md` · `LICENSE` · `LICENSE-DATA` · `terms_of_use.md` · `.gitignore` | Package guide · citation metadata (Zenodo DOI 10.5281/zenodo.25674651) · notices · MIT (code) · CC BY 4.0 (text/data) · AlphaFold Server Output Terms of Use · exclusions |
 | `figures/fig1_af3_4run_20model_benchmark.png` · `.pdf` | Figure 1 — four-run, 20-model AF3 benchmark (4 panels: ipTM, pLDDT, PAE min, groove contacts), 300 dpi |
 | `figures/fig2_fish_orf_dhrsx_overview.png` · `.pdf` | Figure 2 — ORF identity vs downstream DHRSX coverage; ORF class by order, 300 dpi |
 | `figures/fig3_dnds_and_peptide_divergence.png` · `.pdf` | Figure 3 — congeneric dN–dS; peptide differences from human, 300 dpi |
@@ -467,4 +467,4 @@ Package: `publish/linc03112-25-serca2-dhrsx-audit/` (local git repository; **not
 
 ---
 
-*All numbers in this document were recomputed from raw files by the scripts in `scripts/`; the only `업데이트` timestamp for this version is 2026-12-27 12:15 KST. This is a computational preprint, not peer reviewed, and not medical advice.*
+*All numbers in this document were recomputed from raw files by the scripts in `scripts/`; the only `업데이트` timestamp for this version is 2026-12-27 12:34 KST. This is a computational preprint, not peer reviewed, and not medical advice.*

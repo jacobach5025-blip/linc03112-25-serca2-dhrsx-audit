@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-27 12:15 KST
+# 업데이트: 2026-12-27 12:34 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (Version 1.0.0; DOI to be assigned on Zenodo release — placeholder) and the prior independent work it builds on (Zenodo DOI 10.5281/zenodo.25456726, 10.5281/zenodo.25466704, 10.5281/zenodo.25549631, 10.5281/zenodo.25664378)."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0 Version DOI 10.5281/zenodo.25674651; Concept DOI 10.5281/zenodo.25674650; Zenodo record https://zenodo.org/records/25674651) and the prior independent work it builds on (Zenodo DOI 10.5281/zenodo.25456726, 10.5281/zenodo.25466704, 10.5281/zenodo.25549631, 10.5281/zenodo.25664378)."
 type: software
 title: "An independent audit of Claude Conjecture #25 (LINC03112): a four-run, 20-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a, a failed reproduction of the fish dhrsx-loss selection test, and a ledger of six prior audits"
 abstract: >-
@@ -56,9 +56,22 @@ keywords:
   - Claude Conjecture 25
   - dN/dS
   - comparative genomics
-# DOI: to be assigned on Zenodo release (placeholder) — local build only, not pushed or archived
-url: "local: publish/linc03112-25-serca2-dhrsx-audit/"
-repository-artifact: "local build"
+# v1.0.0 Version DOI: 10.5281/zenodo.25674651 — Concept DOI (all versions): 10.5281/zenodo.25674650 — Zenodo record: https://zenodo.org/records/25674651 — GitHub: https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit
+doi: "10.5281/zenodo.25674651"
+url: "https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25674651"
+    description: "Version DOI of v1.0.0 (this version)"
+  - type: doi
+    value: "10.5281/zenodo.25674650"
+    description: "Concept DOI (all versions)"
+  - type: url
+    value: "https://zenodo.org/records/25674651"
+    description: "Zenodo record (v1.0.0)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit"
+    description: "GitHub repository"
 preferred-citation:
   type: article
   title: "An independent audit of Claude Conjecture #25 (LINC03112): a four-run, 20-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a, a failed reproduction of the fish dhrsx-loss selection test, and a ledger of six prior audits"
@@ -70,5 +83,14 @@ preferred-citation:
   license: CC-BY-4.0
   identifiers:
     - type: doi
-      value: "to be assigned on Zenodo release"
-      description: "Placeholder — DOI not yet issued (local build; no Zenodo deposit)"
+      value: "10.5281/zenodo.25674651"
+      description: "Version DOI of v1.0.0 (this version)"
+    - type: doi
+      value: "10.5281/zenodo.25674650"
+      description: "Concept DOI (all versions)"
+    - type: url
+      value: "https://zenodo.org/records/25674651"
+      description: "Zenodo record (v1.0.0)"
+    - type: url
+      value: "https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit"
+      description: "GitHub repository"
