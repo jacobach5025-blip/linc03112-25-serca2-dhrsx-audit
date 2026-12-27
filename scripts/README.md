@@ -1,17 +1,19 @@
 # scripts/ — execution notes
 
-**업데이트: 2026-12-27 12:15 KST** · Version 1.0.0
+**업데이트: 2026-12-27 12:45 KST** · Version 1.1.0
 
 ## AF3 benchmark (this paper, §3.1–§3.3)
 
 | Script | Reads | Writes (`results/`) |
 | --- | --- | --- |
-| `01_analyze_af3_20models.py` | The four AF3 output folders (`af3_sln_posctrl_serca2b`, `af3_42aa_serca2b`, `af3_42aa_serca2a`, `af3_decoy_serca2b`): `summary_confidences_*.json`, `full_data_*.json` (PAE, pLDDT lists, chain ids), `model_*.cif`, `*_job_request.json`. Default root: `../../../research/linc03112-25` (override `--af3-root`). | `af3_20model_table.csv`, `af3_20model_table.json`, `af3_summary.json`, `af3_model_contacts.json`, `decoy_composition_check.json`, `verified_numbers.json` |
+| `01_analyze_af3_20models.py` | The four v1.0.0 AF3 output folders (`af3_sln_posctrl_serca2b`, `af3_42aa_serca2b`, `af3_42aa_serca2a`, `af3_decoy_serca2b`): `summary_confidences_*.json`, `full_data_*.json` (PAE, pLDDT lists, chain ids), `model_*.cif`, `*_job_request.json`. Default root: `../../../research/linc03112-25` (override `--af3-root`). | `af3_20model_table.csv`, `af3_20model_table.json`, `af3_summary.json`, `af3_model_contacts.json`, `decoy_composition_check.json`, `verified_numbers.json` |
 | `02_make_fig1_af3_benchmark.py` | `results/af3_20model_table.csv` | `figures/fig1_af3_4run_20model_benchmark.png` (300 dpi) + `.pdf` |
+| `03_analyze_af3_hydro_decoy.py` (v1.1.0) | The fifth AF3 folder `af3_hydro_decoy_serca2b` (`linc03112_hydro_matched_decoy_serca2b`, seed 25007) + the 20 v1.0.0 rows loaded verbatim from `results/af3_20model_table.json` | `af3_25model_table.csv`, `af3_25model_table.json` (25 rows), `af3_hydro_decoy_summary.json`, `af3_hydro_decoy_check.json` |
+| `04_make_fig4_hydro_matched_decoy.py` (v1.1.0) | `results/af3_25model_table.csv` | `figures/fig4_hydro_matched_decoy_falsification.png` (300 dpi) + `.pdf` |
 
-Raw AF3 outputs are **not redistributed** (AlphaFold Server Output Terms of Use). The script cross-checks the job name, seed and chain sequences of every run against its `job_request.json` (seeds 25005, 25003, 25004, 25006; chain lengths 31+1042, 42+1042, 42+997, 42+1042).
+Raw AF3 outputs are **not redistributed** (AlphaFold Server Output Terms of Use). The scripts cross-check the job name, seed and chain sequences of every run against its `job_request.json` (seeds 25005, 25003, 25004, 25006, 25007; chain lengths 31+1042, 42+1042, 42+997, 42+1042, 42+1042; the SERCA2b chain B of HYDRO is byte-identical to the other SERCA2b runs). `03_analyze_af3_hydro_decoy.py` verifies that the 20 v1.0.0 rows in `af3_25model_table.csv` are identical to `af3_20model_table.csv` (0 mismatches).
 
-Metric definitions are in the docstring of `01_analyze_af3_20models.py` and in `MANUSCRIPT.md` §2.2: TM helices from UniProt `P16615-1` (TM2 90–110, TM4 296–313, TM6 787–807, TM9 930–948); groove = TM2 ∪ TM6 ∪ TM9; groove entry = ≥5 groove residues contacted ≤4.5 Å; contact cutoff 4.5 Å; salt bridge = Asp37 OD1/OD2–Lys328 NZ ≤4.0 Å; Kabsch superposition on SERCA Cα for peptide pose RMSD.
+Metric definitions are in the docstrings of `01_analyze_af3_20models.py` and `03_analyze_af3_hydro_decoy.py` and in `MANUSCRIPT.md` §2.2: TM helices from UniProt `P16615-1` (TM2 90–110, TM4 296–313, TM6 787–807, TM9 930–948); groove = TM2 ∪ TM6 ∪ TM9; groove entry = ≥5 groove residues contacted ≤4.5 Å; contact cutoff 4.5 Å; salt bridge = Asp37 OD1/OD2–Lys328 NZ ≤4.0 Å; alignment-equivalent C-terminal acidic–Lys328 = middle residue of the C-terminal D-x-D-x-D triad (Asp37 original; Asp40 shuffle #1); **Asp40 shuffle #2 (HYDRO)** — residue 37 is Gly; Kabsch superposition on SERCA Cα for peptide pose RMSD; block hydropathy = mean Kyte–Doolittle over 1–10, 11–33, 34–42 (HYDRO: 0.31 / 2.9652 / −0.822 = original).
 
 ## Phase 1 (`phase1/`) — locus / conservation / gnomAD / external DBs
 

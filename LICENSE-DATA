@@ -4,8 +4,8 @@ This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
 derived results (results/), the figures (figures/) and the AF3 input JSON files
 (inputs/) to the extent they are authored works of the author.
 
-Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0, 2026-12-27.
-업데이트: 2026-12-27 12:15 KST
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.1.0, 2026-12-27.
+업데이트: 2026-12-27 12:45 KST
 
 You are free to:
   • Share — copy and redistribute the material in any medium or format
@@ -25,17 +25,19 @@ No warranties are given. The full legal text of CC BY 4.0 is available at:
 https://creativecommons.org/licenses/by/4.0/legalcode
 
 AlphaFold Server output (summary confidence metrics, PAE-derived statistics,
-pLDDT, distances from the four completed jobs: SLN x SERCA2b, LINC03112 42-aa x
-SERCA2b, LINC03112 42-aa x SERCA2a, shuffled 42-aa x SERCA2b) is NOT relicensed
-here: it remains subject to the AlphaFold Server Output Terms of Use
+pLDDT, distances from the five completed jobs: SLN x SERCA2b, LINC03112 42-aa x
+SERCA2b, LINC03112 42-aa x SERCA2a, composition-matched shuffled 42-aa x
+SERCA2b, hydropathy-matched shuffled 42-aa x SERCA2b; 25 models) is NOT
+relicensed here: it remains subject to the AlphaFold Server Output Terms of Use
 (terms_of_use.md / https://alphafoldserver.com/output-terms). Prior-team public
 files and all source-database records (NCBI, Ensembl, UCSC, gnomAD, UniProt,
 GTEx) remain subject to their own providers' terms (see NOTICE.md).
 
 Suggested attribution:
   Gilboda (@gilboda1), Ph.D. "An independent audit of Claude Conjecture #25
-  (LINC03112): a four-run, 20-model AlphaFold Server benchmark of the 42-aa
-  micropeptide against SERCA2b/SERCA2a, a failed reproduction of the fish
-  dhrsx-loss selection test, and a ledger of six prior audits." Version 1.0.0,
-  2026-12-27 (업데이트: 2026-12-27 12:15 KST). DOI: to be assigned on Zenodo
-  release (placeholder).
+  (LINC03112): a five-run, 25-model AlphaFold Server benchmark of the 42-aa
+  micropeptide against SERCA2b/SERCA2a with a hydropathy-matched shuffle
+  falsification test, a failed reproduction of the fish dhrsx-loss selection
+  test, and a ledger of six prior audits." Version 1.1.0, 2026-12-27
+  (업데이트: 2026-12-27 12:45 KST). Zenodo Concept DOI 10.5281/zenodo.25674650
+  (all versions); v1.0.0 Version DOI 10.5281/zenodo.25674651 (retained).

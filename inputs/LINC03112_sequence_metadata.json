@@ -144,7 +144,7 @@
    "total_residues": 1039
   }
  },
- "update": "2026-12-27 12:15 KST",
+ "update": "2026-12-27 12:45 KST",
  "af3_jobs_submitted": {
   "af3_sln_posctrl_serca2b.json": {
    "name": "SLN_posctrl_SERCA2b",
@@ -189,6 +189,18 @@
    ],
    "total_residues": 1084,
    "role": "negative control: composition-matched shuffle (M1 fixed), GRAVY 1.521, sequence MYLGIFHLQPIAWVSLRDIACKIDVIYVALCLVIIFLILDST"
+  },
+  "af3_linc03112_hydro_decoy_serca2b.json": {
+   "name": "LINC03112_hydro_matched_decoy_SERCA2b",
+   "seed": "25007",
+   "n_chains": 2,
+   "residues": [
+    42,
+    1042
+   ],
+   "total_residues": 1084,
+   "role": "negative control #2 (hydropathy-matched shuffle, block composition 1-10/11-33/34-42 identical to the original; 11-33 mean KD 2.9652)",
+   "added_in": "v1.1.0"
   }
  },
  "af3_jobs_prepared_not_submitted": {
@@ -211,5 +223,33 @@
   "max_KD19": 2.695,
   "max_KD11": 3.673,
   "mean_KD_11_33": 1.661
+ },
+ "decoy_shuffle_hydro_matched": {
+  "sequence": "MPSLIQTSKVFLVALYLLVLIYAILIFCWIIAICVHGDIDRD",
+  "same_length": true,
+  "same_composition_per_block": {
+   "1-10": true,
+   "11-33": true,
+   "34-42": true
+  },
+  "identical_positions": 7,
+  "gravy": 1.5214,
+  "max_KD19": 3.147,
+  "max_KD19_at": 17,
+  "max_KD11": 3.291,
+  "max_KD11_at": 17,
+  "mean_KD_11_33": 2.9652,
+  "block_mean_KD": {
+   "1-10": 0.31,
+   "11-33": 2.9652,
+   "34-42": -0.822
+  },
+  "c_terminal_DxDxD_triad": [
+   38,
+   40,
+   42
+  ],
+  "alignment_equivalent_acidic_residue": "D40",
+  "added_in": "v1.1.0"
  }
 }

@@ -23,7 +23,8 @@ SOFTWARE.
 Note: this licence applies to the code in this repository (scripts/). Derived
 data, tables, figures and the manuscript are released under CC BY 4.0
 (LICENSE-DATA). Source data remain subject to the terms of their original
-providers; see NOTICE.md. AlphaFold Server output (the four completed jobs:
-SLN x SERCA2b, LINC03112 42-aa x SERCA2b, LINC03112 42-aa x SERCA2a, shuffled
-42-aa x SERCA2b; 20 models) is not relicensed here and remains subject to the
+providers; see NOTICE.md. AlphaFold Server output (the five completed jobs:
+SLN x SERCA2b, LINC03112 42-aa x SERCA2b, LINC03112 42-aa x SERCA2a,
+composition-matched shuffled 42-aa x SERCA2b, hydropathy-matched shuffled
+42-aa x SERCA2b; 25 models) is not relicensed here and remains subject to the
 AlphaFold Server Output Terms of Use (terms_of_use.md).

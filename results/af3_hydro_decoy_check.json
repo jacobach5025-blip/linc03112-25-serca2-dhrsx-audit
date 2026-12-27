@@ -1,0 +1,236 @@
+{
+ "version": "1.1.0",
+ "original_42aa": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+ "shuffle1_42aa": "MYLGIFHLQPIAWVSLRDIACKIDVIYVALCLVIIFLILDST",
+ "hydro_matched_shuffle_42aa": "MPSLIQTSKVFLVALYLLVLIYAILIFCWIIAICVHGDIDRD",
+ "lengths": {
+  "orig": 42,
+  "shuffle1": 42,
+  "hydro": 42
+ },
+ "same_composition_total": {
+  "shuffle1": true,
+  "hydro": true
+ },
+ "same_composition_per_block": {
+  "shuffle1": false,
+  "hydro": true
+ },
+ "blocks": {
+  "orig": {
+   "1-10": {
+    "seq": "MQSLISPVTK",
+    "composition": {
+     "I": 1,
+     "K": 1,
+     "L": 1,
+     "M": 1,
+     "P": 1,
+     "Q": 1,
+     "S": 2,
+     "T": 1,
+     "V": 1
+    },
+    "mean_KD": 0.31
+   },
+   "11-33": {
+    "seq": "AILVALFIFAILLILYVILWYIC",
+    "composition": {
+     "A": 3,
+     "C": 1,
+     "F": 2,
+     "I": 6,
+     "L": 6,
+     "V": 2,
+     "W": 1,
+     "Y": 2
+    },
+    "mean_KD": 2.9652
+   },
+   "34-42": {
+    "seq": "RDVDCDHGI",
+    "composition": {
+     "C": 1,
+     "D": 3,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "R": 1,
+     "V": 1
+    },
+    "mean_KD": -0.8222
+   }
+  },
+  "shuffle1": {
+   "1-10": {
+    "seq": "MYLGIFHLQP",
+    "composition": {
+     "F": 1,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "L": 2,
+     "M": 1,
+     "P": 1,
+     "Q": 1,
+     "Y": 1
+    },
+    "mean_KD": 0.68
+   },
+   "11-33": {
+    "seq": "IAWVSLRDIACKIDVIYVALCLV",
+    "composition": {
+     "A": 3,
+     "C": 2,
+     "D": 2,
+     "I": 4,
+     "K": 1,
+     "L": 3,
+     "R": 1,
+     "S": 1,
+     "V": 4,
+     "W": 1,
+     "Y": 1
+    },
+    "mean_KD": 1.6609
+   },
+   "34-42": {
+    "seq": "IIFLILDST",
+    "composition": {
+     "D": 1,
+     "F": 1,
+     "I": 3,
+     "L": 2,
+     "S": 1,
+     "T": 1
+    },
+    "mean_KD": 2.1
+   }
+  },
+  "hydro": {
+   "1-10": {
+    "seq": "MPSLIQTSKV",
+    "composition": {
+     "I": 1,
+     "K": 1,
+     "L": 1,
+     "M": 1,
+     "P": 1,
+     "Q": 1,
+     "S": 2,
+     "T": 1,
+     "V": 1
+    },
+    "mean_KD": 0.31
+   },
+   "11-33": {
+    "seq": "FLVALYLLVLIYAILIFCWIIAI",
+    "composition": {
+     "A": 3,
+     "C": 1,
+     "F": 2,
+     "I": 6,
+     "L": 6,
+     "V": 2,
+     "W": 1,
+     "Y": 2
+    },
+    "mean_KD": 2.9652
+   },
+   "34-42": {
+    "seq": "CVHGDIDRD",
+    "composition": {
+     "C": 1,
+     "D": 3,
+     "G": 1,
+     "H": 1,
+     "I": 1,
+     "R": 1,
+     "V": 1
+    },
+    "mean_KD": -0.8222
+   }
+  }
+ },
+ "gravy": {
+  "orig": 1.5214,
+  "shuffle1": 1.5214,
+  "hydro": 1.5214
+ },
+ "mean_KD_11_33": {
+  "orig": 2.9652,
+  "shuffle1": 1.6609,
+  "hydro": 2.9652
+ },
+ "max_KD_19aa": {
+  "orig": [
+   3.337,
+   11
+  ],
+  "shuffle1": [
+   2.695,
+   21
+  ],
+  "hydro": [
+   3.147,
+   17
+  ]
+ },
+ "max_KD_11aa": {
+  "orig": [
+   3.482,
+   12
+  ],
+  "shuffle1": [
+   3.673,
+   28
+  ],
+  "hydro": [
+   3.291,
+   17
+  ]
+ },
+ "identical_positions_to_original": {
+  "shuffle1_n": 5,
+  "shuffle1_positions": [
+   1,
+   5,
+   14,
+   16,
+   20
+  ],
+  "hydro_n": 7,
+  "hydro_positions": [
+   1,
+   3,
+   4,
+   5,
+   21,
+   24,
+   25
+  ]
+ },
+ "c_terminal_tail": {
+  "orig_34_42": "RDVDCDHGI",
+  "shuffle1_34_42": "IIFLILDST",
+  "hydro_34_42": "CVHGDIDRD"
+ },
+ "acidic_residues": {
+  "orig": [
+   35,
+   37,
+   39
+  ],
+  "shuffle1": [
+   18,
+   24,
+   40
+  ],
+  "hydro": [
+   38,
+   40,
+   42
+  ]
+ },
+ "note": "The hydro-matched shuffle is a BLOCK-WISE composition match: residues 1-10, 11-33 and 34-42 each have the identical amino-acid composition as the original peptide, so GRAVY (1.5214), mean KD 11-33 (2.9652) and the block hydropathy are identical. It differs from the original at 35/42 positions (7/42 identical) and keeps a C-terminal D-x-D-x-D triad at 38/40/42 (original 35/37/39) plus Arg41 (original Arg34). It is therefore a hydropathy-block match, not a random composition-matched shuffle."
+}
