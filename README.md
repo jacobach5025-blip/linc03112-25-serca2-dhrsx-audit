@@ -1,11 +1,12 @@
-# #25 LINC03112 — five-run, 25-model AF3 benchmark with a hydropathy-matched shuffle falsification test + fish *dhrsx*-loss audit (public preprint; Zenodo Concept DOI 10.5281/zenodo.25674650)
+# #25 LINC03112 — five-run, 25-model AF3 benchmark with a hydropathy-matched shuffle falsification test + fish *dhrsx*-loss audit (public preprint; Zenodo Version DOI 10.5281/zenodo.25675323; Concept DOI 10.5281/zenodo.25674650)
 
+[![DOI v1.1.0](https://img.shields.io/badge/DOI%20v1.1.0-10.5281%2Fzenodo.25675323-brightgreen.svg)](https://doi.org/10.5281/zenodo.25675323)
 [![DOI v1.0.0](https://img.shields.io/badge/DOI%20v1.0.0-10.5281%2Fzenodo.25674651-blue.svg)](https://doi.org/10.5281/zenodo.25674651)
 [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25674650-blue.svg)](https://doi.org/10.5281/zenodo.25674650)
 
-**업데이트: 2026-12-27 12:45 KST** · **Version 1.1.0** · **Resource type: Preprint** · **v1.0.0 Version DOI: [10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651)** (retained) · **Concept DOI: [10.5281/zenodo.25674650](https://doi.org/10.5281/zenodo.25674650)** (all versions; the v1.1.0 Version DOI is assigned by Zenodo on release under the same Concept DOI)
+**업데이트: 2026-12-27 13:05 KST** · **Version 1.1.0** · **Resource type: Preprint** · **v1.1.0 Version DOI: [10.5281/zenodo.25675323](https://doi.org/10.5281/zenodo.25675323)** · **v1.0.0 Version DOI: [10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651)** (retained) · **Concept DOI: [10.5281/zenodo.25674650](https://doi.org/10.5281/zenodo.25674650)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
-**Status:** public preprint — GitHub [jacobach5025-blip/linc03112-25-serca2-dhrsx-audit](https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit) · Release `v1.1.0` (previous `v1.0.0`) · Zenodo record [25674651](https://zenodo.org/records/25674651) (v1.0.0)
+**Status:** public preprint — GitHub [jacobach5025-blip/linc03112-25-serca2-dhrsx-audit](https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit) · Release `v1.1.0` (previous `v1.0.0`) · Zenodo record [25675323](https://zenodo.org/records/25675323) (v1.1.0) · Zenodo record [25674651](https://zenodo.org/records/25674651) (v1.0.0)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf)
 
@@ -69,7 +70,7 @@ Plus a consolidated **prior-audit novelty ledger** and a Phase 1 molecular re-ve
 
 ```
 publish/linc03112-25-serca2-dhrsx-audit/
-├── MANUSCRIPT.md                      English manuscript (v1.1.0; Zenodo Concept DOI 10.5281/zenodo.25674650; v1.0.0 DOI 10.5281/zenodo.25674651)
+├── MANUSCRIPT.md                      English manuscript (v1.1.0; Zenodo Version DOI 10.5281/zenodo.25675323; Concept DOI 10.5281/zenodo.25674650; v1.0.0 DOI 10.5281/zenodo.25674651)
 ├── MANUSCRIPT_KO.pdf                  Korean PDF (identical numbers; byte-identical copy in reports/)
 ├── README.md · CITATION.cff · NOTICE.md · LICENSE · LICENSE-DATA · terms_of_use.md · .gitignore · requirements.txt
 ├── figures/
@@ -151,8 +152,8 @@ The Phase 1 and Phase 2 fish scripts are unchanged copies of the working scripts
 
 ## 6. Citation (Zenodo DOI) and licence
 
-**Version DOI (v1.0.0, retained):** [**10.5281/zenodo.25674651**](https://doi.org/10.5281/zenodo.25674651) · **Concept DOI (all versions; resolves to the latest version, v1.1.0):** [10.5281/zenodo.25674650](https://doi.org/10.5281/zenodo.25674650) · **Zenodo record (v1.0.0):** <https://zenodo.org/records/25674651> · **GitHub:** <https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit> (Release `v1.1.0`). The v1.1.0 Version DOI is assigned by Zenodo on release under the same Concept DOI. Cite as:
+**Version DOI (v1.1.0):** [**10.5281/zenodo.25675323**](https://doi.org/10.5281/zenodo.25675323) · **Version DOI (v1.0.0, retained):** [10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651) · **Concept DOI (all versions; resolves to the latest version, v1.1.0):** [10.5281/zenodo.25674650](https://doi.org/10.5281/zenodo.25674650) · **Zenodo record (v1.1.0):** <https://zenodo.org/records/25675323> · **Zenodo record (v1.0.0):** <https://zenodo.org/records/25674651> · **GitHub:** <https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit> (Release `v1.1.0`). Cite as:
 
-> Gilboda (@gilboda1), Ph.D. "An independent audit of Claude Conjecture #25 (LINC03112): a five-run, 25-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a with a hydropathy-matched shuffle falsification test, a failed reproduction of the fish *dhrsx*-loss selection test, and a ledger of six prior audits." Version 1.1.0, 2026-12-27 (업데이트: 2026-12-27 12:45 KST). Zenodo. Concept DOI https://doi.org/10.5281/zenodo.25674650 (v1.0.0 Version DOI https://doi.org/10.5281/zenodo.25674651). ORCID 0009-0007-7658-6561.
+> Gilboda (@gilboda1), Ph.D. "An independent audit of Claude Conjecture #25 (LINC03112): a five-run, 25-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a with a hydropathy-matched shuffle falsification test, a failed reproduction of the fish *dhrsx*-loss selection test, and a ledger of six prior audits." Version 1.1.0, 2026-12-27 (업데이트: 2026-12-27 13:05 KST). Zenodo. Version DOI https://doi.org/10.5281/zenodo.25675323 · Concept DOI https://doi.org/10.5281/zenodo.25674650 (v1.0.0 Version DOI https://doi.org/10.5281/zenodo.25674651). ORCID 0009-0007-7658-6561.
 
 See `CITATION.cff` (CFF 1.2.0). Licence: MIT (code) / CC BY 4.0 (text, derived results, figures) / AlphaFold Server Output Terms of Use (AF3-derived data). Not medical advice. Not peer reviewed.

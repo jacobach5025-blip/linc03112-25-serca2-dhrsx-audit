@@ -2,14 +2,14 @@
 
 **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** 0009-0007-7658-6561
 **Version:** 1.1.0 · **Resource type:** Preprint (computational; not peer reviewed; no wet-lab data)
-**DOI:** v1.0.0 — [10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651) · **Concept DOI (all versions):** [10.5281/zenodo.25674650](https://doi.org/10.5281/zenodo.25674650) · Zenodo record (v1.0.0) <https://zenodo.org/records/25674651> — the v1.1.0 Version DOI is assigned by Zenodo on release under the same Concept DOI
-**업데이트: 2026-12-27 12:45 KST**
-**Document status:** computational preprint — public on GitHub (jacobach5025-blip/linc03112-25-serca2-dhrsx-audit, Release `v1.1.0`) and archived on Zenodo (Concept DOI 10.5281/zenodo.25674650; v1.0.0 Version DOI 10.5281/zenodo.25674651)
+**DOI:** v1.1.0 — [10.5281/zenodo.25675323](https://doi.org/10.5281/zenodo.25675323) · v1.0.0 — [10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651) (retained) · **Concept DOI (all versions):** [10.5281/zenodo.25674650](https://doi.org/10.5281/zenodo.25674650) · Zenodo record (v1.1.0) <https://zenodo.org/records/25675323> · Zenodo record (v1.0.0) <https://zenodo.org/records/25674651>
+**업데이트: 2026-12-27 13:05 KST**
+**Document status:** computational preprint — public on GitHub (jacobach5025-blip/linc03112-25-serca2-dhrsx-audit, Release `v1.1.0`) and archived on Zenodo (v1.1.0 Version DOI 10.5281/zenodo.25675323; Concept DOI 10.5281/zenodo.25674650; v1.0.0 Version DOI 10.5281/zenodo.25674651)
 **Licence:** code MIT; manuscript, tables and figures CC BY 4.0
 
 > **AlphaFold Server Output Terms of Use.** Confidence metrics, PAE-derived statistics, pLDDT values, contact maps and distances reported here are derived from AlphaFold Server outputs and remain subject to the AlphaFold Server Output Terms of Use at <https://alphafoldserver.com/output-terms>. No AF3 output coordinates (mmCIF), full-data JSON, PAE matrices or MSAs are redistributed in this package.
 
-> **Honest-scope notice (업데이트: 2026-12-27 12:45 KST).** Conjecture #25 was independently audited by at least six groups within nine days of release (18–26 December 2026; §1.2, Table 1). This paper does **not** claim a "first audit". It addresses two gaps none of the six covered — (i) an AlphaFold Server controlled docking benchmark of the 42-aa peptide against SERCA2b/SERCA2a with a positive control (SLN) and **two** negative controls: a composition-matched shuffle (v1.0.0; 4 jobs, 20 models) and a **hydropathy-matched shuffle** added in v1.1.0 (5 jobs, 25 models) — and (ii) a public-API reconstruction of the fish *dhrsx*-loss selection test. v1.1.0 reports a **self-falsification**: the hydropathy-matched shuffle reproduces most of the v1.0.0 confidence separation (Abstract; §3.3; Figure 4), so that separation is largely a transmembrane-hydrophobicity effect rather than sequence specificity.
+> **Honest-scope notice (업데이트: 2026-12-27 13:05 KST).** Conjecture #25 was independently audited by at least six groups within nine days of release (18–26 December 2026; §1.2, Table 1). This paper does **not** claim a "first audit". It addresses two gaps none of the six covered — (i) an AlphaFold Server controlled docking benchmark of the 42-aa peptide against SERCA2b/SERCA2a with a positive control (SLN) and **two** negative controls: a composition-matched shuffle (v1.0.0; 4 jobs, 20 models) and a **hydropathy-matched shuffle** added in v1.1.0 (5 jobs, 25 models) — and (ii) a public-API reconstruction of the fish *dhrsx*-loss selection test. v1.1.0 reports a **self-falsification**: the hydropathy-matched shuffle reproduces most of the v1.0.0 confidence separation (Abstract; §3.3; Figure 4), so that separation is largely a transmembrane-hydrophobicity effect rather than sequence specificity.
 
 ---
 
@@ -34,8 +34,8 @@
 | Title | An independent audit of Claude Conjecture #25 (LINC03112): a five-run, 25-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a with a hydropathy-matched shuffle falsification test, a failed reproduction of the fish *dhrsx*-loss selection test, and a ledger of six prior audits |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.1.0 · **Preprint** (computational; not peer reviewed) |
-| **DOI** | v1.0.0 — **[10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651)** (Version DOI, retained) · **Concept DOI 10.5281/zenodo.25674650** (all versions; v1.1.0 Version DOI assigned by Zenodo on release) |
-| **업데이트** | **업데이트: 2026-12-27 12:45 KST** |
+| **DOI** | v1.1.0 — **[10.5281/zenodo.25675323](https://doi.org/10.5281/zenodo.25675323)** (Version DOI) · v1.0.0 — [10.5281/zenodo.25674651](https://doi.org/10.5281/zenodo.25674651) (Version DOI, retained) · **Concept DOI 10.5281/zenodo.25674650** (all versions) |
+| **업데이트** | **업데이트: 2026-12-27 13:05 KST** |
 | Data date | 2026-12-27 (KST): AF3 outputs of 5 jobs (25 models); NCBI Gene/EFetch; Ensembl REST r116; UCSC hg38; gnomAD v4; UniProt P16615/O00631 |
 | AF3 inputs | 5 submitted jobs (`inputs/`, 5 JSON files): SLN × SERCA2b (seed 25005), LINC03112 42-aa × SERCA2b (25003), LINC03112 42-aa × SERCA2a (25004), composition-matched shuffle × SERCA2b (25006), hydropathy-matched shuffle × SERCA2b (25007) |
 | Status | computational preprint; no wet-lab data; medical advice not given |
@@ -46,7 +46,7 @@
 | Version | Date · update | Changes |
 | --- | --- | --- |
 | **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 12:34 KST** | First release (public GitHub repository `jacobach5025-blip/linc03112-25-serca2-dhrsx-audit`, Release `v1.0.0`; Zenodo archive <https://zenodo.org/records/25674651>, Version DOI **10.5281/zenodo.25674651**, Concept DOI 10.5281/zenodo.25674650). Four AF3 jobs / 20 models recomputed from raw output (`scripts/01_analyze_af3_20models.py`, `results/af3_20model_table.csv`); Figure 1 (4-panel benchmark); fish *dhrsx* audit (290 NCBI Gene records, 284 species; `results/phase2_fish/`); phase 1 re-verification results (`results/phase1/`); prior-audit novelty ledger P1–P6; version history and `업데이트` stamps in all documents. |
-| **v1.1.0** | 2026-12-27 · **업데이트: 2026-12-27 12:45 KST** | Fifth AF3 job — **hydropathy-matched shuffle × SERCA2b** (seed 25007, 5 models; block-composition matched in 1–10/11–33/34–42; 11–33 mean KD 2.9652 = original) — added; cumulative **5 jobs / 25 models**. New scripts `scripts/03_analyze_af3_hydro_decoy.py`, `scripts/04_make_fig4_hydro_matched_decoy.py`; new inputs `inputs/af3_linc03112_hydro_decoy_serca2b.json`; new results `results/af3_25model_table.csv/.json` (20 v1.0.0 rows preserved unchanged + 5 new), `af3_hydro_decoy_summary.json`, `af3_hydro_decoy_check.json`; new **Figure 4** (`figures/fig4_hydro_matched_decoy_falsification.png/.pdf`, 300 dpi, 3-way comparison: shuffle #1 vs shuffle #2 vs original); MANUSCRIPT, README, CITATION.cff, NOTICE, Korean PDF (MANUSCRIPT_KO.pdf, DOI placeholder resolved to v1.0.0 DOI 10.5281/zenodo.25674651 + Concept DOI 10.5281/zenodo.25674650) updated. **Self-falsification:** the hydropathy-matched shuffle reproduces most of the v1.0.0 confidence gap (ipTM +0.112 → +0.056; pLDDT +17.6 → +4.5; groove 4/5; C-terminal Asp40–Lys328 salt bridge 2/5). v1.0.0 record/DOI retained. |
+| **v1.1.0** | 2026-12-27 · **업데이트: 2026-12-27 13:05 KST** | Fifth AF3 job — **hydropathy-matched shuffle × SERCA2b** (seed 25007, 5 models; block-composition matched in 1–10/11–33/34–42; 11–33 mean KD 2.9652 = original) — added; cumulative **5 jobs / 25 models**. New scripts `scripts/03_analyze_af3_hydro_decoy.py`, `scripts/04_make_fig4_hydro_matched_decoy.py`; new inputs `inputs/af3_linc03112_hydro_decoy_serca2b.json`; new results `results/af3_25model_table.csv/.json` (20 v1.0.0 rows preserved unchanged + 5 new), `af3_hydro_decoy_summary.json`, `af3_hydro_decoy_check.json`; new **Figure 4** (`figures/fig4_hydro_matched_decoy_falsification.png/.pdf`, 300 dpi, 3-way comparison: shuffle #1 vs shuffle #2 vs original); MANUSCRIPT, README, CITATION.cff, NOTICE, Korean PDF (MANUSCRIPT_KO.pdf, DOI resolved to v1.0.0 DOI 10.5281/zenodo.25674651 + Concept DOI 10.5281/zenodo.25674650) updated. **Self-falsification:** the hydropathy-matched shuffle reproduces most of the v1.0.0 confidence gap (ipTM +0.112 → +0.056; pLDDT +17.6 → +4.5; groove 4/5; C-terminal Asp40–Lys328 salt bridge 2/5). v1.0.0 record/DOI retained. Zenodo archive (v1.1.0): <https://zenodo.org/records/25675323>, Version DOI **10.5281/zenodo.25675323**. |
 
 **How to read this paper.** Numbers are recomputed from raw files by the scripts in `scripts/` and stored in `results/`. Statements are labelled where evidence is indirect. "5/5" always refers to AF3 model indices 0–4 of one job (one seed) and is descriptive, not a formal replicate count: the five models of a job are **not independent replicates**. v1.1.0 adds a fifth job (HYDRO, seed 25007) and re-checks that the 20 v1.0.0 rows are unchanged in `results/af3_25model_table.csv` (25 rows).
 
@@ -394,14 +394,14 @@ Our phase 1 reproduces, independently, the numbers reported by P1–P5 (phyloP c
 
 ## 6. Data and code availability
 
-Package: `publish/linc03112-25-serca2-dhrsx-audit/` — public GitHub repository <https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit> (Release `v1.1.0`; previous Release `v1.0.0`); Zenodo: v1.0.0 archive <https://zenodo.org/records/25674651>, **v1.0.0 Version DOI 10.5281/zenodo.25674651** (retained), **Concept DOI 10.5281/zenodo.25674650** (all versions; the v1.1.0 Version DOI is assigned by Zenodo on release under the same Concept DOI). Author ORCID: 0009-0007-7658-6561.
+Package: `publish/linc03112-25-serca2-dhrsx-audit/` — public GitHub repository <https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit> (Release `v1.1.0`; previous Release `v1.0.0`); Zenodo: v1.1.0 archive <https://zenodo.org/records/25675323>, **v1.1.0 Version DOI 10.5281/zenodo.25675323**, v1.0.0 archive <https://zenodo.org/records/25674651>, **v1.0.0 Version DOI 10.5281/zenodo.25674651** (retained), **Concept DOI 10.5281/zenodo.25674650** (all versions). Author ORCID: 0009-0007-7658-6561.
 
 **Table 12. Package contents (v1.1.0).**
 
 | Path | Contents |
 | --- | --- |
 | `MANUSCRIPT.md` · `MANUSCRIPT_KO.pdf` | English manuscript (this file) · Korean PDF (identical numbers) |
-| `README.md` · `CITATION.cff` · `NOTICE.md` · `LICENSE` · `LICENSE-DATA` · `terms_of_use.md` · `.gitignore` | Package guide · citation metadata (v1.0.0 DOI 10.5281/zenodo.25674651; Concept DOI 10.5281/zenodo.25674650) · notices · MIT (code) · CC BY 4.0 (text/data) · AlphaFold Server Output Terms of Use · exclusions |
+| `README.md` · `CITATION.cff` · `NOTICE.md` · `LICENSE` · `LICENSE-DATA` · `terms_of_use.md` · `.gitignore` | Package guide · citation metadata (v1.1.0 DOI 10.5281/zenodo.25675323; v1.0.0 DOI 10.5281/zenodo.25674651; Concept DOI 10.5281/zenodo.25674650) · notices · MIT (code) · CC BY 4.0 (text/data) · AlphaFold Server Output Terms of Use · exclusions |
 | `figures/fig1_af3_4run_20model_benchmark.png` · `.pdf` | Figure 1 — four-run, 20-model AF3 benchmark (v1.0.0; 4 panels: ipTM, pLDDT, PAE min, groove contacts), 300 dpi |
 | `figures/fig2_fish_orf_dhrsx_overview.png` · `.pdf` | Figure 2 — ORF identity vs downstream DHRSX coverage; ORF class by order, 300 dpi |
 | `figures/fig3_dnds_and_peptide_divergence.png` · `.pdf` | Figure 3 — congeneric dN–dS; peptide differences from human, 300 dpi |
@@ -503,4 +503,4 @@ Package: `publish/linc03112-25-serca2-dhrsx-audit/` — public GitHub repository
 
 ---
 
-*All numbers in this document were recomputed from raw files by the scripts in `scripts/`; the only `업데이트` timestamp for this version is 2026-12-27 12:45 KST. This is a computational preprint, not peer reviewed, and not medical advice.*
+*All numbers in this document were recomputed from raw files by the scripts in `scripts/`; the only `업데이트` timestamp for this version is 2026-12-27 13:05 KST. This is a computational preprint, not peer reviewed, and not medical advice.*

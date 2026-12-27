@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-27 12:45 KST
+# 업데이트: 2026-12-27 13:05 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (v1.1.0; Concept DOI 10.5281/zenodo.25674650 — resolves to the latest version; v1.0.0 Version DOI 10.5281/zenodo.25674651, retained; Zenodo record https://zenodo.org/records/25674651; the v1.1.0 Version DOI is assigned by Zenodo on release under the same Concept DOI) and the prior independent work it builds on (Zenodo DOI 10.5281/zenodo.25456726, 10.5281/zenodo.25466704, 10.5281/zenodo.25549631, 10.5281/zenodo.25664378)."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.1.0; Version DOI 10.5281/zenodo.25675323; Concept DOI 10.5281/zenodo.25674650 — resolves to the latest version; v1.0.0 Version DOI 10.5281/zenodo.25674651, retained; Zenodo record https://zenodo.org/records/25675323 for v1.1.0, https://zenodo.org/records/25674651 for v1.0.0) and the prior independent work it builds on (Zenodo DOI 10.5281/zenodo.25456726, 10.5281/zenodo.25466704, 10.5281/zenodo.25549631, 10.5281/zenodo.25664378)."
 type: software
 title: "An independent audit of Claude Conjecture #25 (LINC03112): a five-run, 25-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a with a hydropathy-matched shuffle falsification test, a failed reproduction of the fish dhrsx-loss selection test, and a ledger of six prior audits"
 abstract: >-
@@ -67,16 +67,22 @@ keywords:
   - Claude Conjecture 25
   - dN/dS
   - comparative genomics
-# v1.1.0 (this version) — Concept DOI (all versions): 10.5281/zenodo.25674650 — the v1.1.0 Version DOI is assigned by Zenodo on release under the same Concept DOI — v1.0.0 Version DOI (retained): 10.5281/zenodo.25674651 — Zenodo record (v1.0.0): https://zenodo.org/records/25674651 — GitHub: https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit
-doi: "10.5281/zenodo.25674651"
+# v1.1.0 (this version) — Version DOI: 10.5281/zenodo.25675323 — Concept DOI (all versions): 10.5281/zenodo.25674650 — v1.0.0 Version DOI (retained): 10.5281/zenodo.25674651 — Zenodo record (v1.1.0): https://zenodo.org/records/25675323 — Zenodo record (v1.0.0): https://zenodo.org/records/25674651 — GitHub: https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit
+doi: "10.5281/zenodo.25675323"
 url: "https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25675323"
+    description: "Version DOI of v1.1.0 (this version)"
+  - type: doi
     value: "10.5281/zenodo.25674651"
-    description: "Version DOI of v1.0.0 (previous version; retained — v1.1.0 Version DOI is assigned by Zenodo on release)"
+    description: "Version DOI of v1.0.0 (previous version; retained)"
   - type: doi
     value: "10.5281/zenodo.25674650"
     description: "Concept DOI (all versions; resolves to the latest version, v1.1.0)"
+  - type: url
+    value: "https://zenodo.org/records/25675323"
+    description: "Zenodo record (v1.1.0)"
   - type: url
     value: "https://zenodo.org/records/25674651"
     description: "Zenodo record (v1.0.0)"
@@ -94,11 +100,17 @@ preferred-citation:
   license: CC-BY-4.0
   identifiers:
     - type: doi
+      value: "10.5281/zenodo.25675323"
+      description: "Version DOI of v1.1.0 (this version)"
+    - type: doi
       value: "10.5281/zenodo.25674651"
       description: "Version DOI of v1.0.0 (previous version; retained)"
     - type: doi
       value: "10.5281/zenodo.25674650"
       description: "Concept DOI (all versions; resolves to the latest version, v1.1.0)"
+    - type: url
+      value: "https://zenodo.org/records/25675323"
+      description: "Zenodo record (v1.1.0)"
     - type: url
       value: "https://zenodo.org/records/25674651"
       description: "Zenodo record (v1.0.0)"
