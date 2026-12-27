@@ -1,0 +1,1277 @@
+{
+ "tracks": {
+  "phyloP100way": {
+   "orf_129nt": 2.047,
+   "leader_5prime_100nt": 0.351,
+   "leader_5prime_200nt": -0.718,
+   "utr3_after_stop_100nt": -0.025,
+   "utr3_to_junction_remaining": -0.296,
+   "exon2_last_exon_100nt_start": null,
+   "intron_upstream_100nt": null,
+   "codon_pos_means_sense": {
+    "1": 2.364,
+    "2": 2.685,
+    "3": 1.083
+   },
+   "codon_pos_means_stop_codon": {
+    "1": 0.688,
+    "2": 2.028,
+    "3": 3.725
+   },
+   "fraction_gt_0_in_orf": 0.938,
+   "fraction_gt_2_in_orf": 0.512
+  },
+  "phastCons100way": {
+   "orf_129nt": 0.986,
+   "leader_5prime_100nt": 0.252,
+   "leader_5prime_200nt": 0.026,
+   "utr3_after_stop_100nt": 0.098,
+   "utr3_to_junction_remaining": 0.049,
+   "exon2_last_exon_100nt_start": null,
+   "intron_upstream_100nt": null,
+   "codon_pos_means_sense": {
+    "1": 0.997,
+    "2": 0.998,
+    "3": 0.962
+   },
+   "codon_pos_means_stop_codon": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.992
+   },
+   "fraction_gt_0_in_orf": 1.0,
+   "fraction_gt_2_in_orf": 0.0
+  },
+  "phyloP447way": {
+   "orf_129nt": 0.616,
+   "leader_5prime_100nt": 0.374,
+   "leader_5prime_200nt": -0.109,
+   "utr3_after_stop_100nt": -0.208,
+   "utr3_to_junction_remaining": 0.08,
+   "exon2_last_exon_100nt_start": null,
+   "intron_upstream_100nt": null,
+   "codon_pos_means_sense": {
+    "1": 0.731,
+    "2": 0.739,
+    "3": 0.365
+   },
+   "codon_pos_means_stop_codon": {
+    "1": 0.759,
+    "2": 0.821,
+    "3": 0.759
+   },
+   "fraction_gt_0_in_orf": 0.907,
+   "fraction_gt_2_in_orf": 0.0
+  },
+  "phyloP447wayPrimates": {
+   "orf_129nt": 0.64,
+   "leader_5prime_100nt": 0.4,
+   "leader_5prime_200nt": -0.085,
+   "utr3_after_stop_100nt": -0.182,
+   "utr3_to_junction_remaining": 0.095,
+   "exon2_last_exon_100nt_start": null,
+   "intron_upstream_100nt": null,
+   "codon_pos_means_sense": {
+    "1": 0.755,
+    "2": 0.763,
+    "3": 0.39
+   },
+   "codon_pos_means_stop_codon": {
+    "1": 0.784,
+    "2": 0.845,
+    "3": 0.784
+   },
+   "fraction_gt_0_in_orf": 0.891,
+   "fraction_gt_2_in_orf": 0.0
+  },
+  "phastCons470way": {
+   "orf_129nt": 0.918,
+   "leader_5prime_100nt": 0.901,
+   "leader_5prime_200nt": 0.196,
+   "utr3_after_stop_100nt": 0.009,
+   "utr3_to_junction_remaining": 0.22,
+   "exon2_last_exon_100nt_start": null,
+   "intron_upstream_100nt": null,
+   "codon_pos_means_sense": {
+    "1": 0.963,
+    "2": 0.999,
+    "3": 0.832
+   },
+   "codon_pos_means_stop_codon": {
+    "1": 0.993,
+    "2": 0.057,
+    "3": 0.049
+   },
+   "fraction_gt_0_in_orf": 0.992,
+   "fraction_gt_2_in_orf": 0.0
+  }
+ },
+ "maf_aggregate": {
+  "n_species_rows": 51,
+  "n_complete_129nt": 40,
+  "n_exact_peptide_match": 30,
+  "n_1aa_diff": 7,
+  "n_2plus_aa_diff": 3,
+  "n_stop_terminal": 40,
+  "n_zero_internal_stops_frame0": 40,
+  "n_zero_internal_stops_frame1": 0,
+  "n_zero_internal_stops_frame2": 29,
+  "n_aa_19_35_identical": 38,
+  "n_aa_36_42_identical": 38,
+  "mean_stops_frame0_internal": 0.0,
+  "mean_stops_frame1": 2.83,
+  "mean_stops_frame2": 0.35,
+  "sum_nt_diffs_by_codon_pos": [
+   47,
+   10,
+   467
+  ],
+  "species_nonidentical": [
+   {
+    "species": "astMex1",
+    "aa_ident_42": 41,
+    "nt_diff": 16,
+    "nt_diffs_by_pos": [
+     3,
+     0,
+     13
+    ],
+    "aa_sequence": "MQSLISPVTKAVLVALFIFAILLILYVILWYICRDVDCDHGI"
+   },
+   {
+    "species": "canFam3",
+    "aa_ident_42": 40,
+    "nt_diff": 8,
+    "nt_diffs_by_pos": [
+     1,
+     1,
+     6
+    ],
+    "aa_sequence": "MQSLISPVTKAILVALFIFAILLILYVILWYICLYVDCDHGI"
+   },
+   {
+    "species": "danRer10",
+    "aa_ident_42": 41,
+    "nt_diff": 21,
+    "nt_diffs_by_pos": [
+     2,
+     0,
+     19
+    ],
+    "aa_sequence": "MQSLISPVTKAVLVALFIFAILLILYVILWYICRDVDCDHGI"
+   },
+   {
+    "species": "ficAlb2",
+    "aa_ident_42": 37,
+    "nt_diff": 23,
+    "nt_diffs_by_pos": [
+     4,
+     4,
+     15
+    ],
+    "aa_sequence": "PPPPPSPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI"
+   },
+   {
+    "species": "gadMor1",
+    "aa_ident_42": 41,
+    "nt_diff": 17,
+    "nt_diffs_by_pos": [
+     2,
+     0,
+     15
+    ],
+    "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI"
+   },
+   {
+    "species": "hetGla2",
+    "aa_ident_42": 41,
+    "nt_diff": 6,
+    "nt_diffs_by_pos": [
+     1,
+     0,
+     5
+    ],
+    "aa_sequence": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGL"
+   },
+   {
+    "species": "mayZeb1",
+    "aa_ident_42": 41,
+    "nt_diff": 17,
+    "nt_diffs_by_pos": [
+     2,
+     0,
+     15
+    ],
+    "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI"
+   },
+   {
+    "species": "oreNil2",
+    "aa_ident_42": 41,
+    "nt_diff": 17,
+    "nt_diffs_by_pos": [
+     2,
+     0,
+     15
+    ],
+    "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI"
+   },
+   {
+    "species": "punNye1",
+    "aa_ident_42": 41,
+    "nt_diff": 17,
+    "nt_diffs_by_pos": [
+     2,
+     0,
+     15
+    ],
+    "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI"
+   },
+   {
+    "species": "taeGut2",
+    "aa_ident_42": 31,
+    "nt_diff": 30,
+    "nt_diffs_by_pos": [
+     6,
+     5,
+     19
+    ],
+    "aa_sequence": "MQSLICPITKAIKVALFILAILVILNENLRYICRDEECDHGI"
+   }
+  ],
+  "incomplete_examples": [
+   {
+    "species": "anaPla1",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   },
+   {
+    "species": "araMac1",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   },
+   {
+    "species": "colLiv1",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   },
+   {
+    "species": "dasNov3",
+    "coverage_nt": 62,
+    "status": "incomplete_coverage"
+   },
+   {
+    "species": "falChe1",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   },
+   {
+    "species": "falPer1",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   },
+   {
+    "species": "galGal4",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   },
+   {
+    "species": "geoFor1",
+    "coverage_nt": 89,
+    "status": "incomplete_coverage"
+   },
+   {
+    "species": "lepOcu1",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   },
+   {
+    "species": "loxAfr3",
+    "coverage_nt": 37,
+    "status": "incomplete_coverage"
+   },
+   {
+    "species": "tetNig2",
+    "coverage_nt": 129,
+    "status": "gap_or_N"
+   }
+  ],
+  "n_incomplete": 11
+ },
+ "maf_species": [
+  {
+   "species": "allMis1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    9
+   ],
+   "nt_diff_total": 10
+  },
+  {
+   "species": "amaVit1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    13
+   ],
+   "nt_diff_total": 14
+  },
+  {
+   "species": "anaPla1",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "anoCar2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    7
+   ],
+   "nt_diff_total": 7
+  },
+  {
+   "species": "apaSpi1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    18
+   ],
+   "nt_diff_total": 19
+  },
+  {
+   "species": "araMac1",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "astMex1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 41,
+   "aa_ident_42": 41,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": "MQSLISPVTKAVLVALFIFAILLILYVILWYICRDVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    3,
+    0,
+    13
+   ],
+   "nt_diff_total": 16
+  },
+  {
+   "species": "canFam3",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 40,
+   "aa_ident_42": 40,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": false,
+   "aa_36_42_identical": true,
+   "aa_sequence": "MQSLISPVTKAILVALFIFAILLILYVILWYICLYVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    1,
+    6
+   ],
+   "nt_diff_total": 8
+  },
+  {
+   "species": "cheMyd1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    18
+   ],
+   "nt_diff_total": 19
+  },
+  {
+   "species": "chlSab2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    4
+   ],
+   "nt_diff_total": 4
+  },
+  {
+   "species": "chrAsi1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    10
+   ],
+   "nt_diff_total": 10
+  },
+  {
+   "species": "chrPic2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    19
+   ],
+   "nt_diff_total": 20
+  },
+  {
+   "species": "colLiv1",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "danRer10",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 41,
+   "aa_ident_42": 41,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": "MQSLISPVTKAVLVALFIFAILLILYVILWYICRDVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    2,
+    0,
+    19
+   ],
+   "nt_diff_total": 21
+  },
+  {
+   "species": "dasNov3",
+   "coverage_nt": 62,
+   "status": "incomplete_coverage"
+  },
+  {
+   "species": "falChe1",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "falPer1",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "ficAlb2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 37,
+   "aa_ident_42": 37,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": "PPPPPSPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    4,
+    4,
+    15
+   ],
+   "nt_diff_total": 23
+  },
+  {
+   "species": "fr3",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    12
+   ],
+   "nt_diff_total": 13
+  },
+  {
+   "species": "gadMor1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 41,
+   "aa_ident_42": 41,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    2,
+    0,
+    15
+   ],
+   "nt_diff_total": 17
+  },
+  {
+   "species": "galGal4",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "gasAcu1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    13
+   ],
+   "nt_diff_total": 14
+  },
+  {
+   "species": "geoFor1",
+   "coverage_nt": 89,
+   "status": "incomplete_coverage"
+  },
+  {
+   "species": "hapBur1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    15
+   ],
+   "nt_diff_total": 16
+  },
+  {
+   "species": "hetGla2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 41,
+   "aa_ident_42": 41,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": false,
+   "aa_sequence": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGL",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    5
+   ],
+   "nt_diff_total": 6
+  },
+  {
+   "species": "latCha1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    3,
+    0,
+    18
+   ],
+   "nt_diff_total": 21
+  },
+  {
+   "species": "lepOcu1",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "loxAfr3",
+   "coverage_nt": 37,
+   "status": "incomplete_coverage"
+  },
+  {
+   "species": "macEug2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    13
+   ],
+   "nt_diff_total": 14
+  },
+  {
+   "species": "macFas5",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    4
+   ],
+   "nt_diff_total": 4
+  },
+  {
+   "species": "mayZeb1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 41,
+   "aa_ident_42": 41,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    2,
+    0,
+    15
+   ],
+   "nt_diff_total": 17
+  },
+  {
+   "species": "melUnd1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    13
+   ],
+   "nt_diff_total": 14
+  },
+  {
+   "species": "monDom5",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    15
+   ],
+   "nt_diff_total": 16
+  },
+  {
+   "species": "neoBri1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    15
+   ],
+   "nt_diff_total": 16
+  },
+  {
+   "species": "nomLeu3",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    1
+   ],
+   "nt_diff_total": 1
+  },
+  {
+   "species": "odoRosDiv1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    6
+   ],
+   "nt_diff_total": 7
+  },
+  {
+   "species": "orcOrc1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    4
+   ],
+   "nt_diff_total": 4
+  },
+  {
+   "species": "oreNil2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 41,
+   "aa_ident_42": 41,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    2,
+    0,
+    15
+   ],
+   "nt_diff_total": 17
+  },
+  {
+   "species": "ornAna1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    9
+   ],
+   "nt_diff_total": 9
+  },
+  {
+   "species": "oryLat2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    17
+   ],
+   "nt_diff_total": 18
+  },
+  {
+   "species": "otoGar3",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    4
+   ],
+   "nt_diff_total": 4
+  },
+  {
+   "species": "panTro4",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    0
+   ],
+   "nt_diff_total": 0
+  },
+  {
+   "species": "pelSin1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    19
+   ],
+   "nt_diff_total": 20
+  },
+  {
+   "species": "ponAbe2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    0,
+    0,
+    0
+   ],
+   "nt_diff_total": 0
+  },
+  {
+   "species": "pseHum1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    13
+   ],
+   "nt_diff_total": 14
+  },
+  {
+   "species": "punNye1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 41,
+   "aa_ident_42": 41,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": "MQSFISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    2,
+    0,
+    15
+   ],
+   "nt_diff_total": 17
+  },
+  {
+   "species": "sarHar1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 2,
+   "stops_frame2": 0,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    13
+   ],
+   "nt_diff_total": 14
+  },
+  {
+   "species": "taeGut2",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "+",
+   "aa_identity_of_43": 31,
+   "aa_ident_42": 31,
+   "full_peptide_exact": false,
+   "aa_19_35_identical": false,
+   "aa_36_42_identical": false,
+   "aa_sequence": "MQSLICPITKAIKVALFILAILVILNENLRYICRDEECDHGI",
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 3,
+   "nt_diffs_by_codon_pos": [
+    6,
+    5,
+    19
+   ],
+   "nt_diff_total": 30
+  },
+  {
+   "species": "takFla1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 3,
+   "stops_frame2": 1,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    12
+   ],
+   "nt_diff_total": 13
+  },
+  {
+   "species": "tetNig2",
+   "coverage_nt": 129,
+   "status": "gap_or_N"
+  },
+  {
+   "species": "xipMac1",
+   "coverage_nt": 129,
+   "status": "complete",
+   "strand": "-",
+   "aa_identity_of_43": 42,
+   "aa_ident_42": 42,
+   "full_peptide_exact": true,
+   "aa_19_35_identical": true,
+   "aa_36_42_identical": true,
+   "aa_sequence": null,
+   "stop_terminal": true,
+   "internal_stops_frame0": 0,
+   "stops_frame0_total": 1,
+   "stops_frame1": 4,
+   "stops_frame2": 2,
+   "nt_diffs_by_codon_pos": [
+    1,
+    0,
+    16
+   ],
+   "nt_diff_total": 17
+  }
+ ]
+}

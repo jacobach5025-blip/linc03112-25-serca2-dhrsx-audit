@@ -1,0 +1,32 @@
+genus,sp1,sp2,n_aa_diff,n_nt_diff,nt_diff_codon_pos,Sd,Nd,S,N,pS,pN,dS,dN,dnds
+Danio,Danio rerio,Danio aesculapii,0,1,0/0/1,1.0,0.0,29.67,96.33,0.0337,0.0,0.0345,0.0,0.0
+Oncorhynchus,Oncorhynchus kisutch,Oncorhynchus clarkii lewisi,0,1,0/0/1,1.0,0.0,27.0,99.0,0.037,0.0,0.038,0.0,0.0
+Oncorhynchus,Oncorhynchus kisutch,Oncorhynchus masou masou,0,1,0/0/1,1.0,0.0,27.0,99.0,0.037,0.0,0.038,0.0,0.0
+Oncorhynchus,Oncorhynchus kisutch,Oncorhynchus keta,0,1,0/0/1,1.0,0.0,27.0,99.0,0.037,0.0,0.038,0.0,0.0
+Oncorhynchus,Oncorhynchus kisutch,Oncorhynchus mykiss,0,1,0/0/1,1.0,0.0,27.0,99.0,0.037,0.0,0.038,0.0,0.0
+Oncorhynchus,Oncorhynchus clarkii lewisi,Oncorhynchus masou masou,0,0,0/0/0,0.0,0.0,27.0,99.0,0.0,0.0,0.0,0.0,
+Oncorhynchus,Oncorhynchus clarkii lewisi,Oncorhynchus keta,0,0,0/0/0,0.0,0.0,27.0,99.0,0.0,0.0,0.0,0.0,
+Oncorhynchus,Oncorhynchus clarkii lewisi,Oncorhynchus mykiss,0,0,0/0/0,0.0,0.0,27.0,99.0,0.0,0.0,0.0,0.0,
+Oncorhynchus,Oncorhynchus masou masou,Oncorhynchus keta,0,0,0/0/0,0.0,0.0,27.0,99.0,0.0,0.0,0.0,0.0,
+Oncorhynchus,Oncorhynchus masou masou,Oncorhynchus mykiss,0,0,0/0/0,0.0,0.0,27.0,99.0,0.0,0.0,0.0,0.0,
+Oncorhynchus,Oncorhynchus keta,Oncorhynchus mykiss,0,0,0/0/0,0.0,0.0,27.0,99.0,0.0,0.0,0.0,0.0,
+Ictalurus,Ictalurus punctatus,Ictalurus furcatus,0,1,0/0/1,1.0,0.0,28.33,97.67,0.0353,0.0,0.0362,0.0,0.0
+Coregonus,Coregonus clupeaformis,Coregonus lavaretus,0,0,0/0/0,0.0,0.0,27.0,99.0,0.0,0.0,0.0,0.0,
+Salmo,Salmo trutta,Salmo salar,0,1,0/0/1,1.0,0.0,26.83,99.17,0.0373,0.0,0.0382,0.0,0.0
+Pagrus,Pagrus pagrus,Pagrus major,0,0,0/0/0,0.0,0.0,29.33,96.67,0.0,0.0,0.0,0.0,
+Gadus,Gadus morhua,Gadus chalcogrammus,0,0,0/0/0,0.0,0.0,29.33,96.67,0.0,0.0,0.0,0.0,
+Silurus,Silurus aristotelis,Silurus meridionalis,0,1,0/0/1,1.0,0.0,29.0,97.0,0.0345,0.0,0.0353,0.0,0.0
+Hypomesus,Hypomesus nipponensis,Hypomesus transpacificus,0,5,1/0/4,5.0,0.0,29.17,96.83,0.1714,0.0,0.1946,0.0,0.0
+Thunnus,Thunnus thynnus,Thunnus albacares,0,0,0/0/0,0.0,0.0,30.0,96.0,0.0,0.0,0.0,0.0,
+Thunnus,Thunnus thynnus,Thunnus maccoyii,0,1,1/0/0,1.0,0.0,29.67,96.33,0.0337,0.0,0.0345,0.0,0.0
+Thunnus,Thunnus albacares,Thunnus maccoyii,0,1,1/0/0,1.0,0.0,29.67,96.33,0.0337,0.0,0.0345,0.0,0.0
+Osmerus,Osmerus mordax,Osmerus eperlanus,0,0,0/0/0,0.0,0.0,29.33,96.67,0.0,0.0,0.0,0.0,
+Scomber,Scomber scombrus,Scomber japonicus,0,3,0/0/3,3.0,0.0,30.0,96.0,0.1,0.0,0.1073,0.0,0.0
+Tachysurus,Tachysurus vachellii,Tachysurus fulvidraco,0,2,0/0/2,2.0,0.0,28.33,97.67,0.0706,0.0,0.0741,0.0,0.0
+Carassius,Carassius carassius,Carassius gibelio,0,1,0/0/1,1.0,0.0,29.83,96.17,0.0335,0.0,0.0343,0.0,0.0
+Carassius,Carassius carassius,Carassius auratus,0,1,0/0/1,1.0,0.0,29.83,96.17,0.0335,0.0,0.0343,0.0,0.0
+Carassius,Carassius gibelio,Carassius auratus,0,0,0/0/0,0.0,0.0,29.67,96.33,0.0,0.0,0.0,0.0,
+Triplophysa,Triplophysa rosa,Triplophysa dalaica,0,3,1/0/2,3.0,0.0,29.83,96.17,0.1006,0.0,0.108,0.0,0.0
+Alosa,Alosa pseudoharengus,Alosa sapidissima,0,2,0/0/2,2.0,0.0,28.5,97.5,0.0702,0.0,0.0737,0.0,0.0
+Centroberyx,Centroberyx gerrardi,Centroberyx affinis,1,2,0/1/1,1.0,1.0,30.67,95.33,0.0326,0.0105,0.0333,0.0106,0.318
+Anguilla,Anguilla rostrata,Anguilla anguilla,0,1,0/0/1,1.0,0.0,28.0,98.0,0.0357,0.0,0.0366,0.0,0.0

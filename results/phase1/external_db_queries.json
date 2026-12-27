@@ -1,0 +1,174 @@
+{
+ "uniprot": {
+  "search_LINC03112_results": 0,
+  "search_note": "UniProtKB text search \"LINC03112\" returns 0 entries (no curated human protein/peptide record)",
+  "A0AAV1H1H8": {
+   "organism": "Xyrichtys novacula",
+   "uniProtkbId": "A0AAV1H1H8_XYRNO",
+   "length": 111,
+   "contains_42aa_peptide_at_C_term": true,
+   "sequence": "MCGRQPERVDLGTFSPFLRRFQQGKPPTRCAPGSPLLPERRRGAEESERDSRLRTDAEPHAALPGSAPDMQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "description": {
+    "submissionNames": [
+     {
+      "fullName": {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000313",
+         "source": "EMBL",
+         "id": "CAJ1079880.1"
+        }
+       ],
+       "value": "Uncharacterized protein"
+      }
+     }
+    ]
+   }
+  },
+  "ATP2A2_P16615": {
+   "canonical": {
+    "id": "P16615-1",
+    "name": "SERCA2b (ATP2A2B)",
+    "length": 1042
+   },
+   "isoform_2": {
+    "id": "P16615-2",
+    "length": 997,
+    "name": "SERCA2a (cardiac/slow-twitch; 997 aa; lacks the 45-aa C-tail of SERCA2b)"
+   }
+  }
+ },
+ "gtex_v10": {
+  "n_tissues": 54,
+  "top10": [
+   {
+    "tissue": "Brain_Hypothalamus",
+    "median_TPM": 11.73
+   },
+   {
+    "tissue": "Cervix_Endocervix",
+    "median_TPM": 11.68
+   },
+   {
+    "tissue": "Skin_Not_Sun_Exposed_Suprapubic",
+    "median_TPM": 11.04
+   },
+   {
+    "tissue": "Skin_Sun_Exposed_Lower_leg",
+    "median_TPM": 10.47
+   },
+   {
+    "tissue": "Brain_Cerebellum",
+    "median_TPM": 10.21
+   },
+   {
+    "tissue": "Cervix_Ectocervix",
+    "median_TPM": 9.64
+   },
+   {
+    "tissue": "Brain_Anterior_cingulate_cortex_BA24",
+    "median_TPM": 9.53
+   },
+   {
+    "tissue": "Brain_Cortex",
+    "median_TPM": 9.45
+   },
+   {
+    "tissue": "Brain_Frontal_Cortex_BA9",
+    "median_TPM": 9.38
+   },
+   {
+    "tissue": "Fallopian_Tube",
+    "median_TPM": 8.73
+   }
+  ],
+  "brain": {
+   "Brain_Hypothalamus": 11.73,
+   "Brain_Cerebellum": 10.21,
+   "Brain_Anterior_cingulate_cortex_BA24": 9.53,
+   "Brain_Cortex": 9.45,
+   "Brain_Frontal_Cortex_BA9": 9.38,
+   "Brain_Amygdala": 6.37,
+   "Brain_Substantia_nigra": 5.37,
+   "Brain_Cerebellar_Hemisphere": 4.8,
+   "Brain_Spinal_cord_cervical_c-1": 4.05,
+   "Brain_Hippocampus": 3.69,
+   "Brain_Nucleus_accumbens_basal_ganglia": 2.5,
+   "Brain_Putamen_basal_ganglia": 1.79,
+   "Brain_Caudate_basal_ganglia": 1.63
+  },
+  "lowest5": [
+   {
+    "tissue": "Adrenal_Gland",
+    "median_TPM": 1.02
+   },
+   {
+    "tissue": "Heart_Atrial_Appendage",
+    "median_TPM": 0.93
+   },
+   {
+    "tissue": "Liver",
+    "median_TPM": 0.65
+   },
+   {
+    "tissue": "Heart_Left_Ventricle",
+    "median_TPM": 0.49
+   },
+   {
+    "tissue": "Muscle_Skeletal",
+    "median_TPM": 0.44
+   }
+  ],
+  "note": "GTEx v10 hg38/gencode v49: median TPM. Hypothalamus/cerebellum/cortex high; skeletal muscle 0.44, heart LV 0.49. v8 query returned 0 rows."
+ },
+ "opentargets": {
+  "id": "ENSG00000289007",
+  "symbol": "LINC03112",
+  "approvedName": "long independently transcribed non-coding RNA 3112",
+  "biotype": "lncRNA",
+  "functionDescriptions": [],
+  "genomicLocation": {
+   "chromosome": "X",
+   "start": 2566022,
+   "end": 2609292,
+   "strand": "NEGATIVE"
+  },
+  "associatedDiseases_count": 0
+ },
+ "gwas_catalog_v2": {
+  "query": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?mapped_gene=LINC03112&size=2",
+  "total_associations_mapped_to_LINC03112": 1213683,
+  "note": "GWAS Catalog v2 mapped_gene=LINC03112 -> 0 associations (the `gene=` parameter is ignored by the API and returns the whole catalog)."
+ },
+ "clinvar": {
+  "esearch_LINC03112_count": 113,
+  "esearch_gene_LINC03112_count": 113,
+  "esearch_gene_AND_single_nucleotide_variant_count": 0,
+  "esearch_gene_AND_deletion_count": 10,
+  "ENSG00000289007_count": 0,
+  "first20_obj_types": null,
+  "note": "ClinVar hits mapped to LINC03112 are copy-number gains/losses and large deletions spanning Xp22.33 (PAR1); no SNV/indel-level variant record in or near the 42-codon ORF. Ensembl gene id query returns 0."
+ },
+ "ncbi_protein_records": {
+  "GAB5584382.1": {
+   "header": ">GAB5584382.1 hypothetical protein PRBEI_2001821200 [Prionailurus iriomotensis]",
+   "length": 42,
+   "seq": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI"
+  },
+  "CAK7313715.1": {
+   "header": ">CAK7313715.1 hypothetical protein VULLAG_LOCUS17736 [Vulpes lagopus]",
+   "length": 42,
+   "seq": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI"
+  },
+  "EAW98694.1": {
+   "header": ">EAW98694.1 hCG1981875, partial [Homo sapiens]",
+   "length": 235,
+   "seq": "MQSLISPVTKAILVALFIFAILLILYVILWDAPGRAGECARAGALGGHGWGAPTSGRTRNPDAGLNPRIHGARGSPMGHGKRQMRVQRGPSHPPPGRLGSKAHRRSRLWPPPVQQNAGSR"
+  }
+ },
+ "unchecked_databases": {
+  "OpenProt": "no public API; ORF lies in an exon absent from all annotated transcripts so an OpenProt entry is not expected (not queried)",
+  "GWIPS-viz": "no REST API; Ribo-seq was reanalyzed from raw reads by prior audits (rpinho: rat 18.8M reads; hubbs: 14 FASTQ slices) — not re-run here",
+  "OMIM/ClinGen": "no LINC03112 entry expected (lncRNA)"
+ }
+}

@@ -1,0 +1,544 @@
+{
+ "gene": {
+  "symbol": "LINC03112",
+  "ensembl_X": "ENSG00000289007",
+  "ensembl_Y": "ENSG00000292360",
+  "biotype": "lncRNA",
+  "chrX": [
+   2566022,
+   2609292,
+   -1
+  ],
+  "chrY": [
+   2566022,
+   2609292,
+   -1
+  ],
+  "n_transcripts_X": 31,
+  "n_transcripts_Y": 31,
+  "biotypes_X": [
+   "lncRNA"
+  ],
+  "transcripts_with_translation_X": 0,
+  "transcripts_with_exon_overlapping_orf": [],
+  "closest_annotated_transcript": {
+   "id": "ENST00000841000",
+   "gap_nt_to_orf_edge": 45,
+   "start": 2566027,
+   "end": 2583981,
+   "exons": [
+    [
+     2583844,
+     2583981
+    ],
+    [
+     2566027,
+     2567292
+    ]
+   ],
+   "biotype": "lncRNA"
+  }
+ },
+ "orf": {
+  "coords_1based_inclusive": [
+   2584026,
+   2584154
+  ],
+  "chrom": "chrX",
+  "strand": "-",
+  "length_nt": 129,
+  "dna": "ATGCAGTCTCTCATCTCGCCGGTGACCAAGGCGATCCTGGTGGCCCTCTTCATCTTCGCCATCCTCCTCATCCTCTACGTGATCCTCTGGTACATCTGCCGCGATGTGGACTGTGACCACGGCATCTGA",
+  "sha256_dna": "3c7de7b2026a4a449a5ba5931bb148e775a75b2bfd7def74fad7fbe1e7f6d551",
+  "peptide": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+  "peptide_len": 42,
+  "start_codon": "ATG",
+  "stop_codon": "TGA",
+  "stop_codon_genomic_1based": [
+   2584026,
+   2584028
+  ],
+  "gc_fraction": 0.5736,
+  "protein_mw_da": 4793.9,
+  "gravy": 1.521,
+  "net_charge_pH7": -1,
+  "max_kd19_window": {
+   "value": 3.337,
+   "aa_start": 11,
+   "aa_end": 29,
+   "seq": "AILVALFIFAILLILYVIL"
+  },
+  "y_copy_identical": true,
+  "par1": "chrX:2,584,026 is inside PAR1 (GRCh38 PAR1: chrX ~10,001-2,781,479)"
+ },
+ "uORF73_overlap": {
+  "start_genomic_1based": 2584260,
+  "stop_end_genomic_1based": 2584039,
+  "frame_vs_42aa_orf": "+2 (shifted 1 nt relative to 42-codon frame)",
+  "nt_length_incl_stop": 222,
+  "aa_len": 73,
+  "dna": "ATGCGGCGCGGGGCCGGCGCGGGGCTCCGGGCGCGCTCGGGGGTCGTGAGCGCCGCGCCCCGCGCCCCCGCGCGCCCCCCGCCCTCCCGCGCGCCCCGCTGGGGCCATGCAGTCTCTCATCTCGCCGGTGACCAAGGCGATCCTGGTGGCCCTCTTCATCTTCGCCATCCTCCTCATCCTCTACGTGATCCTCTGGTACATCTGCCGCGATGTGGACTGTGA",
+  "peptide": "MRRGAGAGLRARSGVVSAAPRAPARPPPSRAPRWGHAVSHLAGDQGDPGGPLHLRHPPHPLRDPLVHLPRCGL",
+  "stop_codon": "TGA",
+  "offset_of_42aa_ATG": -106,
+  "overlap_nt_with_42aa_orf": 116
+ },
+ "kozak": {
+  "42aa_ATG": {
+   "ctx_-6_to_+4": "GGGGCCATGC",
+   "m3": "G",
+   "p4": "C",
+   "strong_-3_purine": true,
+   "plus4_G": false
+  },
+  "uORF73_ATG": {
+   "ctx_-6_to_+4": "TTGCGGATGC",
+   "m3": "C",
+   "p4": "C",
+   "strong_-3_purine": false,
+   "plus4_G": false
+  }
+ },
+ "splice_nmd": {
+  "exon_boundary_5prime_of_intron": 2583844,
+  "exon_boundary_1based": 2583844,
+  "donor_dinuc_transcribed": "GT",
+  "last_exon_start": 2567292,
+  "acceptor_dinuc_transcribed": "AG",
+  "distance_stop_codon_end_to_junction_nt": 182,
+  "nmd_rule_50_55nt": true,
+  "note": "stop codon is 182 nt upstream (5') of the last exon-exon junction -> EJC ~158-162 nt downstream of the stop -> NMD-competent geometry IF the transcript is translated",
+  "5prime_leader_gc_200nt": 0.845
+ },
+ "ncbi_protein_records": {
+  "GAB5584382.1": {
+   "length": 42,
+   "sequence_head": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "identical_to_human_42aa": true,
+   "first_mismatch_index_1based": null,
+   "shares_prefix_len": null,
+   "identical_prefix_len": 42
+  },
+  "CAK7313715.1": {
+   "length": 42,
+   "sequence_head": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "identical_to_human_42aa": true,
+   "first_mismatch_index_1based": null,
+   "shares_prefix_len": null,
+   "identical_prefix_len": 42
+  },
+  "EAW98694.1": {
+   "length": 235,
+   "sequence_head": "MQSLISPVTKAILVALFIFAILLILYVILWDAPGRAGECARAGALGGHGWGAPTSGRTRNPDAGLNPRIHGARGSPMGHG",
+   "identical_to_human_42aa": false,
+   "first_mismatch_index_1based": 31,
+   "shares_prefix_len": null,
+   "identical_prefix_len": 30
+  }
+ },
+ "checks": {
+  "orf_len_129": true,
+  "region_reconstruction_equals_fetch": true,
+  "start_ATG": true,
+  "stop_TGA": true,
+  "single_internal_stop_none": true,
+  "peptide_42aa_expected": true,
+  "X_equals_Y_129nt": true,
+  "no_annotated_transcript_contains_orf_exon": true,
+  "no_translation_on_any_LINC03112_transcript": true,
+  "donor_GT": true,
+  "acceptor_AG": true,
+  "stop_to_junction_182nt": true,
+  "uORF73_73aa_stops": true,
+  "uORF73_start_106nt_upstream": true
+ },
+ "codons": [
+  {
+   "codon_index": 1,
+   "genomic_1based": [
+    2584152,
+    2584154
+   ],
+   "codon": "ATG",
+   "aa": "M"
+  },
+  {
+   "codon_index": 2,
+   "genomic_1based": [
+    2584149,
+    2584151
+   ],
+   "codon": "CAG",
+   "aa": "Q"
+  },
+  {
+   "codon_index": 3,
+   "genomic_1based": [
+    2584146,
+    2584148
+   ],
+   "codon": "TCT",
+   "aa": "S"
+  },
+  {
+   "codon_index": 4,
+   "genomic_1based": [
+    2584143,
+    2584145
+   ],
+   "codon": "CTC",
+   "aa": "L"
+  },
+  {
+   "codon_index": 5,
+   "genomic_1based": [
+    2584140,
+    2584142
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  },
+  {
+   "codon_index": 6,
+   "genomic_1based": [
+    2584137,
+    2584139
+   ],
+   "codon": "TCG",
+   "aa": "S"
+  },
+  {
+   "codon_index": 7,
+   "genomic_1based": [
+    2584134,
+    2584136
+   ],
+   "codon": "CCG",
+   "aa": "P"
+  },
+  {
+   "codon_index": 8,
+   "genomic_1based": [
+    2584131,
+    2584133
+   ],
+   "codon": "GTG",
+   "aa": "V"
+  },
+  {
+   "codon_index": 9,
+   "genomic_1based": [
+    2584128,
+    2584130
+   ],
+   "codon": "ACC",
+   "aa": "T"
+  },
+  {
+   "codon_index": 10,
+   "genomic_1based": [
+    2584125,
+    2584127
+   ],
+   "codon": "AAG",
+   "aa": "K"
+  },
+  {
+   "codon_index": 11,
+   "genomic_1based": [
+    2584122,
+    2584124
+   ],
+   "codon": "GCG",
+   "aa": "A"
+  },
+  {
+   "codon_index": 12,
+   "genomic_1based": [
+    2584119,
+    2584121
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  },
+  {
+   "codon_index": 13,
+   "genomic_1based": [
+    2584116,
+    2584118
+   ],
+   "codon": "CTG",
+   "aa": "L"
+  },
+  {
+   "codon_index": 14,
+   "genomic_1based": [
+    2584113,
+    2584115
+   ],
+   "codon": "GTG",
+   "aa": "V"
+  },
+  {
+   "codon_index": 15,
+   "genomic_1based": [
+    2584110,
+    2584112
+   ],
+   "codon": "GCC",
+   "aa": "A"
+  },
+  {
+   "codon_index": 16,
+   "genomic_1based": [
+    2584107,
+    2584109
+   ],
+   "codon": "CTC",
+   "aa": "L"
+  },
+  {
+   "codon_index": 17,
+   "genomic_1based": [
+    2584104,
+    2584106
+   ],
+   "codon": "TTC",
+   "aa": "F"
+  },
+  {
+   "codon_index": 18,
+   "genomic_1based": [
+    2584101,
+    2584103
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  },
+  {
+   "codon_index": 19,
+   "genomic_1based": [
+    2584098,
+    2584100
+   ],
+   "codon": "TTC",
+   "aa": "F"
+  },
+  {
+   "codon_index": 20,
+   "genomic_1based": [
+    2584095,
+    2584097
+   ],
+   "codon": "GCC",
+   "aa": "A"
+  },
+  {
+   "codon_index": 21,
+   "genomic_1based": [
+    2584092,
+    2584094
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  },
+  {
+   "codon_index": 22,
+   "genomic_1based": [
+    2584089,
+    2584091
+   ],
+   "codon": "CTC",
+   "aa": "L"
+  },
+  {
+   "codon_index": 23,
+   "genomic_1based": [
+    2584086,
+    2584088
+   ],
+   "codon": "CTC",
+   "aa": "L"
+  },
+  {
+   "codon_index": 24,
+   "genomic_1based": [
+    2584083,
+    2584085
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  },
+  {
+   "codon_index": 25,
+   "genomic_1based": [
+    2584080,
+    2584082
+   ],
+   "codon": "CTC",
+   "aa": "L"
+  },
+  {
+   "codon_index": 26,
+   "genomic_1based": [
+    2584077,
+    2584079
+   ],
+   "codon": "TAC",
+   "aa": "Y"
+  },
+  {
+   "codon_index": 27,
+   "genomic_1based": [
+    2584074,
+    2584076
+   ],
+   "codon": "GTG",
+   "aa": "V"
+  },
+  {
+   "codon_index": 28,
+   "genomic_1based": [
+    2584071,
+    2584073
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  },
+  {
+   "codon_index": 29,
+   "genomic_1based": [
+    2584068,
+    2584070
+   ],
+   "codon": "CTC",
+   "aa": "L"
+  },
+  {
+   "codon_index": 30,
+   "genomic_1based": [
+    2584065,
+    2584067
+   ],
+   "codon": "TGG",
+   "aa": "W"
+  },
+  {
+   "codon_index": 31,
+   "genomic_1based": [
+    2584062,
+    2584064
+   ],
+   "codon": "TAC",
+   "aa": "Y"
+  },
+  {
+   "codon_index": 32,
+   "genomic_1based": [
+    2584059,
+    2584061
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  },
+  {
+   "codon_index": 33,
+   "genomic_1based": [
+    2584056,
+    2584058
+   ],
+   "codon": "TGC",
+   "aa": "C"
+  },
+  {
+   "codon_index": 34,
+   "genomic_1based": [
+    2584053,
+    2584055
+   ],
+   "codon": "CGC",
+   "aa": "R"
+  },
+  {
+   "codon_index": 35,
+   "genomic_1based": [
+    2584050,
+    2584052
+   ],
+   "codon": "GAT",
+   "aa": "D"
+  },
+  {
+   "codon_index": 36,
+   "genomic_1based": [
+    2584047,
+    2584049
+   ],
+   "codon": "GTG",
+   "aa": "V"
+  },
+  {
+   "codon_index": 37,
+   "genomic_1based": [
+    2584044,
+    2584046
+   ],
+   "codon": "GAC",
+   "aa": "D"
+  },
+  {
+   "codon_index": 38,
+   "genomic_1based": [
+    2584041,
+    2584043
+   ],
+   "codon": "TGT",
+   "aa": "C"
+  },
+  {
+   "codon_index": 39,
+   "genomic_1based": [
+    2584038,
+    2584040
+   ],
+   "codon": "GAC",
+   "aa": "D"
+  },
+  {
+   "codon_index": 40,
+   "genomic_1based": [
+    2584035,
+    2584037
+   ],
+   "codon": "CAC",
+   "aa": "H"
+  },
+  {
+   "codon_index": 41,
+   "genomic_1based": [
+    2584032,
+    2584034
+   ],
+   "codon": "GGC",
+   "aa": "G"
+  },
+  {
+   "codon_index": 42,
+   "genomic_1based": [
+    2584029,
+    2584031
+   ],
+   "codon": "ATC",
+   "aa": "I"
+  }
+ ],
+ "sources": {
+  "ensembl_gene_X": "https://rest.ensembl.org/lookup/id/ENSG00000289007?expand=1",
+  "ensembl_gene_Y": "https://rest.ensembl.org/lookup/id/ENSG00000292360?expand=1",
+  "ensembl_orf": "https://rest.ensembl.org/sequence/region/human/X:2584026..2584154:-1",
+  "ncbi_proteins": [
+   "GAB5584382.1",
+   "CAK7313715.1",
+   "EAW98694.1"
+  ]
+ }
+}

@@ -1,0 +1,5802 @@
+{
+ "100318301": {
+  "gene_id": "100318301",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Danio rerio",
+   "commonname": "zebrafish",
+   "taxid": 7955
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked|dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase SDR family member on chromosome Y|dolichal reductase|protein pyewacket|pye",
+  "summary": "Predicted to enable dolichal reductase (NADPH) activity and polyprenol dehydrogenase (NAD+) activity. Predicted to be involved in dolichyl monophosphate biosynthetic process. Predicted to be active in lipid droplet. Human ortholog(s) of this gene implicated in congenital disorder of glycosylation type I. Orthologous to human DHRSX (dehydrogenase/reductase X-linked). [provided by Alliance of Genome",
+  "chrloc": "1",
+  "chraccver": "NC_141021.1",
+  "chrstart": 36079937,
+  "chrstop": 36180442,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "109906689": {
+  "gene_id": "109906689",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oncorhynchus kisutch",
+   "commonname": "coho salmon",
+   "taxid": 8019
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked|dehydrogenase/reductase SDR family member on chromosome X",
+  "summary": "",
+  "chrloc": "LG16",
+  "chraccver": "NC_034189.2",
+  "chrstart": 39813562,
+  "chrstop": 39782025,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "108259064": {
+  "gene_id": "108259064",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Ictalurus punctatus",
+   "commonname": "channel catfish",
+   "taxid": 7998
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "26",
+  "chraccver": "NC_030441.2",
+  "chrstart": 15933565,
+  "chrstop": 15968086,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "107384511": {
+  "gene_id": "107384511",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nothobranchius furzeri",
+   "commonname": "turquoise killifish",
+   "taxid": 105023
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_091743.1",
+  "chrstart": 79875214,
+  "chrstop": 79889175,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "121568081": {
+  "gene_id": "121568081",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Coregonus clupeaformis",
+   "commonname": "lake whitefish",
+   "taxid": 59861
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "6",
+  "chraccver": "NC_059197.1",
+  "chrstart": 53050507,
+  "chrstop": 53085952,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "120554193": {
+  "gene_id": "120554193",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Perca fluviatilis",
+   "commonname": "European perch",
+   "taxid": 8168
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "PFLUV_G00276890",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_053135.1",
+  "chrstart": 20380491,
+  "chrstop": 20375592,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115195996": {
+  "gene_id": "115195996",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Salmo trutta",
+   "commonname": "river trout",
+   "taxid": 8032
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "6",
+  "chraccver": "NC_042962.1",
+  "chrstart": 44615775,
+  "chrstop": 44580036,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "103024630": {
+  "gene_id": "103024630",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Astyanax mexicanus",
+   "commonname": "Mexican tetra",
+   "taxid": 7994
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "21",
+  "chraccver": "NC_064428.1",
+  "chrstart": 29333035,
+  "chrstop": 29402126,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "311509282": {
+  "gene_id": "311509282",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Chelon labrosus",
+   "commonname": "thicklip grey mullet",
+   "taxid": 48171
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3XIU_023928",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_140357.1",
+  "chrstart": 1493153,
+  "chrstop": 1503600,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "311253443": {
+  "gene_id": "311253443",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pagrus pagrus",
+   "commonname": "common seabream",
+   "taxid": 8173
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3HAR_004444",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_140206.1",
+  "chrstart": 16187013,
+  "chrstop": 16168817,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "311009965": {
+  "gene_id": "311009965",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Eutrigla gurnardus",
+   "commonname": "grey gurnard",
+   "taxid": 426098
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3XII_001686",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_139935.1",
+  "chrstart": 10076520,
+  "chrstop": 10060147,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "310998772": {
+  "gene_id": "310998772",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Trachurus trachurus",
+   "commonname": "Atlantic horse mackerel",
+   "taxid": 36212
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3XIG_014680",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_139914.1",
+  "chrstart": 13459911,
+  "chrstop": 13448544,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "309700083": {
+  "gene_id": "309700083",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Aulonocara stuartgranti",
+   "commonname": "flavescent peacock cichlid",
+   "taxid": 286572
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC1K2B_013173",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_138958.1",
+  "chrstart": 53262442,
+  "chrstop": 53282418,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "308393253": {
+  "gene_id": "308393253",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Rhamphochromis sp. 'chilingali'",
+   "commonname": "",
+   "taxid": 454631
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC0LLG_010013",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_137931.1",
+  "chrstart": 653543,
+  "chrstop": 632796,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "308080421": {
+  "gene_id": "308080421",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gymnoscopelus braueri",
+   "commonname": "",
+   "taxid": 948025
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYX5A_007158",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_137626.1",
+  "chrstart": 6702630,
+  "chrstop": 6678972,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "307032022": {
+  "gene_id": "307032022",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Notothenia rossii",
+   "commonname": "marbled rockcod",
+   "taxid": 101497
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYTXQ_019239",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_136901.1",
+  "chrstart": 8913267,
+  "chrstop": 8920634,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "306818615": {
+  "gene_id": "306818615",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Symphodus melops",
+   "commonname": "corkwing wrasse",
+   "taxid": 171736
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYSWV_001624",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_136713.1",
+  "chrstart": 903539,
+  "chrstop": 938033,
+  "exoncount": 12,
+  "map_location": ""
+ },
+ "306797335": {
+  "gene_id": "306797335",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Melanostigma gelatinosum",
+   "commonname": "limp eelpout",
+   "taxid": 1091424
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYTXS_022315",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_136657.1",
+  "chrstart": 351298,
+  "chrstop": 339913,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "306715094": {
+  "gene_id": "306715094",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pholis gunnellus",
+   "commonname": "rock gunnel",
+   "taxid": 56726
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYCPL_021282",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_136551.1",
+  "chrstart": 7801466,
+  "chrstop": 7812365,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "147272271": {
+  "gene_id": "147272271",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Aulostomus chinensis",
+   "commonname": "Chinese trumpetfish",
+   "taxid": 150448
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_141320.1",
+  "chrstart": 55045459,
+  "chrstop": 55028490,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "142882802": {
+  "gene_id": "142882802",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nelusetta ayraudi",
+   "commonname": "Chinaman-leatherjacket",
+   "taxid": 303726
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027466056.1",
+  "chrstart": 5985618,
+  "chrstop": 5976605,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "141786109": {
+  "gene_id": "141786109",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Halichoeres trimaculatus",
+   "commonname": "threespot wrasse",
+   "taxid": 147232
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027437202.1",
+  "chrstart": 7271785,
+  "chrstop": 7277759,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "139373238": {
+  "gene_id": "139373238",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oncorhynchus clarkii lewisi",
+   "commonname": "westslope cutthroat trout",
+   "taxid": 490388
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "18",
+  "chraccver": "NC_092164.1",
+  "chrstart": 23988556,
+  "chrstop": 24013920,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "139223565": {
+  "gene_id": "139223565",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pempheris klunzingeri",
+   "commonname": "",
+   "taxid": 3127111
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_092035.1",
+  "chrstart": 6747810,
+  "chrstop": 6737233,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "137591380": {
+  "gene_id": "137591380",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Antennarius striatus",
+   "commonname": "striated frogfish",
+   "taxid": 241820
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_090799.1",
+  "chrstart": 9719117,
+  "chrstop": 9727937,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "134460418": {
+  "gene_id": "134460418",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Engraulis encrasicolus",
+   "commonname": "European anchovy",
+   "taxid": 184585
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "12",
+  "chraccver": "NC_085868.1",
+  "chrstart": 56493928,
+  "chrstop": 56512665,
+  "exoncount": 15,
+  "map_location": ""
+ },
+ "125001167": {
+  "gene_id": "125001167",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Mugil cephalus",
+   "commonname": "flathead mullet",
+   "taxid": 48193
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_061792.1",
+  "chrstart": 2149693,
+  "chrstop": 2139990,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "121506442": {
+  "gene_id": "121506442",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Cheilinus undulatus",
+   "commonname": "humphead wrasse",
+   "taxid": 241271
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_054888.1",
+  "chrstart": 9636340,
+  "chrstop": 9616220,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "120825202": {
+  "gene_id": "120825202",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gasterosteus aculeatus",
+   "commonname": "three-spined stickleback",
+   "taxid": 69293
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_135688.1",
+  "chrstart": 22793875,
+  "chrstop": 22806150,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "120522849": {
+  "gene_id": "120522849",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Polypterus senegalus",
+   "commonname": "gray bichir",
+   "taxid": 55291
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "GTO96_0012761, Zbed1_0",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|ZBED1 protein|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_053155.1",
+  "chrstart": 34037050,
+  "chrstop": 33425638,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "115415881": {
+  "gene_id": "115415881",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sphaeramia orbicularis",
+   "commonname": "orbiculate cardinalfish",
+   "taxid": 375764
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "zbed1",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked|zinc finger BED-type containing 1",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_021941463.1",
+  "chrstart": 336959,
+  "chrstop": 317128,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "113015881": {
+  "gene_id": "113015881",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Astatotilapia calliptera",
+   "commonname": "eastern happy",
+   "taxid": 8154
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_137443.1",
+  "chrstart": 49085368,
+  "chrstop": 49105298,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "109997748": {
+  "gene_id": "109997748",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Labrus bergylta",
+   "commonname": "ballan wrasse",
+   "taxid": 56723
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_089218.1",
+  "chrstart": 1653159,
+  "chrstop": 1642202,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "106574274": {
+  "gene_id": "106574274",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Salmo salar",
+   "commonname": "Atlantic salmon",
+   "taxid": 8030
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "16",
+  "chraccver": "NC_138306.1",
+  "chrstart": 67203059,
+  "chrstop": 67167936,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "129111762": {
+  "gene_id": "129111762",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Anoplopoma fimbria",
+   "commonname": "sablefish",
+   "taxid": 229290
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "22",
+  "chraccver": "NC_072470.1",
+  "chrstart": 12918198,
+  "chrstop": 12907205,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "118339869": {
+  "gene_id": "118339869",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Morone saxatilis",
+   "commonname": "striped sea-bass",
+   "taxid": 34816
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_023340206.1",
+  "chrstart": 1294402,
+  "chrstop": 1311351,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "112140219": {
+  "gene_id": "112140219",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oryzias melastigma",
+   "commonname": "Indian medaka",
+   "taxid": 30732
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG2",
+  "chraccver": "NC_050513.1",
+  "chrstart": 20374654,
+  "chrstop": 20370287,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "111233243": {
+  "gene_id": "111233243",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Seriola dumerili",
+   "commonname": "greater amberjack",
+   "taxid": 41447
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X-like|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_019174273.1",
+  "chrstart": 2902716,
+  "chrstop": 2889615,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "108902587": {
+  "gene_id": "108902587",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Lates calcarifer",
+   "commonname": "barramundi perch",
+   "taxid": 8187
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG7_2",
+  "chraccver": "NC_066854.1",
+  "chrstart": 13660867,
+  "chrstop": 13675861,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "103477331": {
+  "gene_id": "103477331",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Poecilia reticulata",
+   "commonname": "guppy",
+   "taxid": 8081
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_088831.1",
+  "chrstart": 1109769,
+  "chrstop": 1115010,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115547418": {
+  "gene_id": "115547418",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gadus morhua",
+   "commonname": "Atlantic cod",
+   "taxid": 8049
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "7",
+  "chraccver": "NC_044054.1",
+  "chrstart": 1709825,
+  "chrstop": 1720853,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "101168099": {
+  "gene_id": "101168099",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oryzias latipes",
+   "commonname": "Japanese medaka",
+   "taxid": 8090
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked|dehydrogenase/reductase SDR family member on chromosome X",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_136238.1",
+  "chrstart": 51535427,
+  "chrstop": 51539450,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "311282077": {
+  "gene_id": "311282077",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Rutilus rutilus",
+   "commonname": "roach minnow",
+   "taxid": 48668
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3HAL_006568",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_140210.1",
+  "chrstart": 29753701,
+  "chrstop": 29829911,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "311227998": {
+  "gene_id": "311227998",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Notolepis coatsorum",
+   "commonname": "Antarctic jonasfish",
+   "taxid": 948063
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3D3U_005343",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_140165.1",
+  "chrstart": 28077064,
+  "chrstop": 28041474,
+  "exoncount": 6,
+  "map_location": ""
+ },
+ "311112326": {
+  "gene_id": "311112326",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Coregonus lavaretus",
+   "commonname": "common whitefish",
+   "taxid": 59291
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3HA3_013724",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "38",
+  "chraccver": "NC_140025.1",
+  "chrstart": 6727132,
+  "chrstop": 6747660,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "311071255": {
+  "gene_id": "311071255",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Abramis brama",
+   "commonname": "common bream",
+   "taxid": 38527
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3HAY_005600",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_139964.1",
+  "chrstart": 40879596,
+  "chrstop": 40799776,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "310964776": {
+  "gene_id": "310964776",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Echiichthys vipera",
+   "commonname": "lesser weever",
+   "taxid": 94984
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3HD1_019777",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_139848.1",
+  "chrstart": 13573219,
+  "chrstop": 13555659,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "310814992": {
+  "gene_id": "310814992",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Argentina silus",
+   "commonname": "greater argentine",
+   "taxid": 446415
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3XIH_014069",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "14",
+  "chraccver": "NC_139668.1",
+  "chrstart": 1983879,
+  "chrstop": 1967888,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "310772967": {
+  "gene_id": "310772967",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Poromitra crassiceps",
+   "commonname": "crested bigscale",
+   "taxid": 88708
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3XIJ_002361",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_139625.1",
+  "chrstart": 12467562,
+  "chrstop": 12438019,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "310716034": {
+  "gene_id": "310716034",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Silurus aristotelis",
+   "commonname": "Aristotle's catfish",
+   "taxid": 933932
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3XIP_001230",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "20",
+  "chraccver": "NC_139593.1",
+  "chrstart": 7073942,
+  "chrstop": 7010617,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "309494626": {
+  "gene_id": "309494626",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Leuciscus leuciscus",
+   "commonname": "common dace",
+   "taxid": 58325
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC1HJS_020828",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_138727.1",
+  "chrstart": 33550541,
+  "chrstop": 33623503,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "308689027": {
+  "gene_id": "308689027",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Scardinius erythrophthalmus",
+   "commonname": "rudd",
+   "taxid": 58319
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC0LNX_009467",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_138223.1",
+  "chrstart": 28218017,
+  "chrstop": 28281002,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "308362695": {
+  "gene_id": "308362695",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sprattus sprattus",
+   "commonname": "European sprat",
+   "taxid": 196075
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC0HZM_002692",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_137922.1",
+  "chrstart": 27041943,
+  "chrstop": 27004285,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "308152524": {
+  "gene_id": "308152524",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nansenia antarctica",
+   "commonname": "",
+   "taxid": 443705
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC0LLS_003064",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_137688.1",
+  "chrstart": 79681297,
+  "chrstop": 79700318,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "307269839": {
+  "gene_id": "307269839",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Ammodytes marinus",
+   "commonname": "lesser sand-eel",
+   "taxid": 146480
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYT1N_021541",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_137228.1",
+  "chrstart": 14290812,
+  "chrstop": 14277563,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "307147646": {
+  "gene_id": "307147646",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Squalius cephalus",
+   "commonname": "European chub",
+   "taxid": 8284
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYTXD_003406",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_137123.1",
+  "chrstart": 31031516,
+  "chrstop": 30972690,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "307124337": {
+  "gene_id": "307124337",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gobio gobio",
+   "commonname": "gudgeon",
+   "taxid": 27704
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYTXG_007651",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_137099.1",
+  "chrstart": 37333039,
+  "chrstop": 37396058,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "307000298": {
+  "gene_id": "307000298",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Phoxinus phoxinus",
+   "commonname": "Eurasian minnow",
+   "taxid": 58324
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYS7Z_017081",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "6",
+  "chraccver": "NC_136881.1",
+  "chrstart": 25537579,
+  "chrstop": 25593755,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "306982214": {
+  "gene_id": "306982214",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gobius niger",
+   "commonname": "black goby",
+   "taxid": 85417
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYUVV_023021",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_136874.1",
+  "chrstart": 3144994,
+  "chrstop": 3130623,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "306897394": {
+  "gene_id": "306897394",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Barbatula barbatula",
+   "commonname": "stone loach",
+   "taxid": 135647
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYQJF_008608",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "8",
+  "chraccver": "NC_136771.1",
+  "chrstart": 12723002,
+  "chrstop": 12691005,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "306752983": {
+  "gene_id": "306752983",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Taurulus bubalis",
+   "commonname": "",
+   "taxid": 61643
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYCO2_020230",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "21",
+  "chraccver": "NC_136609.1",
+  "chrstart": 4200955,
+  "chrstop": 4190953,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "148369924": {
+  "gene_id": "148369924",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Urocampus carinirostris",
+   "commonname": "",
+   "taxid": 129916
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_142351.1",
+  "chrstart": 48732869,
+  "chrstop": 48747954,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "148079765": {
+  "gene_id": "148079765",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Callionymus lyra",
+   "commonname": "dragonet",
+   "taxid": 34785
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "5",
+  "chraccver": "NC_141822.1",
+  "chrstart": 22132551,
+  "chrstop": 22124395,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146990983": {
+  "gene_id": "146990983",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Trachurus japonicus",
+   "commonname": "Japanese jack mackerel",
+   "taxid": 83875
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_140908.1",
+  "chrstart": 13909560,
+  "chrstop": 13897497,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146492430": {
+  "gene_id": "146492430",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Neolamprologus multifasciatus",
+   "commonname": "",
+   "taxid": 420107
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_140460.1",
+  "chrstart": 42968050,
+  "chrstop": 42988002,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146260893": {
+  "gene_id": "146260893",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hypomesus nipponensis",
+   "commonname": "Japanese smelt",
+   "taxid": 182223
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "12",
+  "chraccver": "NC_140372.1",
+  "chrstart": 8135019,
+  "chrstop": 8123023,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "144512600": {
+  "gene_id": "144512600",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sander vitreus",
+   "commonname": "walleye",
+   "taxid": 283036
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_135878.1",
+  "chrstart": 16367512,
+  "chrstop": 16363101,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "144077303": {
+  "gene_id": "144077303",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Stigmatopora argus",
+   "commonname": "spotted pipefish",
+   "taxid": 161581
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_135387.1",
+  "chrstart": 17654971,
+  "chrstop": 17659452,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "143753929": {
+  "gene_id": "143753929",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Siphateles boraxobius",
+   "commonname": "Borax Lake chub",
+   "taxid": 180520
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027508908.1",
+  "chrstart": 16972522,
+  "chrstop": 16904079,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "143484067": {
+  "gene_id": "143484067",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Brachyhypopomus gauderio",
+   "commonname": "",
+   "taxid": 698409
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "20",
+  "chraccver": "NC_135230.1",
+  "chrstart": 12005896,
+  "chrstop": 11965038,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "142992510": {
+  "gene_id": "142992510",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Genypterus blacodes",
+   "commonname": "pink cusk-eel",
+   "taxid": 154954
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027466816.1",
+  "chrstart": 758282,
+  "chrstop": 767734,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "141337010": {
+  "gene_id": "141337010",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Garra rufa",
+   "commonname": "",
+   "taxid": 137080
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "6",
+  "chraccver": "NC_133366.1",
+  "chrstart": 24822699,
+  "chrstop": 24739196,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "140535797": {
+  "gene_id": "140535797",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Salminus brasiliensis",
+   "commonname": "dorado",
+   "taxid": 930266
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "15",
+  "chraccver": "NC_132892.1",
+  "chrstart": 26276664,
+  "chrstop": 26348892,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "140365083": {
+  "gene_id": "140365083",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Eucyclogobius newberryi",
+   "commonname": "tidewater goby",
+   "taxid": 166745
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027315814.1",
+  "chrstart": 124709,
+  "chrstop": 147053,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "140289876": {
+  "gene_id": "140289876",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Leuresthes tenuis",
+   "commonname": "California grunion",
+   "taxid": 355514
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027325355.1",
+  "chrstart": 37567139,
+  "chrstop": 37548262,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "137794244": {
+  "gene_id": "137794244",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Clinocottus analis",
+   "commonname": "woolly sculpin",
+   "taxid": 304258
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027175976.1",
+  "chrstart": 9887705,
+  "chrstop": 9899579,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "137176904": {
+  "gene_id": "137176904",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Thunnus thynnus",
+   "commonname": "Atlantic bluefin tuna",
+   "taxid": 8237
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_089540.1",
+  "chrstart": 2257007,
+  "chrstop": 2276489,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "137073185": {
+  "gene_id": "137073185",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pseudorasbora parva",
+   "commonname": "stone moroko",
+   "taxid": 51549
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "4",
+  "chraccver": "NC_090175.1",
+  "chrstart": 26369630,
+  "chrstop": 26283017,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "137032345": {
+  "gene_id": "137032345",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Chanodichthys erythropterus",
+   "commonname": "predatory carp",
+   "taxid": 933992
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "12",
+  "chraccver": "NC_090232.1",
+  "chrstart": 29128083,
+  "chrstop": 29171722,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "136965769": {
+  "gene_id": "136965769",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Osmerus mordax",
+   "commonname": "rainbow smelt",
+   "taxid": 8014
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "22",
+  "chraccver": "NC_090071.1",
+  "chrstart": 6558573,
+  "chrstop": 6546682,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "136687189": {
+  "gene_id": "136687189",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hoplias malabaricus",
+   "commonname": "trahira",
+   "taxid": 27720
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_089801.1",
+  "chrstart": 69932747,
+  "chrstop": 69864137,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "135543558": {
+  "gene_id": "135543558",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oncorhynchus masou masou",
+   "commonname": "cherry salmon",
+   "taxid": 90313
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "7",
+  "chraccver": "NC_088218.1",
+  "chrstart": 24388595,
+  "chrstop": 24412731,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "134126952": {
+  "gene_id": "134126952",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pungitius pungitius",
+   "commonname": "ninespine stickleback",
+   "taxid": 134920
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_084902.1",
+  "chrstart": 22120595,
+  "chrstop": 22122967,
+  "exoncount": 2,
+  "map_location": ""
+ },
+ "134007407": {
+  "gene_id": "134007407",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Osmerus eperlanus",
+   "commonname": "European smelt",
+   "taxid": 29151
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "21",
+  "chraccver": "NC_085038.1",
+  "chrstart": 6112175,
+  "chrstop": 6098075,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "133976565": {
+  "gene_id": "133976565",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Scomber scombrus",
+   "commonname": "Atlantic mackerel",
+   "taxid": 13677
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_084993.1",
+  "chrstart": 14634269,
+  "chrstop": 14620833,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "133654070": {
+  "gene_id": "133654070",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Entelurus aequoreus",
+   "commonname": "snake pipefish",
+   "taxid": 161455
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG07",
+  "chraccver": "NC_084737.1",
+  "chrstart": 56854557,
+  "chrstop": 56826188,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "133617861": {
+  "gene_id": "133617861",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nerophis lumbriciformis",
+   "commonname": "worm pipefish",
+   "taxid": 546530
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG01",
+  "chraccver": "NC_084548.2",
+  "chrstart": 26417554,
+  "chrstop": 26440624,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "133555167": {
+  "gene_id": "133555167",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nerophis ophidion",
+   "commonname": "straightnose pipefish",
+   "taxid": 159077
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG06",
+  "chraccver": "NC_084616.1",
+  "chrstart": 68526565,
+  "chrstop": 68486036,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "133116533": {
+  "gene_id": "133116533",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Conger conger",
+   "commonname": "European conger",
+   "taxid": 82655
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "17",
+  "chraccver": "NC_083776.1",
+  "chrstart": 34794072,
+  "chrstop": 34861950,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "132959263": {
+  "gene_id": "132959263",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Labrus mixtus",
+   "commonname": "cuckoo wrasse",
+   "taxid": 508554
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_083635.1",
+  "chrstart": 12432935,
+  "chrstop": 12442834,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "132866296": {
+  "gene_id": "132866296",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Neoarius graeffei",
+   "commonname": "lesser salmon catfish",
+   "taxid": 443677
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "18",
+  "chraccver": "NC_083586.1",
+  "chrstart": 53201434,
+  "chrstop": 53338315,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "132839227": {
+  "gene_id": "132839227",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Tachysurus vachellii",
+   "commonname": "",
+   "taxid": 175792
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_083483.1",
+  "chrstart": 12792928,
+  "chrstop": 12838613,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "132143735": {
+  "gene_id": "132143735",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Carassius carassius",
+   "commonname": "crucian carp",
+   "taxid": 217509
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "7",
+  "chraccver": "NC_081761.1",
+  "chrstart": 23135518,
+  "chrstop": 23171198,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "131544931": {
+  "gene_id": "131544931",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Onychostoma macrolepis",
+   "commonname": "",
+   "taxid": 369639
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "G5714_000709",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "01",
+  "chraccver": "NC_081155.1",
+  "chrstart": 24228882,
+  "chrstop": 24177330,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "131347011": {
+  "gene_id": "131347011",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hemibagrus wyckioides",
+   "commonname": "",
+   "taxid": 337641
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "KOW79_020819",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG26",
+  "chraccver": "NC_080735.1",
+  "chrstart": 16028648,
+  "chrstop": 16075640,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "131104910": {
+  "gene_id": "131104910",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Doryrhamphus excisus",
+   "commonname": "bluestripe pipefish",
+   "taxid": 161450
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG15",
+  "chraccver": "NC_136371.1",
+  "chrstart": 14899184,
+  "chrstop": 14892023,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "130552388": {
+  "gene_id": "130552388",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Triplophysa rosa",
+   "commonname": "",
+   "taxid": 992332
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "IRJ41_021683",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG4",
+  "chraccver": "NC_079893.1",
+  "chrstart": 18836927,
+  "chrstop": 18890441,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "130410687": {
+  "gene_id": "130410687",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Triplophysa dalaica",
+   "commonname": "",
+   "taxid": 1582913
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_079543.1",
+  "chrstart": 13408220,
+  "chrstop": 13378157,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "130229435": {
+  "gene_id": "130229435",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Danio aesculapii",
+   "commonname": "",
+   "taxid": 1142201
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_079435.1",
+  "chrstart": 27393288,
+  "chrstop": 27285730,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "130204411": {
+  "gene_id": "130204411",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pseudoliparis swirei",
+   "commonname": "",
+   "taxid": 2059687
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "14",
+  "chraccver": "NC_079401.1",
+  "chrstart": 10950993,
+  "chrstop": 10961775,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "130087887": {
+  "gene_id": "130087887",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Rhinichthys klamathensis goyatoka",
+   "commonname": "",
+   "taxid": 3034132
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_026606649.1",
+  "chrstart": 9646396,
+  "chrstop": 9728463,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "128601914": {
+  "gene_id": "128601914",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Ictalurus furcatus",
+   "commonname": "blue catfish",
+   "taxid": 66913
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "26",
+  "chraccver": "NC_071280.1",
+  "chrstart": 15593914,
+  "chrstop": 15627987,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "128507095": {
+  "gene_id": "128507095",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Clarias gariepinus",
+   "commonname": "North African catfish",
+   "taxid": 13013
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "18",
+  "chraccver": "NC_071117.1",
+  "chrstart": 11658195,
+  "chrstop": 11611068,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "128354479": {
+  "gene_id": "128354479",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Scomber japonicus",
+   "commonname": "chub mackerel",
+   "taxid": 13676
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_070601.1",
+  "chrstart": 16429818,
+  "chrstop": 16416003,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "127949285": {
+  "gene_id": "127949285",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Carassius gibelio",
+   "commonname": "silver crucian carp",
+   "taxid": 101364
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "B1",
+  "chraccver": "NC_068396.1",
+  "chrstart": 21106881,
+  "chrstop": 21152784,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "127643505": {
+  "gene_id": "127643505",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Xyrauchen texanus",
+   "commonname": "razorback sucker",
+   "taxid": 154827
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "5",
+  "chraccver": "NC_068280.1",
+  "chrstart": 20543537,
+  "chrstop": 20497317,
+  "exoncount": 5,
+  "map_location": ""
+ },
+ "127516452": {
+  "gene_id": "127516452",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Ctenopharyngodon idella",
+   "commonname": "grass carp",
+   "taxid": 7959
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_067220.1",
+  "chrstart": 28911278,
+  "chrstop": 28956758,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "127444847": {
+  "gene_id": "127444847",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Myxocyprinus asiaticus",
+   "commonname": "Chinese sucker",
+   "taxid": 70543
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "8",
+  "chraccver": "NC_059351.1",
+  "chrstart": 32463295,
+  "chrstop": 32558350,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "127168298": {
+  "gene_id": "127168298",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Labeo rohita",
+   "commonname": "rohu",
+   "taxid": 84645
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "H4Q32_005130",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|Dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_066869.1",
+  "chrstart": 27797399,
+  "chrstop": 27744064,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "125709482": {
+  "gene_id": "125709482",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Brienomyrus brachyistius",
+   "commonname": "",
+   "taxid": 42636
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "16",
+  "chraccver": "NC_064548.1",
+  "chrstart": 6575589,
+  "chrstop": 6616244,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "125272251": {
+  "gene_id": "125272251",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Megalobrama amblycephala",
+   "commonname": "Wuchang bream",
+   "taxid": 75352
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG7",
+  "chraccver": "NC_063050.1",
+  "chrstart": 29823299,
+  "chrstop": 29882481,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "124474817": {
+  "gene_id": "124474817",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hypomesus transpacificus",
+   "commonname": "",
+   "taxid": 137520
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "12",
+  "chraccver": "NC_061071.1",
+  "chrstart": 2684062,
+  "chrstop": 2670052,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "124378130": {
+  "gene_id": "124378130",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Silurus meridionalis",
+   "commonname": "",
+   "taxid": 175797
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "HF521_012779",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_060907.1",
+  "chrstart": 7107876,
+  "chrstop": 7061351,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "122976581": {
+  "gene_id": "122976581",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Thunnus albacares",
+   "commonname": "yellowfin tuna",
+   "taxid": 8236
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_058129.1",
+  "chrstart": 2189771,
+  "chrstop": 2207319,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "122341772": {
+  "gene_id": "122341772",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Puntigrus tetrazona",
+   "commonname": "Sumatra barb",
+   "taxid": 1606681
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_056699.1",
+  "chrstart": 30873882,
+  "chrstop": 30913849,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "121940874": {
+  "gene_id": "121940874",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Plectropomus leopardus",
+   "commonname": "leopard coralgrouper",
+   "taxid": 160734
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_142199.1",
+  "chrstart": 17743886,
+  "chrstop": 17761056,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "121892217": {
+  "gene_id": "121892217",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Thunnus maccoyii",
+   "commonname": "southern bluefin tuna",
+   "taxid": 8240
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_056556.1",
+  "chrstart": 18242082,
+  "chrstop": 18223336,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "121627475": {
+  "gene_id": "121627475",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Chelmon rostratus",
+   "commonname": "copperband butterflyfish",
+   "taxid": 109905
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_055681.1",
+  "chrstart": 13496352,
+  "chrstop": 13479279,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "121178168": {
+  "gene_id": "121178168",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Toxotes jaculatrix",
+   "commonname": "banded archerfish",
+   "taxid": 941984
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_054417.1",
+  "chrstart": 11560072,
+  "chrstop": 11569286,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "120461402": {
+  "gene_id": "120461402",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pimephales promelas",
+   "commonname": "fathead minnow",
+   "taxid": 90988
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "F2P79_017980",
+  "otherdesignations": "polyprenol dehydrogenase|NAD(P)-binding Rossmann-fold superfamily protein|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "6",
+  "chraccver": "NC_142774.1",
+  "chrstart": 16865341,
+  "chrstop": 16780690,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "119015373": {
+  "gene_id": "119015373",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Acanthopagrus latus",
+   "commonname": "yellowfin seabream",
+   "taxid": 8177
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_051062.1",
+  "chrstart": 2901289,
+  "chrstop": 2912979,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "118803054": {
+  "gene_id": "118803054",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Colossoma macropomum",
+   "commonname": "tambaqui",
+   "taxid": 42526
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_023495818.1",
+  "chrstart": 225817,
+  "chrstop": 149626,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "118785645": {
+  "gene_id": "118785645",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Megalops cyprinoides",
+   "commonname": "Indo-Pacific tarpon",
+   "taxid": 118141
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "11",
+  "chraccver": "NC_050593.1",
+  "chrstart": 20884347,
+  "chrstop": 20948820,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "118363725": {
+  "gene_id": "118363725",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oncorhynchus keta",
+   "commonname": "chum salmon",
+   "taxid": 8018
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "30",
+  "chraccver": "NC_068450.1",
+  "chrstart": 53561588,
+  "chrstop": 53529554,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "118303471": {
+  "gene_id": "118303471",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Scophthalmus maximus",
+   "commonname": "turbot",
+   "taxid": 52904
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_061515.1",
+  "chrstart": 24717149,
+  "chrstop": 24730926,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117939521": {
+  "gene_id": "117939521",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Etheostoma cragini",
+   "commonname": "Arkansas darter",
+   "taxid": 417921
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_048430.1",
+  "chrstart": 13356523,
+  "chrstop": 13361409,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117381577": {
+  "gene_id": "117381577",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Periophthalmus magnuspinnatus",
+   "commonname": "",
+   "taxid": 409849
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_047127.1",
+  "chrstart": 18816752,
+  "chrstop": 18804235,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "116674053": {
+  "gene_id": "116674053",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Etheostoma spectabile",
+   "commonname": "orangethroat darter",
+   "taxid": 54343
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "FQN60_006777",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_045756.1",
+  "chrstart": 9792106,
+  "chrstop": 9799117,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "116061884": {
+  "gene_id": "116061884",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sander lucioperca",
+   "commonname": "pikeperch",
+   "taxid": 283035
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_050196.1",
+  "chrstart": 19449357,
+  "chrstop": 19444851,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115817286": {
+  "gene_id": "115817286",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Chanos chanos",
+   "commonname": "milkfish",
+   "taxid": 29144
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "7",
+  "chraccver": "NC_044501.1",
+  "chrstart": 11258244,
+  "chrstop": 11281510,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115385038": {
+  "gene_id": "115385038",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Salarias fasciatus",
+   "commonname": "jewelled blenny",
+   "taxid": 181472
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_021941374.1",
+  "chrstart": 2138993,
+  "chrstop": 2129986,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "114790426": {
+  "gene_id": "114790426",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Denticeps clupeoides",
+   "commonname": "denticle herring",
+   "taxid": 299321
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "5",
+  "chraccver": "NC_041711.1",
+  "chrstart": 19735599,
+  "chrstop": 19712086,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "114650939": {
+  "gene_id": "114650939",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Erpetoichthys calabaricus",
+   "commonname": "reedfish",
+   "taxid": 27687
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "4",
+  "chraccver": "NC_041397.2",
+  "chrstart": 288290549,
+  "chrstop": 288734306,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "114551153": {
+  "gene_id": "114551153",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Perca flavescens",
+   "commonname": "yellow perch",
+   "taxid": 8167
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "EPR50_G00241530",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_041354.1",
+  "chrstart": 18746006,
+  "chrstop": 18738268,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "114429362": {
+  "gene_id": "114429362",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Parambassis ranga",
+   "commonname": "Indian glassy fish",
+   "taxid": 210632
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027633988.1",
+  "chrstart": 12873,
+  "chrstop": 20644,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "113652583": {
+  "gene_id": "113652583",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Tachysurus fulvidraco",
+   "commonname": "yellow catfish",
+   "taxid": 1234273
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "18",
+  "chraccver": "NC_062535.1",
+  "chrstart": 14339788,
+  "chrstop": 14388633,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "113577526": {
+  "gene_id": "113577526",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Electrophorus electricus",
+   "commonname": "electric eel",
+   "taxid": 8005
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "AB5993_005296",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "18",
+  "chraccver": "NC_137514.1",
+  "chrstart": 8004206,
+  "chrstop": 7966873,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "113537737": {
+  "gene_id": "113537737",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pangasianodon hypophthalmus",
+   "commonname": "striped catfish",
+   "taxid": 310915
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "PHYPO_G00154040",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "26",
+  "chraccver": "NC_069735.1",
+  "chrstart": 13509551,
+  "chrstop": 13550486,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "113044285": {
+  "gene_id": "113044285",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Carassius auratus",
+   "commonname": "goldfish",
+   "taxid": 7957
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "26",
+  "chraccver": "NC_039268.1",
+  "chrstart": 9740391,
+  "chrstop": 9696783,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "111670320": {
+  "gene_id": "111670320",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Seriola lalandi dorsalis",
+   "commonname": "",
+   "taxid": 1841481
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_019525403.1",
+  "chrstart": 2149869,
+  "chrstop": 2138643,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "111587285": {
+  "gene_id": "111587285",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Amphiprion ocellaris",
+   "commonname": "clown anemonefish",
+   "taxid": 80972
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_072789.1",
+  "chrstart": 21944131,
+  "chrstop": 21971337,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "110968362": {
+  "gene_id": "110968362",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Acanthochromis polyacanthus",
+   "commonname": "spiny chromis",
+   "taxid": 80966
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "22",
+  "chraccver": "NC_067134.1",
+  "chrstart": 11760161,
+  "chrstop": 11741427,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "110495900": {
+  "gene_id": "110495900",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oncorhynchus mykiss",
+   "commonname": "rainbow trout",
+   "taxid": 8022
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "ACXN1A_008037",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "18",
+  "chraccver": "NC_143039.1",
+  "chrstart": 32859304,
+  "chrstop": 32891275,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "110161071": {
+  "gene_id": "110161071",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Boleophthalmus pectinirostris",
+   "commonname": "great blue-spotted mudskipper",
+   "taxid": 150288
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "NL108_012132",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_026570994.1",
+  "chrstart": 19485619,
+  "chrstop": 19504358,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "108920426": {
+  "gene_id": "108920426",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Scleropages formosus",
+   "commonname": "Asian bonytongue",
+   "taxid": 113540
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked|dehydrogenase/reductase SDR family member on chromosome X",
+  "summary": "",
+  "chrloc": "14",
+  "chraccver": "NC_041819.1",
+  "chrstart": 6592946,
+  "chrstop": 6620333,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "108437760": {
+  "gene_id": "108437760",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pygocentrus nattereri",
+   "commonname": "red-bellied piranha",
+   "taxid": 42514
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "12",
+  "chraccver": "NC_051222.1",
+  "chrstart": 24981575,
+  "chrstop": 25060737,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "102775859": {
+  "gene_id": "102775859",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Neolamprologus brichardi",
+   "commonname": "",
+   "taxid": 32507
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_142125.1",
+  "chrstart": 43861376,
+  "chrstop": 43882400,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "310940989": {
+  "gene_id": "310940989",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Microchirus variegatus",
+   "commonname": "thickback sole",
+   "taxid": 90074
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC3HDZ_016857",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "19",
+  "chraccver": "NC_139820.1",
+  "chrstart": 12427021,
+  "chrstop": 12405200,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "308309382": {
+  "gene_id": "308309382",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nannobrachium achirus",
+   "commonname": "lantern fish",
+   "taxid": 473322
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC0H0F_029484",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_137831.1",
+  "chrstart": 4022381,
+  "chrstop": 4010789,
+  "exoncount": 6,
+  "map_location": ""
+ },
+ "308147621": {
+  "gene_id": "308147621",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Blennius ocellaris",
+   "commonname": "butterfly blenny",
+   "taxid": 195075
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC0HYY_019060",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_137673.1",
+  "chrstart": 1316124,
+  "chrstop": 1306998,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "308127956": {
+  "gene_id": "308127956",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Lipophrys pholis",
+   "commonname": "shanny",
+   "taxid": 56720
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "AC0HYP_021639",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": null,
+  "chraccver": null,
+  "chrstart": null,
+  "chrstop": null,
+  "exoncount": null,
+  "map_location": ""
+ },
+ "307091657": {
+  "gene_id": "307091657",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pollachius pollachius",
+   "commonname": "pollack",
+   "taxid": 185739
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYTXZ_021360",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": null,
+  "chraccver": null,
+  "chrstart": null,
+  "chrstop": null,
+  "exoncount": null,
+  "map_location": ""
+ },
+ "306917351": {
+  "gene_id": "306917351",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Electrona antarctica",
+   "commonname": "",
+   "taxid": 206093
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYT1W_005032",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_136803.1",
+  "chrstart": 16401320,
+  "chrstop": 16466777,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "306774082": {
+  "gene_id": "306774082",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Telmatherina bonti",
+   "commonname": "",
+   "taxid": 446457
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "ACYQCM_019883",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_136633.1",
+  "chrstart": 10404103,
+  "chrstop": 10375978,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "148903806": {
+  "gene_id": "148903806",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hippocampus bargibanti",
+   "commonname": "pygmy seahorse",
+   "taxid": 240838
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "LG01",
+  "chraccver": "NC_142734.1",
+  "chrstart": 29347745,
+  "chrstop": 29339369,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "148427514": {
+  "gene_id": "148427514",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hippichthys cyanospilos",
+   "commonname": "blue-spotted pipefish",
+   "taxid": 670488
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_142370.1",
+  "chrstart": 14777412,
+  "chrstop": 14769079,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "148402144": {
+  "gene_id": "148402144",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Syngnathus floridae",
+   "commonname": "dusky pipefish",
+   "taxid": 161585
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_142414.1",
+  "chrstart": 15667067,
+  "chrstop": 15658328,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "148340296": {
+  "gene_id": "148340296",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Idiotropiscis lumnitzeri",
+   "commonname": "Sydney's pygmy pipehorse",
+   "taxid": 642998
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_142393.1",
+  "chrstart": 20504222,
+  "chrstop": 20512232,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "147303041": {
+  "gene_id": "147303041",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Aulonocara sp. 'chitande type north' Nkhata Bay",
+   "commonname": "",
+   "taxid": 3705843
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_141365.1",
+  "chrstart": 52589767,
+  "chrstop": 52610042,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "147233235": {
+  "gene_id": "147233235",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Fistularia commersonii",
+   "commonname": "bluespotted cornetfish",
+   "taxid": 215343
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "6",
+  "chraccver": "NC_141289.1",
+  "chrstart": 6486299,
+  "chrstop": 6498097,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "147210444": {
+  "gene_id": "147210444",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hippocampus guttulatus",
+   "commonname": "long-snouted seahorse",
+   "taxid": 109282
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_141261.1",
+  "chrstart": 13058966,
+  "chrstop": 13066392,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "147178718": {
+  "gene_id": "147178718",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Leptonotus elevatus",
+   "commonname": "pipefish",
+   "taxid": 1095086
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_141240.1",
+  "chrstart": 19634400,
+  "chrstop": 19645224,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "147153891": {
+  "gene_id": "147153891",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Filicampus tigris",
+   "commonname": "",
+   "taxid": 1914718
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_141217.1",
+  "chrstart": 36248448,
+  "chrstop": 36237667,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "147062108": {
+  "gene_id": "147062108",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Syngnathus leptorhynchus",
+   "commonname": "bay pipefish",
+   "taxid": 161587
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_141195.1",
+  "chrstart": 14868850,
+  "chrstop": 14874500,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146682267": {
+  "gene_id": "146682267",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Copadichromis virginalis",
+   "commonname": "",
+   "taxid": 163618
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_140639.1",
+  "chrstart": 53267203,
+  "chrstop": 53288043,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146642966": {
+  "gene_id": "146642966",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Rhamphochromis longiceps",
+   "commonname": "tigerfish",
+   "taxid": 304217
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_140578.1",
+  "chrstart": 48142173,
+  "chrstop": 48166318,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146609017": {
+  "gene_id": "146609017",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Diplotaxodon limnothrissa",
+   "commonname": "",
+   "taxid": 163623
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_140617.1",
+  "chrstart": 49696529,
+  "chrstop": 49718876,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146548384": {
+  "gene_id": "146548384",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Mchenga conophoros",
+   "commonname": "",
+   "taxid": 35575
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_140547.1",
+  "chrstart": 54012746,
+  "chrstop": 54034311,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146360749": {
+  "gene_id": "146360749",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Perissodus microlepis",
+   "commonname": "",
+   "taxid": 32509
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_140482.1",
+  "chrstart": 3521295,
+  "chrstop": 3544264,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "146304476": {
+  "gene_id": "146304476",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Lutjanus erythropterus",
+   "commonname": "crimson snapper",
+   "taxid": 211835
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_139340.1",
+  "chrstart": 1310387,
+  "chrstop": 1325886,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "144198830": {
+  "gene_id": "144198830",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Stigmatopora nigra",
+   "commonname": "wide-bodied pipefish",
+   "taxid": 161582
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_135508.1",
+  "chrstart": 7069962,
+  "chrstop": 7074708,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "144063064": {
+  "gene_id": "144063064",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Vanacampus margaritifer",
+   "commonname": "mother-of-pearl pipefish",
+   "taxid": 642989
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_135432.1",
+  "chrstart": 23260854,
+  "chrstop": 23251141,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "144014520": {
+  "gene_id": "144014520",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Festucalex cinctus",
+   "commonname": "girdled pipefish",
+   "taxid": 1073243
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_135412.1",
+  "chrstart": 30648889,
+  "chrstop": 30639555,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "143316124": {
+  "gene_id": "143316124",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Chaetodon auriga",
+   "commonname": "threadfin butterflyfish",
+   "taxid": 39042
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_135096.1",
+  "chrstart": 8829501,
+  "chrstop": 8841506,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "143142150": {
+  "gene_id": "143142150",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Alosa pseudoharengus",
+   "commonname": "alewife",
+   "taxid": 34774
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027468689.1",
+  "chrstart": 4439922,
+  "chrstop": 4465517,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "142952704": {
+  "gene_id": "142952704",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Anarhichas minor",
+   "commonname": "spotted wolffish",
+   "taxid": 65739
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027466464.1",
+  "chrstart": 3987744,
+  "chrstop": 3974981,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "142391933": {
+  "gene_id": "142391933",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Odontesthes bonariensis",
+   "commonname": "pejerrey",
+   "taxid": 219752
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "11",
+  "chraccver": "NC_134516.1",
+  "chrstart": 37642451,
+  "chrstop": 37673920,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "141763260": {
+  "gene_id": "141763260",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sebastes fasciatus",
+   "commonname": "Acadian redfish",
+   "taxid": 394691
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_133818.1",
+  "chrstart": 14076661,
+  "chrstop": 14063722,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "140992262": {
+  "gene_id": "140992262",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pagrus major",
+   "commonname": "red seabream",
+   "taxid": 143350
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_133238.1",
+  "chrstart": 6086972,
+  "chrstop": 6106734,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "139913947": {
+  "gene_id": "139913947",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Centroberyx gerrardi",
+   "commonname": "bight redfish",
+   "taxid": 166262
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "21",
+  "chraccver": "NC_136017.1",
+  "chrstart": 16771492,
+  "chrstop": 16791308,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "139651541": {
+  "gene_id": "139651541",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Centroberyx affinis",
+   "commonname": "redfish",
+   "taxid": 166261
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027280100.1",
+  "chrstart": 103371,
+  "chrstop": 125182,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "139609728": {
+  "gene_id": "139609728",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Trachinotus anak",
+   "commonname": "oyster pompano",
+   "taxid": 443729
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027273877.1",
+  "chrstart": 14252407,
+  "chrstop": 14270967,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "139328006": {
+  "gene_id": "139328006",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Chaetodon trifascialis",
+   "commonname": "chevron butterflyfish",
+   "taxid": 109706
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_092079.1",
+  "chrstart": 6927578,
+  "chrstop": 6916770,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "139306833": {
+  "gene_id": "139306833",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Enoplosus armatus",
+   "commonname": "",
+   "taxid": 215367
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_092203.1",
+  "chrstart": 557656,
+  "chrstop": 545813,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "138635239": {
+  "gene_id": "138635239",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Brachyistius frenatus",
+   "commonname": "kelp perch",
+   "taxid": 100188
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027210896.1",
+  "chrstart": 148999,
+  "chrstop": 131938,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "138603695": {
+  "gene_id": "138603695",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Semicossyphus pulcher",
+   "commonname": "",
+   "taxid": 241346
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027211698.1",
+  "chrstart": 6350648,
+  "chrstop": 6361369,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "138213912": {
+  "gene_id": "138213912",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Embiotoca jacksoni",
+   "commonname": "black perch",
+   "taxid": 100190
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_027185420.1",
+  "chrstart": 275073,
+  "chrstop": 253479,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "137911990": {
+  "gene_id": "137911990",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Brachionichthys hirsutus",
+   "commonname": "",
+   "taxid": 412623
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_090920.1",
+  "chrstart": 4665479,
+  "chrstop": 4658798,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "137108520": {
+  "gene_id": "137108520",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Channa argus",
+   "commonname": "northern snakehead",
+   "taxid": 215402
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "Q8A73_022906",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_090219.1",
+  "chrstart": 379664,
+  "chrstop": 360967,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "135241126": {
+  "gene_id": "135241126",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Anguilla rostrata",
+   "commonname": "American eel",
+   "taxid": 7938
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "15",
+  "chraccver": "NC_057947.1",
+  "chrstart": 19048284,
+  "chrstop": 19119520,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "134860769": {
+  "gene_id": "134860769",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Eleginops maclovinus",
+   "commonname": "Patagonian blennie",
+   "taxid": 56733
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_086372.1",
+  "chrstart": 4920708,
+  "chrstop": 4900072,
+  "exoncount": 12,
+  "map_location": ""
+ },
+ "134620025": {
+  "gene_id": "134620025",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pelmatolapia mariae",
+   "commonname": "spotted tilapia",
+   "taxid": 158779
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_086246.1",
+  "chrstart": 5167957,
+  "chrstop": 5147842,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "134329316": {
+  "gene_id": "134329316",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Trichomycterus rosablanca",
+   "commonname": "",
+   "taxid": 2290929
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "15",
+  "chraccver": "NC_086002.1",
+  "chrstart": 10635188,
+  "chrstop": 10586564,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "134071358": {
+  "gene_id": "134071358",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sardina pilchardus",
+   "commonname": "European sardine",
+   "taxid": 27697
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_085016.1",
+  "chrstart": 4352320,
+  "chrstop": 4323149,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "133933767": {
+  "gene_id": "133933767",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Platichthys flesus",
+   "commonname": "European flounder",
+   "taxid": 8260
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "22",
+  "chraccver": "NC_084966.1",
+  "chrstart": 8465501,
+  "chrstop": 8430441,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "133509209": {
+  "gene_id": "133509209",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Syngnathoides biaculeatus",
+   "commonname": "alligator pipefish",
+   "taxid": 300417
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_084641.1",
+  "chrstart": 15066211,
+  "chrstop": 15079192,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "133483290": {
+  "gene_id": "133483290",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Phyllopteryx taeniolatus",
+   "commonname": "common seadragon",
+   "taxid": 161469
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_084502.1",
+  "chrstart": 26768016,
+  "chrstop": 26781954,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "133425151": {
+  "gene_id": "133425151",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Cololabis saira",
+   "commonname": "Pacific saury",
+   "taxid": 129043
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_084610.1",
+  "chrstart": 23997824,
+  "chrstop": 23987811,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "133409177": {
+  "gene_id": "133409177",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Phycodurus eques",
+   "commonname": "leafy seadragon",
+   "taxid": 693459
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_084525.1",
+  "chrstart": 21289804,
+  "chrstop": 21302374,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "133150176": {
+  "gene_id": "133150176",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Syngnathus typhle",
+   "commonname": "broad-nosed pipefish",
+   "taxid": 161592
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG2",
+  "chraccver": "NC_083739.1",
+  "chrstart": 12291227,
+  "chrstop": 12271719,
+  "exoncount": 11,
+  "map_location": ""
+ },
+ "132996640": {
+  "gene_id": "132996640",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Limanda limanda",
+   "commonname": "common dab",
+   "taxid": 27771
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_083658.1",
+  "chrstart": 9346807,
+  "chrstop": 9336141,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "131963077": {
+  "gene_id": "131963077",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Centropristis striata",
+   "commonname": "black sea bass",
+   "taxid": 184440
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_081540.1",
+  "chrstart": 17870884,
+  "chrstop": 17852994,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "131455391": {
+  "gene_id": "131455391",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Solea solea",
+   "commonname": "common sole",
+   "taxid": 90069
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_081135.1",
+  "chrstart": 16036792,
+  "chrstop": 16062067,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "130912119": {
+  "gene_id": "130912119",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Corythoichthys intestinalis",
+   "commonname": "scribbled pipefish",
+   "taxid": 161448
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_080396.1",
+  "chrstart": 44399347,
+  "chrstop": 44406219,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "130522601": {
+  "gene_id": "130522601",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Takifugu flavidus",
+   "commonname": "sansaifugu",
+   "taxid": 433684
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "D4764_03G0012420",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|Dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_079522.1",
+  "chrstart": 17576400,
+  "chrstop": 17567772,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "130385388": {
+  "gene_id": "130385388",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gadus chalcogrammus",
+   "commonname": "walleye pollock",
+   "taxid": 1042646
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "7",
+  "chraccver": "NC_079418.1",
+  "chrstart": 731115,
+  "chrstop": 745728,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "130177593": {
+  "gene_id": "130177593",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Seriola aureovittata",
+   "commonname": "",
+   "taxid": 2871759
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "11",
+  "chraccver": "NC_079374.1",
+  "chrstart": 17674947,
+  "chrstop": 17719149,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "130131488": {
+  "gene_id": "130131488",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Lampris incognitus",
+   "commonname": "smalleye Pacific opah",
+   "taxid": 2546036
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "21",
+  "chraccver": "NC_079231.1",
+  "chrstart": 14184150,
+  "chrstop": 14161885,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "129194937": {
+  "gene_id": "129194937",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Dunckerocampus dactyliophorus",
+   "commonname": "ringed pipefish",
+   "taxid": 161453
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_072819.1",
+  "chrstart": 9896750,
+  "chrstop": 9913824,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "128752725": {
+  "gene_id": "128752725",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Synchiropus splendidus",
+   "commonname": "mandarinfish",
+   "taxid": 270530
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_071334.1",
+  "chrstart": 42965229,
+  "chrstop": 42976098,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "128431186": {
+  "gene_id": "128431186",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pleuronectes platessa",
+   "commonname": "European plaice",
+   "taxid": 8262
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_070649.1",
+  "chrstart": 8272649,
+  "chrstop": 8263740,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "127596575": {
+  "gene_id": "127596575",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hippocampus zosterae",
+   "commonname": "dwarf seahorse",
+   "taxid": 109293
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_067452.1",
+  "chrstart": 38291474,
+  "chrstop": 38298904,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "127378457": {
+  "gene_id": "127378457",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Dicentrarchus labrax",
+   "commonname": "European seabass",
+   "taxid": 13489
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_026136716.1",
+  "chrstart": 14459649,
+  "chrstop": 14433384,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "126401917": {
+  "gene_id": "126401917",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Epinephelus moara",
+   "commonname": "kelp grouper",
+   "taxid": 300413
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "15",
+  "chraccver": "NC_065520.1",
+  "chrstart": 15999713,
+  "chrstop": 16009129,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "125989385": {
+  "gene_id": "125989385",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Syngnathus scovelli",
+   "commonname": "Gulf pipefish",
+   "taxid": 161590
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_090848.1",
+  "chrstart": 11316643,
+  "chrstop": 11307136,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "125884768": {
+  "gene_id": "125884768",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Epinephelus fuscoguttatus",
+   "commonname": "brown-marbled grouper",
+   "taxid": 293821
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG24",
+  "chraccver": "NC_064775.1",
+  "chrstart": 5688179,
+  "chrstop": 5677608,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "125288929": {
+  "gene_id": "125288929",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Alosa alosa",
+   "commonname": "allis shad",
+   "taxid": 278164
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "AALO_G00285880",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_063211.1",
+  "chrstart": 3712066,
+  "chrstop": 3760763,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "124861331": {
+  "gene_id": "124861331",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Girardinichthys multiradiatus",
+   "commonname": "",
+   "taxid": 208333
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_061816.1",
+  "chrstart": 24169289,
+  "chrstop": 24139211,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "124055612": {
+  "gene_id": "124055612",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Scatophagus argus",
+   "commonname": "",
+   "taxid": 75038
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_058516.1",
+  "chrstart": 11550742,
+  "chrstop": 11539743,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "123973571": {
+  "gene_id": "123973571",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Micropterus dolomieu",
+   "commonname": "smallmouth bass",
+   "taxid": 147949
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG01",
+  "chraccver": "NC_060150.1",
+  "chrstart": 3895887,
+  "chrstop": 3912950,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "122872090": {
+  "gene_id": "122872090",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Siniperca chuatsi",
+   "commonname": "mandarin fish",
+   "taxid": 119488
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG24",
+  "chraccver": "NC_058065.1",
+  "chrstart": 18170715,
+  "chrstop": 18194881,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "122826923": {
+  "gene_id": "122826923",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gambusia affinis",
+   "commonname": "western mosquitofish",
+   "taxid": 33528
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG24",
+  "chraccver": "NC_057891.1",
+  "chrstart": 9347263,
+  "chrstop": 9339762,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "122787018": {
+  "gene_id": "122787018",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Solea senegalensis",
+   "commonname": "Senegalese sole",
+   "taxid": 28829
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "JOB18_022194",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG2",
+  "chraccver": "NC_058022.1",
+  "chrstart": 660230,
+  "chrstop": 680617,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "121698040": {
+  "gene_id": "121698040",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Alosa sapidissima",
+   "commonname": "American shad",
+   "taxid": 34773
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_055979.1",
+  "chrstart": 26901804,
+  "chrstop": 26868599,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "121635588": {
+  "gene_id": "121635588",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Melanotaenia boesemani",
+   "commonname": "Boeseman's rainbowfish",
+   "taxid": 1250792
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_055705.1",
+  "chrstart": 7853271,
+  "chrstop": 7815362,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "121320674": {
+  "gene_id": "121320674",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Polyodon spathula",
+   "commonname": "Mississippi paddlefish",
+   "taxid": 7913
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "9",
+  "chraccver": "NC_054542.1",
+  "chrstart": 32646781,
+  "chrstop": 32700307,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "120787469": {
+  "gene_id": "120787469",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Xiphias gladius",
+   "commonname": "swordfish",
+   "taxid": 8245
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_024401807.1",
+  "chrstart": 84918,
+  "chrstop": 110837,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "120723376": {
+  "gene_id": "120723376",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Simochromis diagramma",
+   "commonname": "",
+   "taxid": 43689
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_024387467.1",
+  "chrstart": 2351981,
+  "chrstop": 2372311,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "119900560": {
+  "gene_id": "119900560",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Micropterus salmoides",
+   "commonname": "largemouth bass",
+   "taxid": 27706
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_024040040.1",
+  "chrstart": 6636276,
+  "chrstop": 6654536,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "119483805": {
+  "gene_id": "119483805",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sebastes umbrosus",
+   "commonname": "honeycomb rockfish",
+   "taxid": 72105
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_051292.1",
+  "chrstart": 12422035,
+  "chrstop": 12407996,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "119428720": {
+  "gene_id": "119428720",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nematolebias whitei",
+   "commonname": "Rio pearlfish",
+   "taxid": 451745
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_056520.1",
+  "chrstart": 11879189,
+  "chrstop": 11904004,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "119117300": {
+  "gene_id": "119117300",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Syngnathus acus",
+   "commonname": "greater pipefish",
+   "taxid": 161584
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_051088.1",
+  "chrstart": 14485623,
+  "chrstop": 14495387,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "118214020": {
+  "gene_id": "118214020",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Anguilla anguilla",
+   "commonname": "European eel",
+   "taxid": 7936
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "15",
+  "chraccver": "NC_049215.1",
+  "chrstart": 19138836,
+  "chrstop": 19210445,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "118103583": {
+  "gene_id": "118103583",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hippoglossus stenolepis",
+   "commonname": "Pacific halibut",
+   "taxid": 195615
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "HST_G00230310",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_061506.1",
+  "chrstart": 8816513,
+  "chrstop": 8806706,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117808371": {
+  "gene_id": "117808371",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Notolabrus celidotus",
+   "commonname": "New Zealand spotty",
+   "taxid": 1203425
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_048295.1",
+  "chrstart": 5990571,
+  "chrstop": 6006047,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "117778298": {
+  "gene_id": "117778298",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hippoglossus hippoglossus",
+   "commonname": "Atlantic halibut",
+   "taxid": 8267
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_047152.1",
+  "chrstart": 2449340,
+  "chrstop": 2457594,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117743167": {
+  "gene_id": "117743167",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Cyclopterus lumpus",
+   "commonname": "lumpfish",
+   "taxid": 8103
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_046967.1",
+  "chrstart": 12170286,
+  "chrstop": 12189910,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "117546639": {
+  "gene_id": "117546639",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gymnodraco acuticeps",
+   "commonname": "",
+   "taxid": 8218
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_022990135.1",
+  "chrstart": 2511884,
+  "chrstop": 2519113,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117513197": {
+  "gene_id": "117513197",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Thalassophryne amazonica",
+   "commonname": "",
+   "taxid": 390379
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "1",
+  "chraccver": "NC_047103.1",
+  "chrstart": 111753679,
+  "chrstop": 111645772,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117498943": {
+  "gene_id": "117498943",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Trematomus bernacchii",
+   "commonname": "emerald rockcod",
+   "taxid": 40690
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_022987821.1",
+  "chrstart": 2925117,
+  "chrstop": 2918366,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117458700": {
+  "gene_id": "117458700",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pseudochaenichthys georgianus",
+   "commonname": "South Georgia icefish",
+   "taxid": 52239
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_047504.1",
+  "chrstart": 6477604,
+  "chrstop": 6469847,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "117250172": {
+  "gene_id": "117250172",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Epinephelus lanceolatus",
+   "commonname": "giant grouper",
+   "taxid": 310571
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_135757.1",
+  "chrstart": 6080926,
+  "chrstop": 6070592,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "116716031": {
+  "gene_id": "116716031",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Xiphophorus hellerii",
+   "commonname": "green swordtail",
+   "taxid": 8084
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_045695.1",
+  "chrstart": 1253463,
+  "chrstop": 1241372,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "116386169": {
+  "gene_id": "116386169",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Anarrhichthys ocellatus",
+   "commonname": "wolf-eel",
+   "taxid": 433405
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_022280042.1",
+  "chrstart": 701576,
+  "chrstop": 681803,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "116317524": {
+  "gene_id": "116317524",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oreochromis aureus",
+   "commonname": "",
+   "taxid": 47969
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "23",
+  "chraccver": "NC_052963.1",
+  "chrstart": 1062237,
+  "chrstop": 1040772,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115797754": {
+  "gene_id": "115797754",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Archocentrus centrarchus",
+   "commonname": "flier cichlid",
+   "taxid": 63155
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_044347.1",
+  "chrstart": 29491822,
+  "chrstop": 29475281,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115577001": {
+  "gene_id": "115577001",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sparus aurata",
+   "commonname": "gilthead seabream",
+   "taxid": 8175
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_044210.1",
+  "chrstart": 4308294,
+  "chrstop": 4324799,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115372432": {
+  "gene_id": "115372432",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Myripristis murdjan",
+   "commonname": "pinecone soldierfish",
+   "taxid": 586833
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_043981.1",
+  "chrstart": 1706135,
+  "chrstop": 1670309,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "115054776": {
+  "gene_id": "115054776",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Echeneis naucrates",
+   "commonname": "live sharksucker",
+   "taxid": 173247
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_042512.1",
+  "chrstart": 10240403,
+  "chrstop": 10230624,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "115020936": {
+  "gene_id": "115020936",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Cottoperca gobio",
+   "commonname": "",
+   "taxid": 56716
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_041356.1",
+  "chrstart": 1633290,
+  "chrstop": 1643297,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "114848692": {
+  "gene_id": "114848692",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Betta splendens",
+   "commonname": "Siamese fighting fish",
+   "taxid": 158456
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_040882.2",
+  "chrstart": 12276995,
+  "chrstop": 12283285,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "114476330": {
+  "gene_id": "114476330",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Gouania willdenowi",
+   "commonname": "blunt-snouted clingfish",
+   "taxid": 441366
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_041045.1",
+  "chrstart": 2848843,
+  "chrstop": 2839988,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "114140424": {
+  "gene_id": "114140424",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Xiphophorus couchianus",
+   "commonname": "Monterrey platyfish",
+   "taxid": 32473
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_040251.1",
+  "chrstart": 460799,
+  "chrstop": 447470,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "113164528": {
+  "gene_id": "113164528",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Anabas testudineus",
+   "commonname": "climbing perch",
+   "taxid": 64144
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_046611.1",
+  "chrstart": 13446543,
+  "chrstop": 13457020,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "113127440": {
+  "gene_id": "113127440",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Mastacembelus armatus",
+   "commonname": "zig-zag eel",
+   "taxid": 205130
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "2",
+  "chraccver": "NC_046634.1",
+  "chrstart": 245441,
+  "chrstop": 238648,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "111849073": {
+  "gene_id": "111849073",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Paramormyrops kingsleyae",
+   "commonname": "",
+   "taxid": 1676925
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "16",
+  "chraccver": "NC_132812.1",
+  "chrstart": 8374960,
+  "chrstop": 8418910,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "109640048": {
+  "gene_id": "109640048",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Paralichthys olivaceus",
+   "commonname": "Japanese flounder",
+   "taxid": 8255
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_091116.1",
+  "chrstart": 3557077,
+  "chrstop": 3545577,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "109514745": {
+  "gene_id": "109514745",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Hippocampus comes",
+   "commonname": "tiger tail seahorse",
+   "taxid": 109280
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_017805149.1",
+  "chrstart": 278375,
+  "chrstop": 271573,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "109139865": {
+  "gene_id": "109139865",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Larimichthys crocea",
+   "commonname": "large yellow croaker",
+   "taxid": 215358
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "EH28_17756",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X",
+  "summary": "",
+  "chrloc": "VIII",
+  "chraccver": "NC_040018.1",
+  "chrstart": 33686222,
+  "chrstop": 33720464,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "108244136": {
+  "gene_id": "108244136",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Kryptolebias marmoratus",
+   "commonname": "mangrove rivulus",
+   "taxid": 37003
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_051452.1",
+  "chrstart": 11925174,
+  "chrstop": 11940125,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "106961494": {
+  "gene_id": "106961494",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Poecilia latipinna",
+   "commonname": "sailfin molly",
+   "taxid": 48699
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_015113922.1",
+  "chrstart": 395949,
+  "chrstop": 400379,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "106911843": {
+  "gene_id": "106911843",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Poecilia mexicana",
+   "commonname": "",
+   "taxid": 48701
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_028263371.1",
+  "chrstart": 34596853,
+  "chrstop": 34589239,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "106536778": {
+  "gene_id": "106536778",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Austrofundulus limnaeus",
+   "commonname": "",
+   "taxid": 52670
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_013954371.1",
+  "chrstart": 16935,
+  "chrstop": 2938,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "105918630": {
+  "gene_id": "105918630",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Fundulus heteroclitus",
+   "commonname": "mummichog",
+   "taxid": 8078
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|Dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_046384.1",
+  "chrstart": 21016725,
+  "chrstop": 21023478,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "105022515": {
+  "gene_id": "105022515",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Esox lucius",
+   "commonname": "northern pike",
+   "taxid": 8010
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "22",
+  "chraccver": "NC_047590.1",
+  "chrstart": 7987905,
+  "chrstop": 8012830,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "103359808": {
+  "gene_id": "103359808",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Stegastes partitus",
+   "commonname": "bicolor damselfish",
+   "taxid": 144197
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_007578128.1",
+  "chrstart": 452472,
+  "chrstop": 465379,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "103156197": {
+  "gene_id": "103156197",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Poecilia formosa",
+   "commonname": "Amazon molly",
+   "taxid": 48698
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_006800408.1",
+  "chrstart": 217725,
+  "chrstop": 224878,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "102294050": {
+  "gene_id": "102294050",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Haplochromis burtoni",
+   "commonname": "Burton's mouthbrooder",
+   "taxid": 8153
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_024582883.1",
+  "chrstart": 241539,
+  "chrstop": 260494,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "102237813": {
+  "gene_id": "102237813",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Xiphophorus maculatus",
+   "commonname": "southern platyfish",
+   "taxid": 8083
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "24",
+  "chraccver": "NC_036466.1",
+  "chrstart": 343877,
+  "chrstop": 331637,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "102195351": {
+  "gene_id": "102195351",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pundamilia nyererei",
+   "commonname": "",
+   "taxid": 303518
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_005187589.1",
+  "chrstart": 281915,
+  "chrstop": 269360,
+  "exoncount": 6,
+  "map_location": ""
+ },
+ "101479280": {
+  "gene_id": "101479280",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Maylandia zebra",
+   "commonname": "zebra mbuna",
+   "taxid": 106582
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_135188.1",
+  "chrstart": 49379801,
+  "chrstop": 49400417,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "101074707": {
+  "gene_id": "101074707",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Takifugu rubripes",
+   "commonname": "torafugu",
+   "taxid": 31033
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "8",
+  "chraccver": "NC_042292.1",
+  "chrstart": 1616074,
+  "chrstop": 1624824,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "100705640": {
+  "gene_id": "100705640",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Oreochromis niloticus",
+   "commonname": "Nile tilapia",
+   "taxid": 8128
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "LG23",
+  "chraccver": "NC_031986.2",
+  "chrstart": 2932188,
+  "chrstop": 2911485,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "136750848": {
+  "gene_id": "136750848",
+  "name": "LOC136750848",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Amia ocellicauda",
+   "commonname": "",
+   "taxid": 2972642
+  },
+  "description": "E3 SUMO-protein ligase ZBED1",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "E3 SUMO-protein ligase ZBED1|dehydrogenase/reductase (SDR family) X-linked|dehydrogenase/reductase SDR family member on chromosome X",
+  "summary": "",
+  "chrloc": "6",
+  "chraccver": "NC_089855.1",
+  "chrstart": 7487884,
+  "chrstop": 7550934,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "102687911": {
+  "gene_id": "102687911",
+  "name": "LOC102687911",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Lepisosteus oculatus",
+   "commonname": "spotted gar",
+   "taxid": 7918
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "dhrsx, zbed1",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|E3 SUMO-protein ligase ZBED1|dehydrogenase/reductase X-linked|zinc finger BED-type containing 1",
+  "summary": "",
+  "chrloc": "13",
+  "chraccver": "NC_090708.1",
+  "chrstart": 23801264,
+  "chrstop": 23881443,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "142391932": {
+  "gene_id": "142391932",
+  "name": "LOC142391932",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Odontesthes bonariensis",
+   "commonname": "pejerrey",
+   "taxid": 219752
+  },
+  "description": "E3 SUMO-protein ligase ZBED1-like",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "E3 SUMO-protein ligase ZBED1-like|polyprenol dehydrogenase",
+  "summary": "",
+  "chrloc": "11",
+  "chraccver": "NC_134516.1",
+  "chrstart": 37642478,
+  "chrstop": 37651820,
+  "exoncount": 2,
+  "map_location": ""
+ },
+ "107390240": {
+  "gene_id": "107390240",
+  "name": "LOC107390240",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Nothobranchius furzeri",
+   "commonname": "turquoise killifish",
+   "taxid": 105023
+  },
+  "description": "polyprenol dehydrogenase",
+  "otheraliases": "DHRSX",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked|dehydrogenase/reductase SDR family member on chromosome X",
+  "summary": "",
+  "chrloc": "14",
+  "chraccver": "NC_091754.1",
+  "chrstart": 16843058,
+  "chrstop": 16892332,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "119218731": {
+  "gene_id": "119218731",
+  "name": "LOC119218731",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pungitius pungitius",
+   "commonname": "ninespine stickleback",
+   "taxid": 134920
+  },
+  "description": "dehydrogenase/reductase SDR family member on chromosome X-like",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X-like|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "3",
+  "chraccver": "NC_084902.1",
+  "chrstart": 21959662,
+  "chrstop": 21950295,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "109095143": {
+  "gene_id": "109095143",
+  "name": "LOC109095143",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Cyprinus carpio",
+   "commonname": "common carp",
+   "taxid": 7962
+  },
+  "description": "dehydrogenase/reductase X-linked",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "B1",
+  "chraccver": "NC_143766.1",
+  "chrstart": 19521332,
+  "chrstop": 19558926,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "105910994": {
+  "gene_id": "105910994",
+  "name": "LOC105910994",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Clupea harengus",
+   "commonname": "Atlantic herring",
+   "taxid": 7950
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase X-linked",
+  "summary": "",
+  "chrloc": "21",
+  "chraccver": "NC_143674.1",
+  "chrstart": 26199696,
+  "chrstop": 26183017,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "135733655": {
+  "gene_id": "135733655",
+  "name": "LOC135733655",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Paramisgurnus dabryanus",
+   "commonname": "",
+   "taxid": 90735
+  },
+  "description": "polyprenol dehydrogenase",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "15",
+  "chraccver": "NC_133351.1",
+  "chrstart": 699944,
+  "chrstop": 679597,
+  "exoncount": 8,
+  "map_location": ""
+ },
+ "129451555": {
+  "gene_id": "129451555",
+  "name": "LOC129451555",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Misgurnus anguillicaudatus",
+   "commonname": "oriental weatherfish",
+   "taxid": 75329
+  },
+  "description": "polyprenol dehydrogenase",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "polyprenol dehydrogenase|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "17",
+  "chraccver": "NC_073353.2",
+  "chrstart": 38268332,
+  "chrstop": 38242286,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "129361342": {
+  "gene_id": "129361342",
+  "name": "LOC129361342",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Poeciliopsis prolifica",
+   "commonname": "blackstripe livebearer",
+   "taxid": 188132
+  },
+  "description": "dehydrogenase/reductase SDR family member on chromosome X-like",
+  "otheraliases": "DHRSX",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X-like",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_026562382.1",
+  "chrstart": 14470514,
+  "chrstop": 14505515,
+  "exoncount": 9,
+  "map_location": ""
+ },
+ "129356464": {
+  "gene_id": "129356464",
+  "name": "LOC129356464",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Poeciliopsis prolifica",
+   "commonname": "blackstripe livebearer",
+   "taxid": 188132
+  },
+  "description": "dehydrogenase/reductase SDR family member on chromosome X-like",
+  "otheraliases": "DHRSX",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X-like",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_026562547.1",
+  "chrstart": 56266,
+  "chrstop": 61038,
+  "exoncount": 7,
+  "map_location": ""
+ },
+ "119220644": {
+  "gene_id": "119220644",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Pungitius pungitius",
+   "commonname": "ninespine stickleback",
+   "taxid": 134920
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "",
+  "otherdesignations": "",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_023616455.1",
+  "chrstart": 9160232,
+  "chrstop": 9155605,
+  "exoncount": 5,
+  "map_location": ""
+ },
+ "117406464": {
+  "gene_id": "117406464",
+  "name": "LOC117406464",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Acipenser ruthenus",
+   "commonname": "sterlet",
+   "taxid": 7906
+  },
+  "description": "dehydrogenase/reductase SDR family member on chromosome X",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase (SDR family) X-linked",
+  "summary": "",
+  "chrloc": "8",
+  "chraccver": "NC_081196.1",
+  "chrstart": 43000317,
+  "chrstop": 43067649,
+  "exoncount": 10,
+  "map_location": ""
+ },
+ "109094358": {
+  "gene_id": "109094358",
+  "name": "dhrsx",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Cyprinus carpio",
+   "commonname": "common carp",
+   "taxid": 7962
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "",
+  "otherdesignations": "",
+  "summary": "DISCONTINUED: This record has been withdrawn by NCBI because the model on which it was based was not predicted in a later annotation.",
+  "chrloc": "2",
+  "chraccver": "NC_031698.1",
+  "chrstart": 7055628,
+  "chrstop": 7045891,
+  "exoncount": 3,
+  "map_location": ""
+ },
+ "107749237": {
+  "gene_id": "107749237",
+  "name": "LOC107749237",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sinocyclocheilus rhinocerous",
+   "commonname": "",
+   "taxid": 307959
+  },
+  "description": "dehydrogenase/reductase SDR family member on chromosome X",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_015637595.1",
+  "chrstart": 192321,
+  "chrstop": 154382,
+  "exoncount": 4,
+  "map_location": ""
+ },
+ "107697801": {
+  "gene_id": "107697801",
+  "name": "LOC107697801",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Sinocyclocheilus anshuiensis",
+   "commonname": "",
+   "taxid": 1608454
+  },
+  "description": "dehydrogenase/reductase SDR family member on chromosome X",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase X-linked",
+  "summary": "",
+  "chrloc": "",
+  "chraccver": "NW_015544248.1",
+  "chrstart": 403266,
+  "chrstop": 355761,
+  "exoncount": 3,
+  "map_location": ""
+ },
+ "103392243": {
+  "gene_id": "103392243",
+  "name": "LOC103392243",
+  "taxid": null,
+  "organism": {
+   "scientificname": "Cynoglossus semilaevis",
+   "commonname": "tongue sole",
+   "taxid": 244447
+  },
+  "description": "dehydrogenase/reductase (SDR family) X-linked",
+  "otheraliases": "dhrsx",
+  "otherdesignations": "dehydrogenase/reductase SDR family member on chromosome X|dehydrogenase/reductase X-linked",
+  "summary": "",
+  "chrloc": "16",
+  "chraccver": "NC_024322.1",
+  "chrstart": 13728918,
+  "chrstop": 13756507,
+  "exoncount": 8,
+  "map_location": ""
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "ENSDART00000187194": {
+  "frame": 1,
+  "orf_index_nt": 241,
+  "orf_nt": "ATGCAGTCTTTAATATCCCCAGTCACCAAAGCAATACTGGTTGCACTGTTTATTTTTGCGATTCTGCTCATTTTGTACGTGATATTATGGTATATATGTCGAGATGTGGATTGTGATCACGGAATTTGA",
+  "nt_diffs": 32,
+  "by_codon_pos": [
+   3,
+   0,
+   29
+  ],
+  "peptide_identical": true
+ },
+ "ENSXETT00000098201": {
+  "frame": 1,
+  "orf_index_nt": 817,
+  "orf_nt": "ATGCAGTCCCTCATATCTCCTGTGACCAAAGCTATTCTGGTAGCTTTGTTCATTTTTGCCATTCTGCTGATCCTGTATGTGATTCTATGGTATATCTGCCGTGATGTGGATTGCGACCATGGGATTTGA",
+  "nt_diffs": 27,
+  "by_codon_pos": [
+   1,
+   0,
+   26
+  ],
+  "peptide_identical": true
+ }
+}

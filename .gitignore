@@ -1,0 +1,27 @@
+# --- Large raw inputs (not redistributed; regenerate from public APIs)
+*.cif
+*.mmcif
+*.a3m
+*.pdb
+*.zip
+full_data_*.json
+# AlphaFold Server output folders are never redistributed (Output Terms of Use)
+af3_sln_posctrl_serca2b/
+af3_42aa_serca2b/
+af3_42aa_serca2a/
+af3_decoy_serca2b/
+# API caches (regenerable)
+ncbi_regions/
+data/cache/
+
+# --- Python / OS / caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# --- temporary
+*.tmp
+~$*
+*.log

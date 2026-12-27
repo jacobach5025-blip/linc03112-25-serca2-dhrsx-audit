@@ -1,0 +1,779 @@
+[
+ {
+  "species": "Danio rerio",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Oncorhynchus kisutch",
+  "aa_diff": 4,
+  "nt_diff": 32,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Ictalurus punctatus",
+  "aa_diff": 0,
+  "nt_diff": 19,
+  "dN": 0.0316,
+  "dS": 0.9978
+ },
+ {
+  "species": "Coregonus clupeaformis",
+  "aa_diff": 4,
+  "nt_diff": 31,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Salmo trutta",
+  "aa_diff": 4,
+  "nt_diff": 32,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Astyanax mexicanus",
+  "aa_diff": 1,
+  "nt_diff": 16,
+  "dN": 0.0319,
+  "dS": 0.6524
+ },
+ {
+  "species": "Pagrus pagrus",
+  "aa_diff": 4,
+  "nt_diff": 12,
+  "dN": 0.0426,
+  "dS": 0.3366
+ },
+ {
+  "species": "Melanostigma gelatinosum",
+  "aa_diff": 2,
+  "nt_diff": 11,
+  "dN": 0.0212,
+  "dS": 0.375
+ },
+ {
+  "species": "Pholis gunnellus",
+  "aa_diff": 3,
+  "nt_diff": 13,
+  "dN": 0.0432,
+  "dS": 0.3723
+ },
+ {
+  "species": "Oncorhynchus clarkii lewisi",
+  "aa_diff": 4,
+  "nt_diff": 31,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Engraulis encrasicolus",
+  "aa_diff": 5,
+  "nt_diff": 24,
+  "dN": 0.0992,
+  "dS": 0.8681
+ },
+ {
+  "species": "Polypterus senegalus",
+  "aa_diff": 0,
+  "nt_diff": 25,
+  "dN": 0.0211,
+  "dS": NaN
+ },
+ {
+  "species": "Salmo salar",
+  "aa_diff": 4,
+  "nt_diff": 32,
+  "dN": 0.0809,
+  "dS": NaN
+ },
+ {
+  "species": "Morone saxatilis",
+  "aa_diff": 3,
+  "nt_diff": 11,
+  "dN": 0.0318,
+  "dS": 0.3342
+ },
+ {
+  "species": "Gadus morhua",
+  "aa_diff": 5,
+  "nt_diff": 19,
+  "dN": 0.0649,
+  "dS": 0.6643
+ },
+ {
+  "species": "Rutilus rutilus",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Notolepis coatsorum",
+  "aa_diff": 3,
+  "nt_diff": 30,
+  "dN": 0.0755,
+  "dS": NaN
+ },
+ {
+  "species": "Coregonus lavaretus",
+  "aa_diff": 4,
+  "nt_diff": 31,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Abramis brama",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Argentina silus",
+  "aa_diff": 1,
+  "nt_diff": 29,
+  "dN": 0.0425,
+  "dS": NaN
+ },
+ {
+  "species": "Silurus aristotelis",
+  "aa_diff": 0,
+  "nt_diff": 17,
+  "dN": 0.021,
+  "dS": 0.8588
+ },
+ {
+  "species": "Leuciscus leuciscus",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Scardinius erythrophthalmus",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Sprattus sprattus",
+  "aa_diff": 2,
+  "nt_diff": 27,
+  "dN": 0.0481,
+  "dS": NaN
+ },
+ {
+  "species": "Nansenia antarctica",
+  "aa_diff": 3,
+  "nt_diff": 30,
+  "dN": 0.0537,
+  "dS": NaN
+ },
+ {
+  "species": "Squalius cephalus",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Gobio gobio",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Phoxinus phoxinus",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0317,
+  "dS": NaN
+ },
+ {
+  "species": "Barbatula barbatula",
+  "aa_diff": 0,
+  "nt_diff": 30,
+  "dN": 0.0211,
+  "dS": NaN
+ },
+ {
+  "species": "Hypomesus nipponensis",
+  "aa_diff": 1,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Siphateles boraxobius",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Brachyhypopomus gauderio",
+  "aa_diff": 0,
+  "nt_diff": 28,
+  "dN": 0.0423,
+  "dS": NaN
+ },
+ {
+  "species": "Garra rufa",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Salminus brasiliensis",
+  "aa_diff": 1,
+  "nt_diff": 17,
+  "dN": 0.0319,
+  "dS": 0.737
+ },
+ {
+  "species": "Thunnus thynnus",
+  "aa_diff": 2,
+  "nt_diff": 10,
+  "dN": 0.0211,
+  "dS": 0.3318
+ },
+ {
+  "species": "Pseudorasbora parva",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Chanodichthys erythropterus",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Osmerus mordax",
+  "aa_diff": 1,
+  "nt_diff": 29,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Hoplias malabaricus",
+  "aa_diff": 1,
+  "nt_diff": 17,
+  "dN": 0.0319,
+  "dS": 0.737
+ },
+ {
+  "species": "Oncorhynchus masou masou",
+  "aa_diff": 4,
+  "nt_diff": 31,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Osmerus eperlanus",
+  "aa_diff": 1,
+  "nt_diff": 29,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Scomber scombrus",
+  "aa_diff": 3,
+  "nt_diff": 12,
+  "dN": 0.0319,
+  "dS": 0.3859
+ },
+ {
+  "species": "Conger conger",
+  "aa_diff": 1,
+  "nt_diff": 30,
+  "dN": 0.0423,
+  "dS": NaN
+ },
+ {
+  "species": "Neoarius graeffei",
+  "aa_diff": 0,
+  "nt_diff": 18,
+  "dN": 0.0316,
+  "dS": 0.8776
+ },
+ {
+  "species": "Tachysurus vachellii",
+  "aa_diff": 0,
+  "nt_diff": 19,
+  "dN": 0.0316,
+  "dS": 0.9978
+ },
+ {
+  "species": "Carassius carassius",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0319,
+  "dS": NaN
+ },
+ {
+  "species": "Onychostoma macrolepis",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Hemibagrus wyckioides",
+  "aa_diff": 0,
+  "nt_diff": 18,
+  "dN": 0.0316,
+  "dS": 0.8776
+ },
+ {
+  "species": "Triplophysa rosa",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0211,
+  "dS": NaN
+ },
+ {
+  "species": "Triplophysa dalaica",
+  "aa_diff": 0,
+  "nt_diff": 30,
+  "dN": 0.0211,
+  "dS": NaN
+ },
+ {
+  "species": "Danio aesculapii",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Rhinichthys klamathensis goyatoka",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Ictalurus furcatus",
+  "aa_diff": 0,
+  "nt_diff": 18,
+  "dN": 0.0316,
+  "dS": 0.8776
+ },
+ {
+  "species": "Clarias gariepinus",
+  "aa_diff": 0,
+  "nt_diff": 17,
+  "dN": 0.0209,
+  "dS": 0.8681
+ },
+ {
+  "species": "Scomber japonicus",
+  "aa_diff": 3,
+  "nt_diff": 14,
+  "dN": 0.0319,
+  "dS": 0.5074
+ },
+ {
+  "species": "Carassius gibelio",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Xyrauchen texanus",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0211,
+  "dS": NaN
+ },
+ {
+  "species": "Ctenopharyngodon idella",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Myxocyprinus asiaticus",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0211,
+  "dS": NaN
+ },
+ {
+  "species": "Labeo rohita",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Brienomyrus brachyistius",
+  "aa_diff": 0,
+  "nt_diff": 28,
+  "dN": 0.0209,
+  "dS": NaN
+ },
+ {
+  "species": "Megalobrama amblycephala",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Hypomesus transpacificus",
+  "aa_diff": 1,
+  "nt_diff": 34,
+  "dN": 0.0426,
+  "dS": NaN
+ },
+ {
+  "species": "Silurus meridionalis",
+  "aa_diff": 0,
+  "nt_diff": 16,
+  "dN": 0.021,
+  "dS": 0.7587
+ },
+ {
+  "species": "Thunnus albacares",
+  "aa_diff": 2,
+  "nt_diff": 10,
+  "dN": 0.0211,
+  "dS": 0.3318
+ },
+ {
+  "species": "Puntigrus tetrazona",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Thunnus maccoyii",
+  "aa_diff": 2,
+  "nt_diff": 11,
+  "dN": 0.0318,
+  "dS": 0.3366
+ },
+ {
+  "species": "Chelmon rostratus",
+  "aa_diff": 2,
+  "nt_diff": 11,
+  "dN": 0.0211,
+  "dS": 0.3859
+ },
+ {
+  "species": "Pimephales promelas",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Colossoma macropomum",
+  "aa_diff": 1,
+  "nt_diff": 17,
+  "dN": 0.0319,
+  "dS": 0.737
+ },
+ {
+  "species": "Megalops cyprinoides",
+  "aa_diff": 0,
+  "nt_diff": 29,
+  "dN": 0.0316,
+  "dS": NaN
+ },
+ {
+  "species": "Oncorhynchus keta",
+  "aa_diff": 4,
+  "nt_diff": 31,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Chanos chanos",
+  "aa_diff": 0,
+  "nt_diff": 32,
+  "dN": 0.0423,
+  "dS": NaN
+ },
+ {
+  "species": "Denticeps clupeoides",
+  "aa_diff": 0,
+  "nt_diff": 28,
+  "dN": 0.0212,
+  "dS": NaN
+ },
+ {
+  "species": "Tachysurus fulvidraco",
+  "aa_diff": 0,
+  "nt_diff": 19,
+  "dN": 0.0316,
+  "dS": 0.9978
+ },
+ {
+  "species": "Electrophorus electricus",
+  "aa_diff": 0,
+  "nt_diff": 28,
+  "dN": 0.0423,
+  "dS": NaN
+ },
+ {
+  "species": "Pangasianodon hypophthalmus",
+  "aa_diff": 0,
+  "nt_diff": 18,
+  "dN": 0.0316,
+  "dS": 0.8776
+ },
+ {
+  "species": "Carassius auratus",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Oncorhynchus mykiss",
+  "aa_diff": 4,
+  "nt_diff": 31,
+  "dN": 0.081,
+  "dS": NaN
+ },
+ {
+  "species": "Scleropages formosus",
+  "aa_diff": 0,
+  "nt_diff": 23,
+  "dN": 0.021,
+  "dS": 2.3183
+ },
+ {
+  "species": "Pygocentrus nattereri",
+  "aa_diff": 1,
+  "nt_diff": 17,
+  "dN": 0.0319,
+  "dS": 0.737
+ },
+ {
+  "species": "Alosa pseudoharengus",
+  "aa_diff": 1,
+  "nt_diff": 27,
+  "dN": 0.0479,
+  "dS": NaN
+ },
+ {
+  "species": "Pagrus major",
+  "aa_diff": 4,
+  "nt_diff": 12,
+  "dN": 0.0426,
+  "dS": 0.3366
+ },
+ {
+  "species": "Centroberyx gerrardi",
+  "aa_diff": 2,
+  "nt_diff": 16,
+  "dN": 0.0212,
+  "dS": 0.7233
+ },
+ {
+  "species": "Centroberyx affinis",
+  "aa_diff": 3,
+  "nt_diff": 18,
+  "dN": 0.032,
+  "dS": 0.8157
+ },
+ {
+  "species": "Anguilla rostrata",
+  "aa_diff": 1,
+  "nt_diff": 32,
+  "dN": 0.0423,
+  "dS": NaN
+ },
+ {
+  "species": "Trichomycterus rosablanca",
+  "aa_diff": 0,
+  "nt_diff": 17,
+  "dN": 0.0317,
+  "dS": 0.7587
+ },
+ {
+  "species": "Sardina pilchardus",
+  "aa_diff": 2,
+  "nt_diff": 26,
+  "dN": 0.0481,
+  "dS": 2.8381
+ },
+ {
+  "species": "Gadus chalcogrammus",
+  "aa_diff": 5,
+  "nt_diff": 19,
+  "dN": 0.0649,
+  "dS": 0.6643
+ },
+ {
+  "species": "Seriola aureovittata",
+  "aa_diff": 0,
+  "nt_diff": 17,
+  "dN": 0.0104,
+  "dS": 0.9632
+ },
+ {
+  "species": "Lampris incognitus",
+  "aa_diff": 2,
+  "nt_diff": 13,
+  "dN": 0.0211,
+  "dS": 0.5034
+ },
+ {
+  "species": "Dicentrarchus labrax",
+  "aa_diff": 2,
+  "nt_diff": 10,
+  "dN": 0.0211,
+  "dS": 0.3318
+ },
+ {
+  "species": "Scatophagus argus",
+  "aa_diff": 3,
+  "nt_diff": 14,
+  "dN": 0.0319,
+  "dS": 0.5034
+ },
+ {
+  "species": "Siniperca chuatsi",
+  "aa_diff": 5,
+  "nt_diff": 15,
+  "dN": 0.0539,
+  "dS": 0.4442
+ },
+ {
+  "species": "Alosa sapidissima",
+  "aa_diff": 1,
+  "nt_diff": 29,
+  "dN": 0.048,
+  "dS": NaN
+ },
+ {
+  "species": "Polyodon spathula",
+  "aa_diff": 0,
+  "nt_diff": 27,
+  "dN": 0.0316,
+  "dS": NaN
+ },
+ {
+  "species": "Anguilla anguilla",
+  "aa_diff": 1,
+  "nt_diff": 33,
+  "dN": 0.0423,
+  "dS": NaN
+ },
+ {
+  "species": "Myripristis murdjan",
+  "aa_diff": 2,
+  "nt_diff": 18,
+  "dN": 0.0319,
+  "dS": 0.8324
+ },
+ {
+  "species": "Paramormyrops kingsleyae",
+  "aa_diff": 0,
+  "nt_diff": 28,
+  "dN": 0.0209,
+  "dS": NaN
+ },
+ {
+  "species": "Larimichthys crocea",
+  "aa_diff": 2,
+  "nt_diff": 12,
+  "dN": 0.0318,
+  "dS": 0.3916
+ },
+ {
+  "species": "Esox lucius",
+  "aa_diff": 4,
+  "nt_diff": 34,
+  "dN": 0.0864,
+  "dS": NaN
+ },
+ {
+  "species": "Amia ocellicauda",
+  "aa_diff": 0,
+  "nt_diff": 19,
+  "dN": 0.0105,
+  "dS": 1.2416
+ },
+ {
+  "species": "Lepisosteus oculatus",
+  "aa_diff": 0,
+  "nt_diff": 24,
+  "dN": 0.021,
+  "dS": NaN
+ },
+ {
+  "species": "Nothobranchius furzeri",
+  "aa_diff": 0,
+  "nt_diff": 15,
+  "dN": 0.021,
+  "dS": 0.6704
+ },
+ {
+  "species": "Cyprinus carpio",
+  "aa_diff": 0,
+  "nt_diff": 31,
+  "dN": 0.0318,
+  "dS": NaN
+ },
+ {
+  "species": "Clupea harengus",
+  "aa_diff": 2,
+  "nt_diff": 27,
+  "dN": 0.0481,
+  "dS": NaN
+ },
+ {
+  "species": "Paramisgurnus dabryanus",
+  "aa_diff": 0,
+  "nt_diff": 28,
+  "dN": 0.021,
+  "dS": NaN
+ },
+ {
+  "species": "Poeciliopsis prolifica",
+  "aa_diff": 0,
+  "nt_diff": 18,
+  "dN": 0.0105,
+  "dS": 1.0696
+ },
+ {
+  "species": "Acipenser ruthenus",
+  "aa_diff": 0,
+  "nt_diff": 26,
+  "dN": 0.0316,
+  "dS": NaN
+ },
+ {
+  "species": "Sinocyclocheilus anshuiensis",
+  "aa_diff": 0,
+  "nt_diff": 24,
+  "dN": 0.021,
+  "dS": 3.8821
+ },
+ {
+  "species": "Cynoglossus semilaevis",
+  "aa_diff": 0,
+  "nt_diff": 17,
+  "dN": 0.0105,
+  "dS": 0.9523
+ }
+]

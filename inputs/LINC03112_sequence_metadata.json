@@ -1,0 +1,215 @@
+{
+ "sequences": {
+  "LINC03112_42aa": {
+   "length": 42,
+   "sha256": "4a89d248dfa1a464b1ba913136321b330064b4c790db992a143f3eb08f383c32",
+   "description": "42-aa peptide encoded by the alternative exon ORF (GRCh38 chrX:2,584,026-2,584,154, minus strand)",
+   "sequence": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+   "max_KD_window": 3.337,
+   "gravy": 1.521
+  },
+  "LINC03112_uORF73": {
+   "length": 73,
+   "sha256": "9fcf1748548e6443f5410ed0ad80eb35eab3a27681f7e7038185487f53da5015",
+   "description": "primate overlapping ORF (+2 frame), start at -106 nt; 73 aa",
+   "sequence": "MRRGAGAGLRARSGVVSAAPRAPARPPPSRAPRWGHAVSHLAGDQGDPGGPLHLRHPPHPLRDPLVHLPRCGL",
+   "max_KD_window": 0.247,
+   "gravy": -0.575
+  },
+  "SERCA2b_ATP2A2_P16615-1": {
+   "length": 1042,
+   "sha256": "b70cdec6cd43cdcdf11909033159e3c13c0c2556f6b71f1e884f5fa5a2fafb99",
+   "description": "SERCA2b (ATP2A2 isoform 1, 1042 aa) - neuronal/ubiquitous isoform",
+   "sequence": "MENAHTKTVEEVLGHFGVNESTGLSLEQVKKLKERWGSNELPAEEGKTLLELVIEQFEDLLVRILLLAACISFVLAWFEEGEETITAFVEPFVILLILVANAIVGVWQERNAENAIEALKEYEPEMGKVYRQDRKSVQRIKAKDIVPGDIVEIAVGDKVPADIRLTSIKSTTLRVDQSILTGESVSVIKHTDPVPDPRAVNQDKKNMLFSGTNIAAGKAMGVVVATGVNTEIGKIRDEMVATEQERTPLQQKLDEFGEQLSKVISLICIAVWIINIGHFNDPVHGGSWIRGAIYYFKIAVALAVAAIPEGLPAVITTCLALGTRRMAKKNAIVRSLPSVETLGCTSVICSDKTGTLTTNQMSVCRMFILDRVEGDTCSLNEFTITGSTYAPIGEVHKDDKPVNCHQYDGLVELATICALCNDSALDYNEAKGVYEKVGEATETALTCLVEKMNVFDTELKGLSKIERANACNSVIKQLMKKEFTLEFSRDRKSMSVYCTPNKPSRTSMSKMFVKGAPEGVIDRCTHIRVGSTKVPMTSGVKQKIMSVIREWGSGSDTLRCLALATHDNPLRREEMHLEDSANFIKYETNLTFVGCVGMLDPPRIEVASSVKLCRQAGIRVIMITGDNKGTAVAICRRIGIFGQDEDVTSKAFTGREFDELNPSAQRDACLNARCFARVEPSHKSKIVEFLQSFDEITAMTGDGVNDAPALKKAEIGIAMGSGTAVAKTASEMVLADDNFSTIVAAVEEGRAIYNNMKQFIRYLISSNVGEVVCIFLTAALGFPEALIPVQLLWVNLVTDGLPATALGFNPPDLDIMNKPPRNPKEPLISGWLFFRYLAIGCYVGAATVGAAAWWFIAADGGPRVSFYQLSHFLQCKEDNPDFEGVDCAIFESPYPMTMALSVLVTIEMCNALNSLSENQSLLRMPPWENIWLVGSICLSMSLHFLILYVEPLPLIFQITPLNVTQWLMVLKISLPVILMDETLKFVARNYLEPGKECVQPATKSCSFSACTDGISWPFVLLIMPLVIWVYSTDTNFSDMFWS"
+  },
+  "SERCA2a_ATP2A2_P16615-2": {
+   "length": 997,
+   "sha256": "5b11e0147ea6d4aeb2ddab8336c0e620cdab3cd28b81023c0fa2e93654d2db61",
+   "description": "SERCA2a (ATP2A2 isoform 2, 997 aa) - cardiac/slow-twitch isoform",
+   "sequence": "MENAHTKTVEEVLGHFGVNESTGLSLEQVKKLKERWGSNELPAEEGKTLLELVIEQFEDLLVRILLLAACISFVLAWFEEGEETITAFVEPFVILLILVANAIVGVWQERNAENAIEALKEYEPEMGKVYRQDRKSVQRIKAKDIVPGDIVEIAVGDKVPADIRLTSIKSTTLRVDQSILTGESVSVIKHTDPVPDPRAVNQDKKNMLFSGTNIAAGKAMGVVVATGVNTEIGKIRDEMVATEQERTPLQQKLDEFGEQLSKVISLICIAVWIINIGHFNDPVHGGSWIRGAIYYFKIAVALAVAAIPEGLPAVITTCLALGTRRMAKKNAIVRSLPSVETLGCTSVICSDKTGTLTTNQMSVCRMFILDRVEGDTCSLNEFTITGSTYAPIGEVHKDDKPVNCHQYDGLVELATICALCNDSALDYNEAKGVYEKVGEATETALTCLVEKMNVFDTELKGLSKIERANACNSVIKQLMKKEFTLEFSRDRKSMSVYCTPNKPSRTSMSKMFVKGAPEGVIDRCTHIRVGSTKVPMTSGVKQKIMSVIREWGSGSDTLRCLALATHDNPLRREEMHLEDSANFIKYETNLTFVGCVGMLDPPRIEVASSVKLCRQAGIRVIMITGDNKGTAVAICRRIGIFGQDEDVTSKAFTGREFDELNPSAQRDACLNARCFARVEPSHKSKIVEFLQSFDEITAMTGDGVNDAPALKKAEIGIAMGSGTAVAKTASEMVLADDNFSTIVAAVEEGRAIYNNMKQFIRYLISSNVGEVVCIFLTAALGFPEALIPVQLLWVNLVTDGLPATALGFNPPDLDIMNKPPRNPKEPLISGWLFFRYLAIGCYVGAATVGAAAWWFIAADGGPRVSFYQLSHFLQCKEDNPDFEGVDCAIFESPYPMTMALSVLVTIEMCNALNSLSENQSLLRMPPWENIWLVGSICLSMSLHFLILYVEPLPLIFQITPLNVTQWLMVLKISLPVILMDETLKFVARNYLEPAILE"
+  },
+  "DWORF_STRIT1_P0DN84": {
+   "length": 35,
+   "sha256": "0bca621975c40a324a9360763ed1cdd4a916678e71be374615fd64157fe511b9",
+   "description": "comparator: SERCA-activating 34-aa micropeptide (mouse 35 aa ortholog)",
+   "sequence": "MAEKAGSTFSHLLVPILLLIGWIVGCIIMIYVVFS",
+   "max_KD_window": 2.921,
+   "gravy": 1.703
+  },
+  "PLN_P26678": {
+   "length": 52,
+   "sha256": "21d7f0ac5629cc69b13a5fb2069568dd1d88d7b89d549adc91de5dbd51e92508",
+   "description": "comparator: phospholamban 52 aa",
+   "sequence": "MEKVQYLTRSAIRRASTIEMPQQARQKLQNLFINFCLILICLLLICIIVMLL",
+   "max_KD_window": 3.347,
+   "gravy": 0.835
+  },
+  "SLN_O00631": {
+   "length": 31,
+   "sha256": "884df0b3245af332697039735613a27a54a7fdc81f44b2d2f69f296f73f4b339",
+   "description": "comparator: sarcolipin 31 aa",
+   "sequence": "MGINTRELFLNFTIVLITVILMWLLVRSYQY",
+   "max_KD_window": 2.663,
+   "gravy": 1.065
+  },
+  "pTUNAR_A0A1B0GTB2": {
+   "length": 48,
+   "sha256": "ad984eab185e88d91cc339295979f4a0ebd293dc1633be1b1203b3448512f2f3",
+   "description": "comparator: TUNAR microprotein (SERCA2b-interacting)",
+   "sequence": "MVITSENDEDRGGQEKESKEESVLAMLGIIGTILNLIVIIFVYIYTTL",
+   "max_KD_window": 2.742,
+   "gravy": 0.417
+  }
+ },
+ "checks": {
+  "LINC03112_42aa_length_42": true,
+  "LINC03112_uORF73_length_73": true,
+  "SERCA2b_ATP2A2_P16615-1_length_1042": true,
+  "SERCA2a_ATP2A2_P16615-2_length_997": true,
+  "pep42_starts_M_ends_I": true,
+  "uorf73_len_73": true,
+  "serca2b_1042": true,
+  "serca2a_997": true,
+  "all_true": true
+ },
+ "peptide_biophysics_compare": {
+  "LINC03112_42aa": {
+   "len": 42,
+   "max_KD_window": 3.337,
+   "gravy": 1.521
+  },
+  "LINC03112_uORF73": {
+   "len": 73,
+   "max_KD_window": 0.247,
+   "gravy": -0.575
+  },
+  "DWORF_STRIT1_P0DN84": {
+   "len": 35,
+   "max_KD_window": 2.921,
+   "gravy": 1.703
+  },
+  "PLN_P26678": {
+   "len": 52,
+   "max_KD_window": 3.347,
+   "gravy": 0.835
+  },
+  "SLN_O00631": {
+   "len": 31,
+   "max_KD_window": 2.663,
+   "gravy": 1.065
+  },
+  "pTUNAR_A0A1B0GTB2": {
+   "len": 48,
+   "max_KD_window": 2.742,
+   "gravy": 0.417
+  }
+ },
+ "af3_jobs": {
+  "af3_linc03112_42aa_monomer.json": {
+   "name": "LINC03112_42aa_peptide",
+   "seed": "25001",
+   "n_chains": 1,
+   "residues": [
+    42
+   ],
+   "total_residues": 42
+  },
+  "af3_linc03112_uorf73_monomer.json": {
+   "name": "LINC03112_uORF73_peptide",
+   "seed": "25002",
+   "n_chains": 1,
+   "residues": [
+    73
+   ],
+   "total_residues": 73
+  },
+  "af3_linc03112_42aa_serca2b_complex.json": {
+   "name": "LINC03112_42aa_SERCA2b",
+   "seed": "25003",
+   "n_chains": 2,
+   "residues": [
+    42,
+    1042
+   ],
+   "total_residues": 1084
+  },
+  "af3_linc03112_42aa_serca2a_complex.json": {
+   "name": "LINC03112_42aa_SERCA2a",
+   "seed": "25004",
+   "n_chains": 2,
+   "residues": [
+    42,
+    997
+   ],
+   "total_residues": 1039
+  }
+ },
+ "update": "2026-12-27 12:15 KST",
+ "af3_jobs_submitted": {
+  "af3_sln_posctrl_serca2b.json": {
+   "name": "SLN_posctrl_SERCA2b",
+   "seed": "25005",
+   "n_chains": 2,
+   "residues": [
+    31,
+    1042
+   ],
+   "total_residues": 1073,
+   "role": "positive control (sarcolipin O00631 x SERCA2b)"
+  },
+  "af3_linc03112_42aa_serca2b_complex.json": {
+   "name": "LINC03112_42aa_SERCA2b",
+   "seed": "25003",
+   "n_chains": 2,
+   "residues": [
+    42,
+    1042
+   ],
+   "total_residues": 1084,
+   "role": "brain/ubiquitous SERCA2b isoform"
+  },
+  "af3_linc03112_42aa_serca2a_complex.json": {
+   "name": "LINC03112_42aa_SERCA2a",
+   "seed": "25004",
+   "n_chains": 2,
+   "residues": [
+    42,
+    997
+   ],
+   "total_residues": 1039,
+   "role": "cardiac SERCA2a isoform"
+  },
+  "af3_linc03112_decoy_serca2b.json": {
+   "name": "LINC03112_shuffled_decoy_SERCA2b",
+   "seed": "25006",
+   "n_chains": 2,
+   "residues": [
+    42,
+    1042
+   ],
+   "total_residues": 1084,
+   "role": "negative control: composition-matched shuffle (M1 fixed), GRAVY 1.521, sequence MYLGIFHLQPIAWVSLRDIACKIDVIYVALCLVIIFLILDST"
+  }
+ },
+ "af3_jobs_prepared_not_submitted": {
+  "af3_linc03112_42aa_monomer.json": {
+   "name": "LINC03112_42aa_peptide",
+   "seed": "25001"
+  },
+  "af3_linc03112_uorf73_monomer.json": {
+   "name": "LINC03112_uORF73_peptide",
+   "seed": "25002"
+  }
+ },
+ "decoy_shuffle": {
+  "sequence": "MYLGIFHLQPIAWVSLRDIACKIDVIYVALCLVIIFLILDST",
+  "same_length": true,
+  "same_composition": true,
+  "m1_fixed": true,
+  "identical_positions": 5,
+  "gravy": 1.521,
+  "max_KD19": 2.695,
+  "max_KD11": 3.673,
+  "mean_KD_11_33": 1.661
+ }
+}

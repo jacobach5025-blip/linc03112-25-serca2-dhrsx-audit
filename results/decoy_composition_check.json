@@ -1,0 +1,29 @@
+{
+ "peptide_42aa": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+ "shuffle_42aa": "MYLGIFHLQPIAWVSLRDIACKIDVIYVALCLVIIFLILDST",
+ "sln_31aa": "MGINTRELFLNFTIVLITVILMWLLVRSYQY",
+ "same_length": true,
+ "same_composition": true,
+ "m1_fixed": true,
+ "identical_positions": 5,
+ "gravy": {
+  "LINC2b": 1.521,
+  "DECOY": 1.521,
+  "SLN": 1.065
+ },
+ "max_KD19": {
+  "LINC2b": 3.337,
+  "DECOY": 2.695,
+  "SLN": 2.663
+ },
+ "max_KD11": {
+  "LINC2b": 3.482,
+  "DECOY": 3.673,
+  "SLN": 3.055
+ },
+ "mean_KD_11_33": {
+  "LINC2b": 2.965,
+  "DECOY": 1.661
+ },
+ "interpretation": "identical composition and GRAVY (1.521) but the shuffle does not preserve the contiguous hydrophobicity of residues 11-33 (mean KD 1.66 vs 2.97); the shuffle is composition-matched, not hydrophobicity-profile-matched"
+}

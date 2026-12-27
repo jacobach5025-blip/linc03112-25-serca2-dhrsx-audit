@@ -1,0 +1,1542 @@
+{
+ "gnomad_dataset": "gnomad_r4 (v4, GRCh38), region chrX:2,583,700-2,584,500 (0-based half-open from API)",
+ "region_variant_count": 261,
+ "region_snv": 230,
+ "region_indel": 31,
+ "n_variants_in_orf": 25,
+ "class_counts": {
+  "stoploss": 1,
+  "missense": 11,
+  "syn": 10,
+  "nonsense": 2,
+  "startlost": 1
+ },
+ "class_total_ac": {
+  "stoploss": 1,
+  "missense": 15,
+  "syn": 60,
+  "nonsense": 9,
+  "startlost": 1
+ },
+ "homozygotes_total": 0,
+ "max_homozygote_count": 0,
+ "indels_in_orf": [],
+ "variants_in_orf": [
+  {
+   "variant_id": "X-2584027-C-G",
+   "pos": 2584027,
+   "ref": "C",
+   "alt": "G",
+   "rsids": [
+    "rs1388850902"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "stoploss",
+   "codon_index": 43,
+   "codon_pos": 2,
+   "codon_ref": "TGA",
+   "codon_alt": "TCA",
+   "aa_ref": "*",
+   "aa_alt": "S",
+   "hgvs_protein": "*43S",
+   "joint_ac": 1,
+   "joint_an": 151860,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00019448,
+   "popmax_pop": "eas",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 1,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2086,
+    "amr": 15250,
+    "fin": 10552,
+    "ami": 912,
+    "eas": 5142,
+    "mid": 312,
+    "sas": 4828,
+    "asj": 3470,
+    "afr": 41390,
+    "nfe": 67918
+   }
+  },
+  {
+   "variant_id": "X-2584031-T-C",
+   "pos": 2584031,
+   "ref": "T",
+   "alt": "C",
+   "rsids": [
+    "rs2046168570"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 42,
+   "codon_pos": 1,
+   "codon_ref": "ATC",
+   "codon_alt": "GTC",
+   "aa_ref": "I",
+   "aa_alt": "V",
+   "hgvs_protein": "I42V",
+   "joint_ac": 1,
+   "joint_an": 151766,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 1.473e-05,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 1
+   },
+   "pop_an": {
+    "remaining": 2082,
+    "amr": 15238,
+    "fin": 10548,
+    "ami": 912,
+    "eas": 5138,
+    "mid": 314,
+    "sas": 4830,
+    "asj": 3472,
+    "afr": 41346,
+    "nfe": 67886
+   }
+  },
+  {
+   "variant_id": "X-2584034-C-G",
+   "pos": 2584034,
+   "ref": "C",
+   "alt": "G",
+   "rsids": [
+    "rs1195619571"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 41,
+   "codon_pos": 1,
+   "codon_ref": "GGC",
+   "codon_alt": "CGC",
+   "aa_ref": "G",
+   "aa_alt": "R",
+   "hgvs_protein": "G41R",
+   "joint_ac": 1,
+   "joint_an": 151952,
+   "joint_af": 6.58e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00344828,
+   "popmax_pop": "mid",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 1,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2112,
+    "amr": 15268,
+    "fin": 10554,
+    "ami": 912,
+    "eas": 5122,
+    "mid": 290,
+    "sas": 4820,
+    "asj": 3472,
+    "afr": 41496,
+    "nfe": 67906
+   }
+  },
+  {
+   "variant_id": "X-2584035-G-C",
+   "pos": 2584035,
+   "ref": "G",
+   "alt": "C",
+   "rsids": [
+    "rs1468947534"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 40,
+   "codon_pos": 3,
+   "codon_ref": "CAC",
+   "codon_alt": "CAG",
+   "aa_ref": "H",
+   "aa_alt": "Q",
+   "hgvs_protein": "H40Q",
+   "joint_ac": 1,
+   "joint_an": 151930,
+   "joint_af": 6.58e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.0001938,
+   "popmax_pop": "eas",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 1,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2086,
+    "amr": 15248,
+    "fin": 10552,
+    "ami": 912,
+    "eas": 5160,
+    "mid": 314,
+    "sas": 4830,
+    "asj": 3472,
+    "afr": 41400,
+    "nfe": 67956
+   }
+  },
+  {
+   "variant_id": "X-2584037-G-A",
+   "pos": 2584037,
+   "ref": "G",
+   "alt": "A",
+   "rsids": [
+    "rs1252631910"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 40,
+   "codon_pos": 1,
+   "codon_ref": "CAC",
+   "codon_alt": "TAC",
+   "aa_ref": "H",
+   "aa_alt": "Y",
+   "hgvs_protein": "H40Y",
+   "joint_ac": 1,
+   "joint_an": 151924,
+   "joint_af": 6.58e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00019425,
+   "popmax_pop": "eas",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 1,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2088,
+    "amr": 15254,
+    "fin": 10552,
+    "ami": 912,
+    "eas": 5148,
+    "mid": 314,
+    "sas": 4832,
+    "asj": 3472,
+    "afr": 41412,
+    "nfe": 67940
+   }
+  },
+  {
+   "variant_id": "X-2584047-C-T",
+   "pos": 2584047,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs1439344720"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 36,
+   "codon_pos": 3,
+   "codon_ref": "GTG",
+   "codon_alt": "GTA",
+   "aa_ref": "V",
+   "aa_alt": "V",
+   "hgvs_protein": "V36V",
+   "joint_ac": 1,
+   "joint_an": 151886,
+   "joint_af": 6.58e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.416e-05,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 1,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2090,
+    "amr": 15250,
+    "fin": 10532,
+    "ami": 910,
+    "eas": 5158,
+    "mid": 314,
+    "sas": 4836,
+    "asj": 3472,
+    "afr": 41390,
+    "nfe": 67934
+   }
+  },
+  {
+   "variant_id": "X-2584050-A-G",
+   "pos": 2584050,
+   "ref": "A",
+   "alt": "G",
+   "rsids": [
+    "rs1273381835"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 35,
+   "codon_pos": 3,
+   "codon_ref": "GAT",
+   "codon_alt": "GAC",
+   "aa_ref": "D",
+   "aa_alt": "D",
+   "hgvs_protein": "D35D",
+   "joint_ac": 1,
+   "joint_an": 151982,
+   "joint_af": 6.58e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.0001944,
+   "popmax_pop": "eas",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 1,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2110,
+    "amr": 15268,
+    "fin": 10530,
+    "ami": 910,
+    "eas": 5144,
+    "mid": 290,
+    "sas": 4832,
+    "asj": 3466,
+    "afr": 41524,
+    "nfe": 67908
+   }
+  },
+  {
+   "variant_id": "X-2584052-C-T",
+   "pos": 2584052,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs1304669304"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 35,
+   "codon_pos": 1,
+   "codon_ref": "GAT",
+   "codon_alt": "AAT",
+   "aa_ref": "D",
+   "aa_alt": "N",
+   "hgvs_protein": "D35N",
+   "joint_ac": 2,
+   "joint_an": 151854,
+   "joint_af": 1.317e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.415e-05,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 1,
+    "nfe": 1
+   },
+   "pop_an": {
+    "remaining": 2084,
+    "amr": 15244,
+    "fin": 10534,
+    "ami": 908,
+    "eas": 5146,
+    "mid": 312,
+    "sas": 4828,
+    "asj": 3468,
+    "afr": 41406,
+    "nfe": 67924
+   }
+  },
+  {
+   "variant_id": "X-2584063-T-C",
+   "pos": 2584063,
+   "ref": "T",
+   "alt": "C",
+   "rsids": [
+    "rs2046168967"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 31,
+   "codon_pos": 2,
+   "codon_ref": "TAC",
+   "codon_alt": "TGC",
+   "aa_ref": "Y",
+   "aa_alt": "C",
+   "hgvs_protein": "Y31C",
+   "joint_ac": 1,
+   "joint_an": 151682,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.418e-05,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 1,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2082,
+    "amr": 15236,
+    "fin": 10500,
+    "ami": 906,
+    "eas": 5128,
+    "mid": 314,
+    "sas": 4828,
+    "asj": 3470,
+    "afr": 41356,
+    "nfe": 67862
+   }
+  },
+  {
+   "variant_id": "X-2584064-A-T",
+   "pos": 2584064,
+   "ref": "A",
+   "alt": "T",
+   "rsids": [
+    "rs1305500330"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 31,
+   "codon_pos": 1,
+   "codon_ref": "TAC",
+   "codon_alt": "AAC",
+   "aa_ref": "Y",
+   "aa_alt": "N",
+   "hgvs_protein": "Y31N",
+   "joint_ac": 1,
+   "joint_an": 151826,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 1.473e-05,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 1
+   },
+   "pop_an": {
+    "remaining": 2082,
+    "amr": 15240,
+    "fin": 10526,
+    "ami": 912,
+    "eas": 5144,
+    "mid": 314,
+    "sas": 4832,
+    "asj": 3470,
+    "afr": 41396,
+    "nfe": 67910
+   }
+  },
+  {
+   "variant_id": "X-2584065-C-T",
+   "pos": 2584065,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs1313712262"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "nonsense",
+   "codon_index": 30,
+   "codon_pos": 3,
+   "codon_ref": "TGG",
+   "codon_alt": "TGA",
+   "aa_ref": "W",
+   "aa_alt": "*",
+   "hgvs_protein": "W30*",
+   "joint_ac": 8,
+   "joint_an": 151886,
+   "joint_af": 5.267e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00011776,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 8
+   },
+   "pop_an": {
+    "remaining": 2086,
+    "amr": 15252,
+    "fin": 10546,
+    "ami": 912,
+    "eas": 5150,
+    "mid": 314,
+    "sas": 4828,
+    "asj": 3470,
+    "afr": 41394,
+    "nfe": 67934
+   }
+  },
+  {
+   "variant_id": "X-2584074-C-T",
+   "pos": 2584074,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs1234277503"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 27,
+   "codon_pos": 3,
+   "codon_ref": "GTG",
+   "codon_alt": "GTA",
+   "aa_ref": "V",
+   "aa_alt": "V",
+   "hgvs_protein": "V27V",
+   "joint_ac": 1,
+   "joint_an": 151758,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 1.472e-05,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 1
+   },
+   "pop_an": {
+    "remaining": 2080,
+    "amr": 15188,
+    "fin": 10522,
+    "ami": 910,
+    "eas": 5148,
+    "mid": 314,
+    "sas": 4828,
+    "asj": 3472,
+    "afr": 41382,
+    "nfe": 67914
+   }
+  },
+  {
+   "variant_id": "X-2584077-G-T",
+   "pos": 2584077,
+   "ref": "G",
+   "alt": "T",
+   "rsids": [
+    "rs2046169077"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "nonsense",
+   "codon_index": 26,
+   "codon_pos": 3,
+   "codon_ref": "TAC",
+   "codon_alt": "TAA",
+   "aa_ref": "Y",
+   "aa_alt": "*",
+   "hgvs_protein": "Y26*",
+   "joint_ac": 1,
+   "joint_an": 151822,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 1.472e-05,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 1
+   },
+   "pop_an": {
+    "remaining": 2084,
+    "amr": 15244,
+    "fin": 10516,
+    "ami": 910,
+    "eas": 5162,
+    "mid": 314,
+    "sas": 4832,
+    "asj": 3470,
+    "afr": 41378,
+    "nfe": 67912
+   }
+  },
+  {
+   "variant_id": "X-2584081-A-T",
+   "pos": 2584081,
+   "ref": "A",
+   "alt": "T",
+   "rsids": [
+    "rs1279817111"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 25,
+   "codon_pos": 2,
+   "codon_ref": "CTC",
+   "codon_alt": "CAC",
+   "aa_ref": "L",
+   "aa_alt": "H",
+   "hgvs_protein": "L25H",
+   "joint_ac": 3,
+   "joint_an": 151682,
+   "joint_af": 1.978e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 4.419e-05,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 3
+   },
+   "pop_an": {
+    "remaining": 2084,
+    "amr": 15200,
+    "fin": 10502,
+    "ami": 906,
+    "eas": 5142,
+    "mid": 314,
+    "sas": 4826,
+    "asj": 3470,
+    "afr": 41344,
+    "nfe": 67894
+   }
+  },
+  {
+   "variant_id": "X-2584083-G-A",
+   "pos": 2584083,
+   "ref": "G",
+   "alt": "A",
+   "rsids": [
+    "rs978732338"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 24,
+   "codon_pos": 3,
+   "codon_ref": "ATC",
+   "codon_alt": "ATT",
+   "aa_ref": "I",
+   "aa_alt": "I",
+   "hgvs_protein": "I24I",
+   "joint_ac": 6,
+   "joint_an": 151804,
+   "joint_af": 3.952e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00014505,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 6,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2084,
+    "amr": 15246,
+    "fin": 10516,
+    "ami": 910,
+    "eas": 5166,
+    "mid": 314,
+    "sas": 4836,
+    "asj": 3468,
+    "afr": 41364,
+    "nfe": 67900
+   }
+  },
+  {
+   "variant_id": "X-2584097-C-T",
+   "pos": 2584097,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs1409716999"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 20,
+   "codon_pos": 1,
+   "codon_ref": "GCC",
+   "codon_alt": "ACC",
+   "aa_ref": "A",
+   "aa_alt": "T",
+   "hgvs_protein": "A20T",
+   "joint_ac": 1,
+   "joint_an": 151404,
+   "joint_af": 6.6e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.418e-05,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 1,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2084,
+    "amr": 14972,
+    "fin": 10442,
+    "ami": 910,
+    "eas": 5158,
+    "mid": 314,
+    "sas": 4826,
+    "asj": 3468,
+    "afr": 41352,
+    "nfe": 67878
+   }
+  },
+  {
+   "variant_id": "X-2584098-G-A",
+   "pos": 2584098,
+   "ref": "G",
+   "alt": "A",
+   "rsids": [
+    "rs924700827"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 19,
+   "codon_pos": 3,
+   "codon_ref": "TTC",
+   "codon_alt": "TTT",
+   "aa_ref": "F",
+   "aa_alt": "F",
+   "hgvs_protein": "F19F",
+   "joint_ac": 41,
+   "joint_an": 151682,
+   "joint_af": 0.0002703,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00054502,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 1,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 3,
+    "nfe": 37
+   },
+   "pop_an": {
+    "remaining": 2084,
+    "amr": 15194,
+    "fin": 10456,
+    "ami": 908,
+    "eas": 5152,
+    "mid": 314,
+    "sas": 4834,
+    "asj": 3472,
+    "afr": 41380,
+    "nfe": 67888
+   }
+  },
+  {
+   "variant_id": "X-2584110-G-A",
+   "pos": 2584110,
+   "ref": "G",
+   "alt": "A",
+   "rsids": [
+    "rs1176020209"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 15,
+   "codon_pos": 3,
+   "codon_ref": "GCC",
+   "codon_alt": "GCT",
+   "aa_ref": "A",
+   "aa_alt": "A",
+   "hgvs_protein": "A15A",
+   "joint_ac": 1,
+   "joint_an": 151510,
+   "joint_af": 6.6e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.418e-05,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 1,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2088,
+    "amr": 15200,
+    "fin": 10374,
+    "ami": 910,
+    "eas": 5154,
+    "mid": 314,
+    "sas": 4826,
+    "asj": 3462,
+    "afr": 41352,
+    "nfe": 67830
+   }
+  },
+  {
+   "variant_id": "X-2584112-C-T",
+   "pos": 2584112,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs1454785270"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 15,
+   "codon_pos": 1,
+   "codon_ref": "GCC",
+   "codon_alt": "ACC",
+   "aa_ref": "A",
+   "aa_alt": "T",
+   "hgvs_protein": "A15T",
+   "joint_ac": 2,
+   "joint_an": 151392,
+   "joint_af": 1.321e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.949e-05,
+   "popmax_pop": "nfe",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 2
+   },
+   "pop_an": {
+    "remaining": 2082,
+    "amr": 15102,
+    "fin": 10380,
+    "ami": 910,
+    "eas": 5142,
+    "mid": 314,
+    "sas": 4822,
+    "asj": 3470,
+    "afr": 41358,
+    "nfe": 67812
+   }
+  },
+  {
+   "variant_id": "X-2584118-G-A",
+   "pos": 2584118,
+   "ref": "G",
+   "alt": "A",
+   "rsids": [
+    "rs1394480851"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 13,
+   "codon_pos": 1,
+   "codon_ref": "CTG",
+   "codon_alt": "TTG",
+   "aa_ref": "L",
+   "aa_alt": "L",
+   "hgvs_protein": "L13L",
+   "joint_ac": 2,
+   "joint_an": 151272,
+   "joint_af": 1.322e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.0003879,
+   "popmax_pop": "eas",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 2,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2078,
+    "amr": 14956,
+    "fin": 10352,
+    "ami": 910,
+    "eas": 5156,
+    "mid": 314,
+    "sas": 4830,
+    "asj": 3460,
+    "afr": 41370,
+    "nfe": 67846
+   }
+  },
+  {
+   "variant_id": "X-2584128-G-A",
+   "pos": 2584128,
+   "ref": "G",
+   "alt": "A",
+   "rsids": [
+    "rs2046169388"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 9,
+   "codon_pos": 3,
+   "codon_ref": "ACC",
+   "codon_alt": "ACT",
+   "aa_ref": "T",
+   "aa_alt": "T",
+   "hgvs_protein": "T9T",
+   "joint_ac": 4,
+   "joint_an": 151262,
+   "joint_af": 2.644e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00013177,
+   "popmax_pop": "amr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 2,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 2
+   },
+   "pop_an": {
+    "remaining": 2078,
+    "amr": 15178,
+    "fin": 10276,
+    "ami": 910,
+    "eas": 5144,
+    "mid": 314,
+    "sas": 4830,
+    "asj": 3466,
+    "afr": 41312,
+    "nfe": 67754
+   }
+  },
+  {
+   "variant_id": "X-2584133-C-A",
+   "pos": 2584133,
+   "ref": "C",
+   "alt": "A",
+   "rsids": [
+    "rs1189712638"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "missense",
+   "codon_index": 8,
+   "codon_pos": 1,
+   "codon_ref": "GTG",
+   "codon_alt": "TTG",
+   "aa_ref": "V",
+   "aa_alt": "L",
+   "hgvs_protein": "V8L",
+   "joint_ac": 1,
+   "joint_an": 150660,
+   "joint_af": 6.64e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.422e-05,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 1,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2070,
+    "amr": 14740,
+    "fin": 10182,
+    "ami": 912,
+    "eas": 5148,
+    "mid": 314,
+    "sas": 4830,
+    "asj": 3466,
+    "afr": 41288,
+    "nfe": 67710
+   }
+  },
+  {
+   "variant_id": "X-2584134-C-G",
+   "pos": 2584134,
+   "ref": "C",
+   "alt": "G",
+   "rsids": [
+    "rs2046169452"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 7,
+   "codon_pos": 3,
+   "codon_ref": "CCG",
+   "codon_alt": "CCC",
+   "aa_ref": "P",
+   "aa_alt": "P",
+   "hgvs_protein": "P7P",
+   "joint_ac": 1,
+   "joint_an": 150602,
+   "joint_af": 6.64e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 0.00020713,
+   "popmax_pop": "sas",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 1,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2076,
+    "amr": 14730,
+    "fin": 10170,
+    "ami": 910,
+    "eas": 5144,
+    "mid": 314,
+    "sas": 4828,
+    "asj": 3464,
+    "afr": 41252,
+    "nfe": 67714
+   }
+  },
+  {
+   "variant_id": "X-2584134-C-T",
+   "pos": 2584134,
+   "ref": "C",
+   "alt": "T",
+   "rsids": [
+    "rs2046169452"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "syn",
+   "codon_index": 7,
+   "codon_pos": 3,
+   "codon_ref": "CCG",
+   "codon_alt": "CCA",
+   "aa_ref": "P",
+   "aa_alt": "P",
+   "hgvs_protein": "P7P",
+   "joint_ac": 2,
+   "joint_an": 150600,
+   "joint_af": 1.328e-05,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 6.789e-05,
+   "popmax_pop": "amr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 1,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 0,
+    "nfe": 1
+   },
+   "pop_an": {
+    "remaining": 2076,
+    "amr": 14730,
+    "fin": 10170,
+    "ami": 910,
+    "eas": 5144,
+    "mid": 314,
+    "sas": 4828,
+    "asj": 3464,
+    "afr": 41252,
+    "nfe": 67712
+   }
+  },
+  {
+   "variant_id": "X-2584153-A-G",
+   "pos": 2584153,
+   "ref": "A",
+   "alt": "G",
+   "rsids": [
+    "rs2046169514"
+   ],
+   "flags": [
+    "par"
+   ],
+   "gnomad_consequence": "intron_variant",
+   "class": "startlost",
+   "codon_index": 1,
+   "codon_pos": 2,
+   "codon_ref": "ATG",
+   "codon_alt": "ACG",
+   "aa_ref": "M",
+   "aa_alt": "T",
+   "hgvs_protein": "M1T",
+   "joint_ac": 1,
+   "joint_an": 149052,
+   "joint_af": 6.71e-06,
+   "homozygote_count": 0,
+   "hemizygote_count": 0,
+   "popmax_af": 2.44e-05,
+   "popmax_pop": "afr",
+   "pop_ac": {
+    "remaining": 0,
+    "amr": 0,
+    "fin": 0,
+    "ami": 0,
+    "eas": 0,
+    "mid": 0,
+    "sas": 0,
+    "asj": 0,
+    "afr": 1,
+    "nfe": 0
+   },
+   "pop_an": {
+    "remaining": 2052,
+    "amr": 14502,
+    "fin": 9662,
+    "ami": 910,
+    "eas": 5092,
+    "mid": 314,
+    "sas": 4804,
+    "asj": 3448,
+    "afr": 40992,
+    "nfe": 67276
+   }
+  }
+ ],
+ "possible_snv_spectrum_all_sites": {
+  "startlost": 9,
+  "missense": 269,
+  "nonsense": 11,
+  "syn": 90,
+  "stoploss": 8
+ },
+ "possible_snv_spectrum_cpg_transitions": {
+  "syn": 3,
+  "missense": 6
+ },
+ "possible_snv_transition_transversion": {
+  "tv": 258,
+  "ti": 129
+ },
+ "observed_syn_vs_nonsyn": {
+  "syn": 10,
+  "missense": 11,
+  "nonsense": 2,
+  "n": 23,
+  "observed_syn_fraction": 0.4348
+ },
+ "neutral_expectation_tests": {
+  "uniform": {
+   "expected_syn_fraction": 0.2412,
+   "binom_p_ge_observed": 0.03238
+  },
+  "ti2_tv1": {
+   "expected_syn_fraction": 0.2624,
+   "binom_p_ge_observed": 0.05518
+  },
+  "ti2_tv1_cpg5": {
+   "expected_syn_fraction": 0.2673,
+   "binom_p_ge_observed": 0.06178
+  },
+  "ti2_tv1_cpg10": {
+   "expected_syn_fraction": 0.2726,
+   "binom_p_ge_observed": 0.06944
+  },
+  "ti2_tv1_cpg15": {
+   "expected_syn_fraction": 0.277,
+   "binom_p_ge_observed": 0.07647
+  }
+ },
+ "top_variants_by_ac": [
+  {
+   "variant_id": "X-2584098-G-A",
+   "rsids": [
+    "rs924700827"
+   ],
+   "class": "syn",
+   "hgvs_protein": "F19F",
+   "joint_ac": 41,
+   "joint_an": 151682,
+   "joint_af": 0.0002703,
+   "homozygote_count": 0,
+   "popmax_af": 0.00054502,
+   "popmax_pop": "nfe"
+  },
+  {
+   "variant_id": "X-2584065-C-T",
+   "rsids": [
+    "rs1313712262"
+   ],
+   "class": "nonsense",
+   "hgvs_protein": "W30*",
+   "joint_ac": 8,
+   "joint_an": 151886,
+   "joint_af": 5.267e-05,
+   "homozygote_count": 0,
+   "popmax_af": 0.00011776,
+   "popmax_pop": "nfe"
+  },
+  {
+   "variant_id": "X-2584083-G-A",
+   "rsids": [
+    "rs978732338"
+   ],
+   "class": "syn",
+   "hgvs_protein": "I24I",
+   "joint_ac": 6,
+   "joint_an": 151804,
+   "joint_af": 3.952e-05,
+   "homozygote_count": 0,
+   "popmax_af": 0.00014505,
+   "popmax_pop": "afr"
+  },
+  {
+   "variant_id": "X-2584128-G-A",
+   "rsids": [
+    "rs2046169388"
+   ],
+   "class": "syn",
+   "hgvs_protein": "T9T",
+   "joint_ac": 4,
+   "joint_an": 151262,
+   "joint_af": 2.644e-05,
+   "homozygote_count": 0,
+   "popmax_af": 0.00013177,
+   "popmax_pop": "amr"
+  },
+  {
+   "variant_id": "X-2584081-A-T",
+   "rsids": [
+    "rs1279817111"
+   ],
+   "class": "missense",
+   "hgvs_protein": "L25H",
+   "joint_ac": 3,
+   "joint_an": 151682,
+   "joint_af": 1.978e-05,
+   "homozygote_count": 0,
+   "popmax_af": 4.419e-05,
+   "popmax_pop": "nfe"
+  },
+  {
+   "variant_id": "X-2584052-C-T",
+   "rsids": [
+    "rs1304669304"
+   ],
+   "class": "missense",
+   "hgvs_protein": "D35N",
+   "joint_ac": 2,
+   "joint_an": 151854,
+   "joint_af": 1.317e-05,
+   "homozygote_count": 0,
+   "popmax_af": 2.415e-05,
+   "popmax_pop": "afr"
+  },
+  {
+   "variant_id": "X-2584112-C-T",
+   "rsids": [
+    "rs1454785270"
+   ],
+   "class": "missense",
+   "hgvs_protein": "A15T",
+   "joint_ac": 2,
+   "joint_an": 151392,
+   "joint_af": 1.321e-05,
+   "homozygote_count": 0,
+   "popmax_af": 2.949e-05,
+   "popmax_pop": "nfe"
+  },
+  {
+   "variant_id": "X-2584118-G-A",
+   "rsids": [
+    "rs1394480851"
+   ],
+   "class": "syn",
+   "hgvs_protein": "L13L",
+   "joint_ac": 2,
+   "joint_an": 151272,
+   "joint_af": 1.322e-05,
+   "homozygote_count": 0,
+   "popmax_af": 0.0003879,
+   "popmax_pop": "eas"
+  },
+  {
+   "variant_id": "X-2584134-C-T",
+   "rsids": [
+    "rs2046169452"
+   ],
+   "class": "syn",
+   "hgvs_protein": "P7P",
+   "joint_ac": 2,
+   "joint_an": 150600,
+   "joint_af": 1.328e-05,
+   "homozygote_count": 0,
+   "popmax_af": 6.789e-05,
+   "popmax_pop": "amr"
+  },
+  {
+   "variant_id": "X-2584027-C-G",
+   "rsids": [
+    "rs1388850902"
+   ],
+   "class": "stoploss",
+   "hgvs_protein": "*43S",
+   "joint_ac": 1,
+   "joint_an": 151860,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "popmax_af": 0.00019448,
+   "popmax_pop": "eas"
+  },
+  {
+   "variant_id": "X-2584031-T-C",
+   "rsids": [
+    "rs2046168570"
+   ],
+   "class": "missense",
+   "hgvs_protein": "I42V",
+   "joint_ac": 1,
+   "joint_an": 151766,
+   "joint_af": 6.59e-06,
+   "homozygote_count": 0,
+   "popmax_af": 1.473e-05,
+   "popmax_pop": "nfe"
+  },
+  {
+   "variant_id": "X-2584034-C-G",
+   "rsids": [
+    "rs1195619571"
+   ],
+   "class": "missense",
+   "hgvs_protein": "G41R",
+   "joint_ac": 1,
+   "joint_an": 151952,
+   "joint_af": 6.58e-06,
+   "homozygote_count": 0,
+   "popmax_af": 0.00344828,
+   "popmax_pop": "mid"
+  }
+ ],
+ "gnomad_gene_constraint": null,
+ "gene_constraint_note": "gnomAD gene constraint is null for lncRNA ENSG00000289007 (no LOEUF/pLI); exome data absent at this locus (genome-only, all variants flagged par)."
+}

@@ -1,0 +1,136 @@
+{
+  "conjecture": "#25 — The human noncoding RNA LINC03112 may encode a peptide conserved across jawed vertebrates (https://conjectures.claude.com/genome-gazing/25, version 1, 2026-12-17)",
+  "ledger_date": "2026-12-27 KST",
+  "search_queries_executed": [
+    "Zenodo API: q=LINC03112 (5 hits), q=\"Claude Conjectures\" (36 hits), q=\"conjecture 25\" (24 hits), q=DHRSX microprotein (29 hits), q=\"LINC03112-42\" (term-split noise)",
+    "GitHub API repository search: q=LINC03112 (2 repos), q=LINC03112-42 (1), q=HG0215 (0), q=genome-gazing (8), q=genome gazing conjecture (5), users/birnayt/repos (77 repos, none #25)",
+    "Europe PMC: LINC03112 (0 hits), LINC03112 AND (peptide OR ORF OR microprotein) (0), HG0215 (0), \"Claude Conjecture\" (0)",
+    "OpenAlex works search: LINC03112 (6), \"Claude Conjectures\" 2026-12-15+ (57)",
+    "Crossref works query=LINC03112 (0)",
+    "web_search (4 queries): LINC03112 conjecture 25 microprotein audit; LINC03112 42-aa peptide conserved jawed vertebrates; LINC03112 bioRxiv OR medRxiv OR preprint 2026; LINC03112 conjecture 25 GitHub Zenodo; OpenProt API LINC03112; GWIPS-viz LINC03112",
+    "Zenodo record metadata for 25456726, 25466704, 25549631, 25664378, 25415476, 25368024, 25508590, 25407498, 25467103, 25576712, 25485136; GitHub trees/READMEs for 4 repos; Zenodo deposit zips (Motilal; González-Paz)",
+    "postprint.net (indexed results via web_search; 2 posts: Motilal 2026-12-26, González-Paz 2026-12-23)"
+  ],
+  "prior_audits": [
+    {
+      "id": "P1",
+      "who": "Sergei L. Kosakovsky Pond (Temple University)",
+      "date": "2026-12-18",
+      "where": "https://spond.github.io/CV.js/blog/2026-12-18-linc03112-microprotein-conjecture-25.html (blog, no DOI); EvoMeter leaderboard https://spond.github.io/CV.js/blog/2026-12-18-claude-conjectures-scorecard.html",
+      "title": "A Hidden 42-Amino-Acid Membrane Protein Inside Noncoding RNA LINC03112: Evaluating Claude Conjecture #25",
+      "methods": "HyPhy 3 FEL/RELAX/BUSTED-PH/PRIME/WALRUS on UCSC multiz100way (40 vertebrates), multiz470way (230 mammals), cactus447way (176 primates/glires); gnomAD v4; SQUINT-TOGA2 824 mammals for PAR1 genes; cartilaginous fish genomes (Raja brachyura, Callorhinchus milii, Somniosus microcephalus)",
+      "key_findings": "57x purifying filter across 230 mammals (mean alpha 1.305 vs beta 0.023; 33/42 codons purifying); PAR1 GC-biased gene conversion (GC3 92.9-100%; all 12 PAR1 genes drop out in 28-49% of mammals); RELAX K=50.0 p=0.0007 mammals vs non-mammals; primates K=0.92 p=0.51; WALRUS core 15-42 omega=0.054 (tighter than DWORF 0.454, DHRSX 0.354; matches PLN/SLN); cartilaginous fish 41-42/42 identical -> origin ~450 Myr; EvoMeter score 75% FRESH (H5 I3 N2 T4 D4)",
+      "overlap_with_our_brief": "evolutionary conservation (dN/dS, phyloP), gnomAD, PAR1, structure/biophysics of the helix",
+      "not_covered": "no raw Ribo-seq, no MS, no structural modelling, no AF3"
+    },
+    {
+      "id": "P2",
+      "who": "Jed Hubbs",
+      "date": "2026-12-20",
+      "where": "Zenodo 10.5281/zenodo.25456726 (concept DOI 10.5281/zenodo.25456725) — 'Independent Primary-Data Audit of 46 Claude Conjectures'; GitHub jedhubbsBCH/claude-conjectures-audit v1.0.0 (reports/AUDIT_C26_C25.md)",
+      "title": "C25 = Worth Testing (Prior Disclosure)",
+      "methods": "UCSC/Ensembl sequences, gnomAD v4 CpG-adjusted constraint, GTEx v2 (19,081 samples) junction reads, CZ CELLxGENE Census (317,672 nuclei), FANTOM5 brain CAGE, ENCODE cCRE, 14 raw Ribo-seq FASTQ slices (>140M reads; macaque adult brain ERP111066, human adult brain, H9 neurons), MS/PeptideAtlas, literature (Takahashi 2020 HG0215 prior discovery)",
+      "key_findings": "exact 42-aa peptide is prior art: conserved uORF HG0215 of Takahashi et al. 2020 (zebrafish/chicken Ka/Ks=0.01); PAR1 not mentioned by c_25; uORF73 at -106 weak Kozak (score ~50) vs 42-aa ATG strong Kozak (~92); GTEx exon switch brain 91.5-95.9%; inhibitory interneurons 9.45%, L2/3 IT 6.13%; FANTOM5 CAGE 95.7% starts upstream of -106 ATG; macaque Ribo-seq favors +2 frame (11/15; 6 vs 4 on 28-29 nt); human adult brain (5 reads) & H9 (10 reads) too sparse; gnomAD v4 CpG-adjusted no detectable purifying selection (13 nonsyn vs 10 syn, P=0.106-0.149); no MS detections; wet-lab: CRISPR HiBiT/HA knock-in, 5'-RACE, PRM-MS",
+      "overlap_with_our_brief": "almost everything: coordinates, PAR1, gnomAD, GTEx, Ribo-seq, MS, literature, Kozak",
+      "not_covered": "no AF3; no new sequence/structure; no fish dhrsx-loss replication"
+    },
+    {
+      "id": "P3",
+      "who": "Ricardo Pinho",
+      "date": "2026-12-21 (leaderboard 2026-12-22)",
+      "where": "Zenodo 10.5281/zenodo.25466704 (concept 10.5281/zenodo.25466703); GitHub rpinho/claude-conjectures/25-human-linc03112-peptide; leaderboard 10.5281/zenodo.25508590 (100 audited; #25 rank 6: SEQUENCE_VERIFIED, NEEDS_WET_LAB_EASY, 7/10)",
+      "title": "Claude Conjecture #25: Independent Evolutionary and Raw Ribo-Seq Audit of the Human LINC03112 42-aa Microprotein — verdict PARTIALLY_CONFIRMED",
+      "methods": "31 jawed vertebrate alignment (Ensembl/UCSC), Nei-Gojobori dN/dS, rat Ribo-seq SRP264878 (4 runs, 18.8M reads, per-run P-site calibration), human SRP328685 iPSC neurons + SRP071235 cells (20.7M reads), Ensembl Variation, hydropathy",
+      "key_findings": "14/15 non-rat species 42/42 identical; human vs zebrafish 29 codon diffs, 0 AA (p<1e-15); rat ortholog LOC120098985 (rn7 chr20) 36/42 identical, dN/dS=0.131; competing +2 ORF falsified; rat Ribo-seq 9/14=64.3% frame 0 (p=0.0174; 7/10=70% in SRR11853159); human Ribo-seq only n=3 footprints -> UNRESOLVED; Ensembl variation 37 records: syn=17, mis=24, nonsense=2, indels=0; mis/syn 1.412 vs neutral 3.124; TM helix 19-aa KD max 3.34 at aa 11-29",
+      "overlap_with_our_brief": "evolution, Ribo-seq, population variants, biophysics",
+      "not_covered": "no AF3; no MS; no GTEx junction analysis"
+    },
+    {
+      "id": "P4",
+      "who": "shubh24 (GitHub)",
+      "date": "2026-12-20/21",
+      "where": "GitHub shubh24/genome-gazing-LINC03112 (no DOI; 1791 files; E001-E128, DISCOVERIES.md, docs/ASSESSMENT.md, docs/RAT_PAUSE.md)",
+      "title": "LINC03112 · What do 129 DNA letters do?",
+      "methods": "127 exploratory analyses: UCSC multiz100way 38 comparable sequences + frame-shift controls, phyloP per codon position, codon-substitution counting, long-read RNA-seq, 90,564 neuron spectra MS search (and 2,059,870 brain spectra literature search), rat MS, mouse strain comparison proposal, lamprey/hagfish partial match, zebrafish reading frames",
+      "key_findings": "DNA evidence strong (450/460 changes preserve AA; shifted frames 16/460 and 48/460); 38 comparable sequences: 30 exact, 7 one-difference, 1 two-difference; phyloP codon means 2.36/2.69/1.08; no convincing peptide in 90,564 human neuron spectra nor in 2M brain spectra; rat Ribo-seq frame inference is length-sensitive (7/20 vs 18/36 after recalibrating); proposes natural-variant test in 19 mouse strains; position 36-42 conservation weakens simple 'pause at 35' explanation",
+      "overlap_with_our_brief": "sequence conservation, frame controls, phyloP, MS, Ribo-seq",
+      "not_covered": "no AF3; no PAR1 framing; no formal gnomAD CpG-adjusted constraint; no dhrsx-loss fish analysis"
+    },
+    {
+      "id": "P5",
+      "who": "Lenin González-Paz",
+      "date": "2026-12-23",
+      "where": "Zenodo 10.5281/zenodo.25549631 (concept 10.5281/zenodo.25549630); GitHub lgonzalezpaz/LINC03112_PAR1 v1.0.0",
+      "title": "LINC03112-42 Primate Dual-Gate Translational Brake & PAR1 Dosage Reproducibility Package",
+      "methods": "Ensembl REST, UCSC phyloP/phastCons, ENCODE cCRE, CpG island, MyVariant/gnomAD SNVs, UniProt comparators (DWORF, PLN, SLN, MLN, ELN, ALN, pTUNAR), GTEx v8 API, 10,000-shuffle Monte Carlo kinetic model (PRCC sensitivity)",
+      "key_findings": "proposes a primate-specific dual-gate translational brake: uORF73 (-106, +2 frame, 73 aa, overlap 116 nt) + 5' leader G-quadruplex + NMD geometry (EJC 182 nt after stop); phyloP ORF mean 2.044, codon pos 2.36/2.69/1.08; phastCons ORF 0.986; human SNVs f0: all SNVs lof 4/syn 18/mis 24 (syn enrichment binomial P=0.0133); gnomAD-only: lof 3/syn 10/mis 11 (P=0.0376); biophysics: GRAVY 1.521, KD19 max 3.337 at aa 11-29, Sec61 TM probability 0.99998; zebrafish/Xenopus 100% identity",
+      "overlap_with_our_brief": "evolution, phyloP, population genetics, biophysics, NMD geometry, uORF73",
+      "not_covered": "no AF3, no Ribo-seq raw reanalysis, no MS, no fish dhrsx-loss; dual-gate model is a hypothesis, not tested"
+    },
+    {
+      "id": "P6",
+      "who": "Shastri Motilal (The University of the West Indies)",
+      "date": "2026-12-26 (v1.1.0; prior version 2026-12-22?)",
+      "where": "Zenodo 10.5281/zenodo.25664378 (previous version 10.5281/zenodo.25570118); postprint.net/sources/01a2b385-5190-7174-9c81-764ab313299e; EXCLI Journal Supplementary Methods (docx); GitHub-linked brain microprotein atlas PXD071500",
+      "title": "LINC03112 putative microprotein: computational analyses and human brain DIA proteomics reanalysis (reproducibility dataset)",
+      "methods": "ENCODE cortical long-read BAM reanalysis (9 experiments, 65 primary-positive reads), extended RNA/ribosome/proteomics screens, DIA-NN reanalysis of 4 human brain DIA acquisitions (PXD071500; 2.4M spectra, 560,230 report rows at q<=0.01), isobar discrimination, topology/SERCA2b docking (ideal helix), OLGenie codon-aware evolution models, 129-check reproducibility replay",
+      "key_findings": "RNA-level ORF evidence reproducible (65 reads, 8/9 experiments; exact 129-nt ORF + splice); no convincing endogenous peptide in DIA (candidate precursor isobaric match is shared with PSAP peptide QEILAALEK, 0/2 exclusive candidate ions vs 3/3 PSAP); DIA neg is not evidence of absence; docking to SERCA2b is hypothesis-generating only; explicitly states no endogenous expression/interaction/function established",
+      "overlap_with_our_brief": "RNA-seq, DIA proteomics, evolution, structure docking",
+      "not_covered": "no AF3, no fish dhrsx-loss, no population constraint reanalysis"
+    },
+    {
+      "id": "P7 (non-audit mention)",
+      "who": "Martin Danner (LinkedIn)",
+      "date": "2026-12-18",
+      "where": "https://www.linkedin.com/posts/martin-danner-a4492417a_genomics-ai-conjectures-activity-7539647941402193920-cliQ",
+      "title": "We found a Claude conjecture in the Relome Browser",
+      "methods": "mention only",
+      "key_findings": "no finding",
+      "overlap_with_our_brief": "none"
+    }
+  ],
+  "commentary_not_audits": [
+    "Kingy AI blog (2026-12-17) — Claude Conjectures and a 50-year-old biology mystery",
+    "freedom250observatory.com (2026-12-17) — Can life read the genetic code differently? (entry 25)",
+    "MedicalVentureNews (ja, 2026-12-20) — 「非コードRNA」は短いペプチドを作る？",
+    "Tokenstrom (2026-12-20) — fact-checking 270 ideas (notes 'linc-mipep in zebrafish, eLife 2023' and 'no peptide study on LINC03112 itself could be found')",
+    "AGI Hunt (2026-12-21) — summary of Pinho audit",
+    "atomgrants.com — Anthropic Exploration Grant listing for #25: US$120,000 cash (up to $20,000 indirect) + US$100,000 Claude credits; rolling; reviews from January 2027"
+  ],
+  "absence_checks": {
+    "zenodo_records_for_25": ["25456726", "25466704", "25549631", "25664378"],
+    "github_repos_for_25": ["shubh24/genome-gazing-LINC03112", "lgonzalezpaz/LINC03112_PAR1", "rpinho/claude-conjectures (directory 25-human-linc03112-peptide)", "jedhubbsBCH/claude-conjectures-audit"],
+    "birnayt_77_repos": "no #25 repo (birnayt covers #292, #290, #26, etc.)",
+    "europepmc_peer_reviewed_or_preprint_LINC03112": 0,
+    "crossref_LINC03112": 0,
+    "bioRxiv_medRxiv": "no preprint (Europe PMC preprint search 0, Crossref 0)"
+  },
+  "gaps_remaining_after_prior_audits": [
+    {
+      "rank": 1,
+      "gap": "Fish dhrsx-loss purifying-selection test (the conjecture's most distinctive original evidence: 464 ray-finned fish genera, 73 genera with dhrsx-less copies, 6 cod pairs 0 AA changes vs 43 expected, 6 eel pairs 3 vs 46, 128 fish assemblies) has NOT been independently reproduced by any of the 6 teams — only cited. Nobody re-ran the dhrsx-less fish pairs.",
+      "why_gap": "needs 100+ fish assemblies and dhrsx exon annotation; all teams stopped at vertebrate-wide / mammal-wide alignments (plus Pond's 3 cartilaginous fish check)."
+    },
+    {
+      "rank": 2,
+      "gap": "No actual AlphaFold 3 / complex structural prediction for LINC03112-42 x SERCA2b (ATP2A2) or the 42-aa peptide monomer. Motilal only docked an ideal helix to SERCA2b (not an AF3 run); nobody reported AF3, nor structural-homology search (Foldseek) of the peptide.",
+      "why_gap": "requires GPU AlphaFold Server submission; our #292/#281 winning formula (AF3 + complex + interface analysis) fits exactly."
+    },
+    {
+      "rank": 3,
+      "gap": "Conflicting human population-constraint verdicts among prior audits (Hubbs: no signal after CpG adjustment P=0.106-0.149; Gonzalez-Paz: syn-enrichment P=0.0133/0.0376; Pinho: mis/syn 1.412 vs neutral 3.124, 2.2x depletion; Pond: gnomAD v4 evaluated) — no mutation-rate-aware arbitration. Our own simple re-analysis: uniform P=0.032, ti2/tv1 P=0.055, +CpG 5-15x P=0.062-0.076 (marginal; not robust, underpowered with 23 SNVs, 0 homozygotes).",
+      "why_gap": "nobody published a formal mutation-model-adjusted test with dysregulation/synonymous-rate modelling; a small N problem (n=25 SNVs in ORF)."
+    },
+    {
+      "rank": 4,
+      "gap": "The González-Paz 'dual-gate translational brake' (uORF73 + 5' G-quadruplex + 182-nt NMD geometry) is proposed but no team has tested NMD-sensitivity of the ORF-exon transcript (e.g., UPF1 knockdown data / isoform ratio) — our contribution: verified the 182-nt stop-to-junction distance and GT/AG splice boundaries (NMD-compatible geometry).",
+      "why_gap": "requires alternative splicing / NMD perturbation data; not in prior deposits."
+    },
+    {
+      "rank": 5,
+      "gap": "No human tissue-specific peptide evidence exists (all MS/DIA searches negative or non-discriminatory; human Ribo-seq n=3 footprints). Only wet-lab (HiBiT/HA knock-in, PRM-MS, 5'-RACE) can settle.",
+      "why_gap": "not an analysis gap: requires bench experiments."
+    }
+  ],
+  "bottom_line": "The conjecture is already under heavy independent scrutiny (6 teams, 4 Zenodo DOIs, 4 GitHub repos, 1 blog + leaderboard; plus an Anthropic grant listing). An 'independent verification audit' has almost no novelty left. The remaining genuine gaps are: (1) the fish dhrsx-loss selection test, (2) AF3 42-aa x SERCA2b structure, (3) mutation-rate-aware constraint arbitration, (4) NMD dual-gate test. Value of continuing = conditional on choosing one of these; otherwise switch to another conjecture."
+}

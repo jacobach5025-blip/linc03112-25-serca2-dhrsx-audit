@@ -1,0 +1,286 @@
+{
+ "n_records": 290,
+ "final_class_counts": {
+  "intact42": 111,
+  "weak_antisense": 55,
+  "no_hit": 58,
+  "ortholog_like_disrupted": 14,
+  "weak_sense": 50,
+  "error": 2
+ },
+ "n_species": 284,
+ "n_orders": 63,
+ "coverage": {
+  "n_intact42": 111,
+  "intact42_min": 0.5848,
+  "intact42_median": 0.8879,
+  "n_other_sense": 64,
+  "other_sense_median": 0.8879,
+  "n_antisense": 55,
+  "antisense_lt04": 21
+ },
+ "table_2x2_all": {
+  "a_intact_cov_ge04": 111,
+  "b_other_cov_ge04": 97,
+  "c_intact_cov_lt04": 0,
+  "d_other_cov_lt04": 22
+ },
+ "fisher_all_one_sided": 1.8009622073540836e-07,
+ "fisher_all_two_sided": 2.1328426997143262e-07,
+ "table_2x2_sense_only": {
+  "a_intact_cov_ge04": 111,
+  "b_other_cov_ge04": 62,
+  "c_intact_cov_lt04": 0,
+  "d_other_cov_lt04": 0
+ },
+ "dist_orf_stop_to_dhrsx_5end": {
+  "n": 111,
+  "median": -51,
+  "q25": -348.0,
+  "q75": 6803.0,
+  "min": -920,
+  "max": 70832,
+  "n_inside_exon1": 58,
+  "n_0_5kb": 10,
+  "n_5_60kb": 42
+ },
+ "gc3_human": 0.929,
+ "gc3_fish_median": 0.5,
+ "gc3_fish_range": [
+  0.357,
+  0.952
+ ],
+ "order_table": {
+  "Cypriniformes": {
+   "intact42": 31,
+   "weak_antisense": 1,
+   "no_hit": 2
+  },
+  "Perciformes": {
+   "no_hit": 11,
+   "ortholog_like_disrupted": 5,
+   "weak_antisense": 12,
+   "intact42": 2,
+   "weak_sense": 4
+  },
+  "Syngnathiformes": {
+   "no_hit": 8,
+   "weak_sense": 12,
+   "weak_antisense": 9,
+   "ortholog_like_disrupted": 2
+  },
+  "Cichliformes": {
+   "no_hit": 6,
+   "weak_sense": 10,
+   "weak_antisense": 3
+  },
+  "Cyprinodontiformes": {
+   "weak_antisense": 4,
+   "ortholog_like_disrupted": 1,
+   "weak_sense": 5,
+   "no_hit": 5,
+   "intact42": 2
+  },
+  "Siluriformes": {
+   "intact42": 11
+  },
+  "Pleuronectiformes": {
+   "weak_antisense": 3,
+   "no_hit": 2,
+   "weak_sense": 4,
+   "ortholog_like_disrupted": 1,
+   "intact42": 1
+  },
+  "Salmoniformes": {
+   "intact42": 9
+  },
+  "Clupeiformes": {
+   "intact42": 7,
+   "weak_sense": 1
+  },
+  "Carangiformes": {
+   "weak_antisense": 2,
+   "ortholog_like_disrupted": 3,
+   "weak_sense": 1,
+   "intact42": 1
+  },
+  "Labriformes": {
+   "no_hit": 5,
+   "weak_antisense": 1,
+   "weak_sense": 1
+  },
+  "Characiformes": {
+   "intact42": 5
+  },
+  "Atheriniformes": {
+   "no_hit": 4,
+   "weak_sense": 1
+  },
+  "Scombriformes": {
+   "intact42": 5
+  },
+  "Spariformes": {
+   "intact42": 2,
+   "no_hit": 1,
+   "weak_antisense": 1
+  },
+  "Gobiiformes": {
+   "no_hit": 3,
+   "weak_sense": 1
+  },
+  "Osmeriformes": {
+   "intact42": 4
+  },
+  "Blenniiformes": {
+   "no_hit": 1,
+   "weak_sense": 1,
+   "error": 1,
+   "weak_antisense": 1
+  },
+  "Centrarchiformes": {
+   "no_hit": 3,
+   "intact42": 1
+  },
+  "Myctophiformes": {
+   "weak_sense": 2,
+   "weak_antisense": 1
+  },
+  "Tetraodontiformes": {
+   "weak_antisense": 3
+  },
+  "Beloniformes": {
+   "no_hit": 1,
+   "weak_sense": 1,
+   "weak_antisense": 1
+  },
+  "Gadiformes": {
+   "intact42": 2,
+   "error": 1
+  },
+  "Beryciformes": {
+   "weak_antisense": 1,
+   "intact42": 2
+  },
+  "Anguilliformes": {
+   "intact42": 3
+  },
+  "Osteoglossiformes": {
+   "intact42": 3
+  },
+  "Anabantiformes": {
+   "weak_sense": 2,
+   "no_hit": 1
+  },
+  "Mugiliformes": {
+   "weak_antisense": 2
+  },
+  "Lophiiformes": {
+   "weak_sense": 1,
+   "no_hit": 1
+  },
+  "Polypteriformes": {
+   "intact42": 1,
+   "ortholog_like_disrupted": 1
+  },
+  "Argentiniformes": {
+   "intact42": 2
+  },
+  "Gymnotiformes": {
+   "intact42": 2
+  },
+  "Chaetodon": {
+   "no_hit": 1,
+   "weak_antisense": 1
+  },
+  "Acipenseriformes": {
+   "intact42": 2
+  },
+  "Pempheris": {
+   "no_hit": 1
+  },
+  "Kurtiformes": {
+   "no_hit": 1
+  },
+  "Morone": {
+   "intact42": 1
+  },
+  "Lates": {
+   "weak_antisense": 1
+  },
+  "Aulopiformes": {
+   "intact42": 1
+  },
+  "Ammodytes": {
+   "weak_antisense": 1
+  },
+  "Ophidiiformes": {
+   "weak_sense": 1
+  },
+  "Chelmon": {
+   "intact42": 1
+  },
+  "Toxotes": {
+   "weak_antisense": 1
+  },
+  "Megalops": {
+   "intact42": 1
+  },
+  "Gonorynchiformes": {
+   "intact42": 1
+  },
+  "Parambassis": {
+   "no_hit": 1
+  },
+  "Amphiprion": {
+   "weak_antisense": 1
+  },
+  "Acanthochromis": {
+   "weak_sense": 1
+  },
+  "Lutjanus": {
+   "ortholog_like_disrupted": 1
+  },
+  "Brachyistius": {
+   "weak_antisense": 1
+  },
+  "Embiotoca": {
+   "weak_antisense": 1
+  },
+  "Lampris": {
+   "intact42": 1
+  },
+  "Dicentrarchus": {
+   "intact42": 1
+  },
+  "Scatophagus": {
+   "intact42": 1
+  },
+  "Xiphias": {
+   "weak_sense": 1
+  },
+  "Batrachoidiformes": {
+   "weak_antisense": 1
+  },
+  "Holocentriformes": {
+   "intact42": 1
+  },
+  "Synbranchiformes": {
+   "weak_antisense": 1
+  },
+  "Larimichthys": {
+   "intact42": 1
+  },
+  "Esociformes": {
+   "intact42": 1
+  },
+  "Stegastes": {
+   "weak_antisense": 1
+  },
+  "Amia": {
+   "intact42": 1
+  },
+  "Lepisosteus": {
+   "intact42": 1
+  }
+ }
+}

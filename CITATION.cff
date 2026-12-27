@@ -1,0 +1,74 @@
+# 업데이트: 2026-12-27 12:15 KST
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record (Version 1.0.0; DOI to be assigned on Zenodo release — placeholder) and the prior independent work it builds on (Zenodo DOI 10.5281/zenodo.25456726, 10.5281/zenodo.25466704, 10.5281/zenodo.25549631, 10.5281/zenodo.25664378)."
+type: software
+title: "An independent audit of Claude Conjecture #25 (LINC03112): a four-run, 20-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a, a failed reproduction of the fish dhrsx-loss selection test, and a ledger of six prior audits"
+abstract: >-
+  Independent computational audit of Claude Conjecture #25 (LINC03112, PAR1, chrX:2,584,026-2,584,154;
+  42-aa peptide MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI). Conjecture #25 was already audited by six
+  independent groups within nine days (P1-P6, ledger in results/phase1/novelty_ledger.json); this package
+  does not claim a first audit. (1) Four AlphaFold Server (AF3) jobs, 20 models: SLN 31 aa (O00631) x
+  SERCA2b (P16615-1) seed 25005 (positive control); LINC03112 42-aa x SERCA2b seed 25003; LINC03112
+  42-aa x SERCA2a (P16615-2) seed 25004; composition-matched shuffle (M1 fixed, GRAVY 1.521) x SERCA2b
+  seed 25006 (negative control). All metrics recomputed in Python from raw AF3 output. LINC03112 x
+  SERCA2b: ipTM 0.33-0.34 (5/5), pTM 0.71-0.72, cross-chain PAE minimum 15.4-16.8 A, peptide pLDDT
+  50.2-51.5 (helix 11-33 57.6-58.4), minimum heavy-atom distance 2.24-2.55 A, 9-12 contacts with the
+  SERCA M2-M6-M9 groove (TM2 90-110, TM6 787-807, TM9 930-948) in 5/5 models, Asp37-Lys328 contact 5/5
+  (salt bridge OD/NZ <= 4.0 A in 3/5); has_clash 0.0 in all 20 models. Controls: SLN ipTM 0.16-0.56
+  (peak 0.56 at a non-canonical TM3/TM5/TM7 site, 4/5; only 1/5 in the groove), shuffle ipTM 0.20-0.24,
+  peptide pLDDT 31.7-34.6, PAE minimum 18.1-20.1 A (5/5 model-wise separation vs LINC2b: +0.112 ipTM,
+  +17.6 pLDDT, -3.1 A PAE; sign-test p = 0.0625 descriptive only), yet the shuffle enters the same
+  M2-M6-M9 groove in 3/5 models (10, 11, 7 groove residues; 67-79 % of contacts inside the 42-aa
+  footprint), and LINC03112 x SERCA2a enters it in 3/5 (m3-m4 at the TM3/TM5/TM7 site). Groove
+  placement is therefore not sequence-specific; binding is NOT claimed (static AF3, no membrane/Ca2+/ATP,
+  ipTM < 0.5, pLDDT < 60). (2) Fish dhrsx-loss selection test reconstructed from public APIs: 290 NCBI
+  Gene fish dhrsx records (284 species, 63 labels); intact 42-codon ORF 111/290 (38.3 %, 59/111 = 53.2 %
+  identical to human); all 111 have downstream DHRSX coverage >= 58.5 % (median 88.8 %); 0 records with
+  intact ORF and coverage < 40 %; the 22 <40 % records are all antisense weak matches (21 weak
+  antisense + 1 disrupted-like). Contrary to the conjecture, cod (Gadus morhua, G. chalcogrammus) and
+  eel (Anguilla anguilla, A. rostrata) loci retain dhrsx (coverage 0.852-0.997) and an intact ORF, and
+  19 NCBI cichlid records contain 0 intact ORFs. Congeneric pairs (31 pairs, 18 genera): dN = 0 in
+  30/31, one amino-acid change in total (dN/dS 0.318); nucleotide differences 4/1/25 by codon position;
+  human vs intact42 fish median dN 0.0318, dS 0.737 (dN/dS ~0.043). Sample bias acknowledged (only
+  species with a NCBI dhrsx gene record can be sampled): reproduction failure and challenge to the
+  stated numbers, not a refutation. (3) Prior-audit novelty ledger P1-P6 (Kosakovsky Pond; Hubbs
+  10.5281/zenodo.25456726; Pinho 10.5281/zenodo.25466704; shubh24 GitHub; Gonzalez-Paz
+  10.5281/zenodo.25549631; Motilal 10.5281/zenodo.25664378). No wet-lab data; not peer reviewed.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-27
+license: CC-BY-4.0
+keywords:
+  - LINC03112
+  - HG0215
+  - micropeptide
+  - SERCA2b
+  - SERCA2a
+  - sarcolipin
+  - DWORF
+  - dhrsx
+  - PAR1
+  - AlphaFold Server
+  - AlphaFold 3
+  - Claude Conjecture 25
+  - dN/dS
+  - comparative genomics
+# DOI: to be assigned on Zenodo release (placeholder) — local build only, not pushed or archived
+url: "local: publish/linc03112-25-serca2-dhrsx-audit/"
+repository-artifact: "local build"
+preferred-citation:
+  type: article
+  title: "An independent audit of Claude Conjecture #25 (LINC03112): a four-run, 20-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a, a failed reproduction of the fish dhrsx-loss selection test, and a ledger of six prior audits"
+  authors:
+    - name: "Gilboda (@gilboda1), Ph.D."
+      orcid: "https://orcid.org/0009-0007-7658-6561"
+  version: "1.0.0"
+  date-released: 2026-12-27
+  license: CC-BY-4.0
+  identifiers:
+    - type: doi
+      value: "to be assigned on Zenodo release"
+      description: "Placeholder — DOI not yet issued (local build; no Zenodo deposit)"
